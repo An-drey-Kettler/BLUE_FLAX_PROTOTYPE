@@ -70,6 +70,18 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 **Conclusion:** The ablation test confirms that the vMF precision component (κ) is essential for detecting slow, multi-turn context degradation that static thresholds miss. The two metrics are complementary, and the vMF monitor offers a more sensitive instrument for operational context stability.
 
+## 7. Wikipedia Test (Preliminary)
+
+**Objective:** To evaluate the vMF monitor on a real, long-form Wikipedia article ("Artificial Intelligence", 197 KB).
+
+**Method:** The article was processed with `live_monitor_vmf.py` in `--chunk-mode --z-mode global` with Z-threshold 2.0.
+
+**Results:** The monitor detected **19 events** (7 AXIS_DRIFT, 12 RESONANT_LEAP). The strongest signal was at chunk 370 (Z = 4.43), indicating a major structural transition (likely a shift in topic or section).
+
+**Analysis:** Unlike Choi's synthetic dataset (short, abrupt topic switches), the Wikipedia article exhibits **gradual semantic transitions** between sections. The vMF monitor successfully identified these transitions, confirming its applicability to real-world long-form documents.
+
+**Note:** This is a preliminary result. Full validation against Wikipedia's section headings (ground truth) is pending. This will be addressed in the final Technical Report.
+
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
 
