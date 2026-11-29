@@ -36,6 +36,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - Run `validation_stats.py` to reproduce these numbers from your own data.
 - Benchmark: Adaptive vMF reduces false-positive saturation (70% → 4%) compared to fixed-threshold monitors. See [PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md](PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md) for details.
 - Manual validation: 10 of 13 vMF events confirmed as true structural transitions; 3 flagged as technical code drifts. See [PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md](PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md).
+- Synthetic Splice Test: Injected out-of-context chunk detected at the expected location (Chunk 152, Z=2.26). See PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md.
 
 ## Quick Start
 
