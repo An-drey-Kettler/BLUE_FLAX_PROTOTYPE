@@ -17,6 +17,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`vector_stabilizer.py`** — (Deprecated) The initial vector-space analyzer without attractor drift tracking.
 * **`anomaly_collector.py`** — An automated audit tool. It processes text chunks, calculates semantic distance, and if the distance exceeds a defined threshold, it saves the "anomaly" into the `REJECTED_BUT_ACTIVE` folder.
 * TECHNICAL_NOTE_vMF.md — Concise mathematical overview and benchmark for external reviewers.
+* **`test_text.2.txt`** — (Raw Log) Internal laboratory log used for adaptive noise filter validation (116 chunks). Note: This file reflects the project's raw working process, including internal dialogue and code evolution, not a curated dataset.
 
 ## Outputs
 
