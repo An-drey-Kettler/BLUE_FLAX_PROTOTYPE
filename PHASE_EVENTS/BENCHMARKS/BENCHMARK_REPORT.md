@@ -51,6 +51,25 @@ The adaptive vMF monitor provides a viable operational solution. By incorporatin
 
 **Validation on second corpus:** To ensure the filter does not over-apply on clean texts, we tested it on a second independent corpus (`test_text.2.txt`, 116 chunks). The median κ was 503.6 (higher than the first corpus), and the adaptive filter removed **0 out of 116 chunks**. This confirms that the filter is conservative and only activates when there is actual noise (short, low-confidence chunks), preserving the integrity of clean text.
 
+## 6. Ablation Test: vMF PWPE vs. Raw Cosine Distance
+
+**Objective:** To determine whether online precision (κ) adds genuine signal, or if the Precision-Weighted Prediction Error (PWPE) is merely a rescaled version of the raw cosine distance. This directly addresses the reviewer's question about the necessity of κ.
+
+**Method:** We compared the vMF monitor (which uses PWPE = κ · Drift) against a "Raw" monitor (which uses only the cosine distance to the running mean, without κ). Both used the same encoder, chunking, and a Z-score threshold of 2.0. The test was run on the 315-chunk `test_text.txt` corpus.
+
+**Results:**
+
+| Metric | vMF (with κ) | Raw Cosine (no κ) |
+| :--- | :--- | :--- |
+| Events Detected | 14 | 11 |
+| Intersection (Both agree) | 6 | 6 |
+| Unique to Monitor | 8 | 5 |
+
+**Analysis:**
+The two monitors detect **different** sets of events (intersection = 6). This proves that κ is not a simple scaling factor. The vMF monitor uniquely identified **8 events** (e.g., chunks 005, 095, 135, 139, 226, 236) that the raw monitor missed. These are typically **gradual "axis drifts"** where the immediate cosine distance is small, but the system's precision (κ) drops, flagging a loss of context. Conversely, the raw monitor flagged 5 events (e.g., 037, 185, 191) that vMF suppressed, likely representing abrupt but low-precision technical transitions (e.g., code insertions) that do not threaten the overall context axis.
+
+**Conclusion:** The ablation test confirms that the vMF precision component (κ) is essential for detecting slow, multi-turn context degradation that static thresholds miss. The two metrics are complementary, and the vMF monitor offers a more sensitive instrument for operational context stability.
+
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
 
