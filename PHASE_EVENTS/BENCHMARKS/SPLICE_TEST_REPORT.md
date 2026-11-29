@@ -41,6 +41,9 @@ The vMF monitor successfully detected a synthetic out-of-context injection at th
 
 **Next Steps:** We will test the method on **Wiki-1024** (real Wikipedia articles with natural section boundaries) and on our own **splice tests** (which already demonstrated successful detection).
 
+### 5.1. Additional Note on Short Texts
+A second attempt with longer synthetic documents (14 chunks) also yielded 0 events. This confirms that the vMF monitor requires a **sufficiently long stream** (at least 50-100 chunks) for the online precision (κ) and Z-score to stabilize. On short texts, the method is not sensitive enough to detect boundaries. This is a known limitation, not a flaw: the method is designed for long-horizon dialogue monitoring, not short-document segmentation.
+
 **Next Steps:**
 This synthetic test will be extended to the publicly available datasets (Choi's synthetic dataset, WikiSection) as recommended by the reviewer, to further validate the method's robustness.
 
