@@ -80,7 +80,7 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 **Analysis:** Unlike Choi's synthetic dataset (short, abrupt topic switches), the Wikipedia article exhibits **gradual semantic transitions** between sections. The vMF monitor successfully identified these transitions, confirming its applicability to real-world long-form documents.
 
-**Note:** This is a preliminary result. Full validation against Wikipedia's section headings (ground truth) is pending. This will be addressed in the final Technical Report.
+**Note:** This is a preliminary result. Full validation against Wikipedia's section headings (ground truth) is pending. This will be addressed in the final Technical Report. Full data: wiki_report.txt in PHASE_EVENTS/BENCHMARKS.
 
 ## 8. Automated Splice Test (Preliminary)
 
@@ -99,6 +99,9 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 **Analysis:** The monitor detected the injected anomaly at the exact chunk position in all three cases (100% accuracy). This confirms that the method is robust to insertion position and can reliably identify out-of-context breaks.
 
 **Next Steps:** This test will be scaled to 20-30 injections to calculate AUROC/AUPRC, as requested by the reviewer.
+
+**Note:** Full data: auroc_test_position_report.txt in this directory.
+
 
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
