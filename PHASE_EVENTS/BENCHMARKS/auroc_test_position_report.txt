@@ -1,0 +1,68 @@
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python auroc_test.py
+[*] Reading test_text.txt...
+[*] Total chunks: 315
+
+[*] Testing insertion at chunk 30...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2588.55it/s]
+    True position: 30
+    Detected events: [80, 96, 136, 140, 209, 211, 227, 237, 238, 239, 300, 304, 306]
+    Hit: False
+
+[*] Testing insertion at chunk 60...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2641.51it/s]
+    True position: 60
+    Detected events: [60, 96, 136, 211, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 90...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2509.34it/s]
+    True position: 90
+    Detected events: [79, 90, 136, 209, 211, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 120...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2461.98it/s]
+    True position: 120
+    Detected events: [79, 95, 120, 136, 209, 211, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 150...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2559.81it/s]
+    True position: 150
+    Detected events: [79, 95, 135, 139, 150, 209, 211, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 180...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2485.44it/s]
+    True position: 180
+    Detected events: [79, 95, 135, 139, 180, 209, 211, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 210...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2551.76it/s]
+    True position: 210
+    Detected events: [79, 95, 135, 139, 208, 210, 227, 237, 239, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 240...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2237.71it/s]
+    True position: 240
+    Detected events: [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 240, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 270...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2342.41it/s]
+    True position: 270
+    Detected events: [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 270, 300, 304, 306]
+    Hit: True
+
+[*] Testing insertion at chunk 300...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 1017.29it/s]
+    True position: 300
+    Detected events: [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 299, 300, 306]
+    Hit: True
+
+[*] Total hits: 9/10
+[*] Accuracy: 90.0%
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$
+
