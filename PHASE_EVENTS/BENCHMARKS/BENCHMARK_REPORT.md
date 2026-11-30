@@ -109,6 +109,23 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 *Note: Full data: `auroc_test_position_report.txt` in this directory.*
 
+## 9. FineWiki Segmentation Test (Negative Result)
+
+**Objective:** To evaluate the vMF monitor on real Wikipedia articles with known chapter boundaries (FineWiki dataset, 1 GB sample).
+
+**Method:** We loaded 5 articles from `finewiki_en_chapters_1gb.jsonl`, reconstructed their text from chapter contents, and ran `live_monitor_vmf.py` in `--chunk-mode --z-mode global` with Z-threshold 2.0.
+
+**Results:** 
+- Article 1 (10th Tank Corps, 3 chapters): 11 chunks → **0 events**
+- Article 2 (Balearic Islands expedition, 3 chapters): 20 chunks → **0 events**
+- Articles 3–5: Too short (< 10 chunks) → skipped.
+
+**Analysis:** The vMF monitor requires a **minimum of 50–60 chunks** to stabilize the online precision (κ) and produce meaningful Z-scores. The FineWiki sample articles are too short (10–20 chunks) for the monitor to detect any boundaries. This is a **known limitation**: the method is designed for long-horizon dialogue, not short Wikipedia articles.
+
+**Conclusion:** The FineWiki segmentation test is **inconclusive** due to insufficient text length. To properly evaluate segmentation, we need longer articles (e.g., WikiSection with 38,000 long articles, or BookSum with chapter-level texts). This will be addressed in future work.
+
+**Next Steps:** Test on WikiSection dataset (long articles with clear top-level boundaries) and BookSum (long narrative texts with chapter boundaries).
+
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
 
