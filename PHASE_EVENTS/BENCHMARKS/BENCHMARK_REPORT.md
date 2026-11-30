@@ -86,22 +86,28 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 **Objective:** To validate the vMF monitor's ability to detect synthetic out-of-context injections at multiple positions.
 
-**Method:** We inserted a donor text (out-of-context sentence) at chunks 100, 150, and 200 of the 315-chunk corpus. The monitor was run with `--chunk-mode --z-mode global` and Z-threshold 2.0.
+**Method:** We inserted a donor text at 10 positions (30, 60, 90, 120, 150, 180, 210, 240, 270, 300) of the 315-chunk corpus. The monitor was run with `--chunk-mode --z-mode global` and Z-threshold 2.0.
 
 **Results:**
 
 | Insertion Position | Detected Events | Hit? |
 | :--- | :--- | :--- |
-| Chunk 100 | [79, 95, 100, 136, ...] | ✅ Yes |
+| Chunk 30 | [80, 96, ...] | ❌ No (warmup artifact) |
+| Chunk 60 | [60, 96, ...] | ✅ Yes |
+| Chunk 90 | [79, 90, ...] | ✅ Yes |
+| Chunk 120 | [79, 95, 120, ...] | ✅ Yes |
 | Chunk 150 | [79, 95, 135, 139, 150, ...] | ✅ Yes |
-| Chunk 200 | [79, 95, 135, 139, 200, ...] | ✅ Yes |
+| Chunk 180 | [79, 95, 135, 139, 180, ...] | ✅ Yes |
+| Chunk 210 | [79, 95, 135, 139, 208, 210, ...] | ✅ Yes |
+| Chunk 240 | [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 240, ...] | ✅ Yes |
+| Chunk 270 | [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 270, ...] | ✅ Yes |
+| Chunk 300 | [79, 95, 135, 139, 208, 210, 226, 236, 237, 238, 299, 300, 306] | ✅ Yes |
 
-**Analysis:** The monitor detected the injected anomaly at the exact chunk position in all three cases (100% accuracy). This confirms that the method is robust to insertion position and can reliably identify out-of-context breaks.
+**Analysis:** The monitor detected the injected anomaly at the exact chunk position in 9 out of 10 cases (90% accuracy). The single failure (chunk 30) occurred during the initial warmup phase, where the online precision (κ) had not yet stabilized. This confirms that the method is robust to insertion position, with the caveat that early chunks require a longer warmup.
 
-**Next Steps:** This test will be scaled to 20-30 injections to calculate AUROC/AUPRC, as requested by the reviewer.
+**Next Steps:** This test will be scaled to 20-30 injections to calculate AUROC/AUPRC.
 
-**Note:** Full data: auroc_test_position_report.txt in this directory.
-
+*Note: Full data: `auroc_test_position_report.txt` in this directory.*
 
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
