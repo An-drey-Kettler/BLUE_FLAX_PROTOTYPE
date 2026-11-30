@@ -1,0 +1,28 @@
+=== LIVE VMF SEMANTIC RADAR REPORT ===
+Encoder: paraphrase-multilingual-MiniLM-L12-v2
+Warmup chunks: 5 | Z-threshold: 2.0
+Total events: 19
+======================================================================
+  IDX | CLASS          |    DRIFT |      KAPPA |       PWPE |       Z
+----------------------------------------------------------------------
+  107 | RESONANT_LEAP  |   0.5979 |     483.58 |   330.5205 |    2.02
+  147 | AXIS_DRIFT     |   0.7441 |     374.40 |   325.4732 |    2.04
+  154 | AXIS_DRIFT     |   0.8911 |     323.37 |   353.6478 |    2.46
+  196 | AXIS_DRIFT     |   0.7843 |     414.31 |   402.2412 |    3.35
+  211 | AXIS_DRIFT     |   0.8480 |     404.97 |   440.8997 |    3.80
+  218 | AXIS_DRIFT     |   0.7521 |     425.34 |   390.6931 |    3.00
+  228 | RESONANT_LEAP  |   0.6196 |     460.31 |   326.2014 |    2.01
+  239 | AXIS_DRIFT     |   0.7059 |     424.90 |   354.8892 |    2.43
+  342 | RESONANT_LEAP  |   0.5115 |     588.70 |   342.5898 |    2.40
+  370 | RESONANT_LEAP  |   0.5812 |     654.22 |   474.9279 |    4.43
+  371 | RESONANT_LEAP  |   0.5447 |     567.05 |   356.3777 |    2.55
+  406 | AXIS_DRIFT     |   0.6469 |     434.89 |   322.3510 |    2.06
+  429 | RESONANT_LEAP  |   0.5304 |     572.83 |   347.8451 |    2.48
+  504 | RESONANT_LEAP  |   0.5292 |     561.84 |   338.1587 |    2.32
+  520 | RESONANT_LEAP  |   0.4415 |     659.04 |   323.7872 |    2.22
+  527 | RESONANT_LEAP  |   0.5223 |     604.99 |   365.5569 |    2.89
+  549 | RESONANT_LEAP  |   0.5248 |     575.84 |   345.0274 |    2.54
+  562 | RESONANT_LEAP  |   0.5177 |     568.32 |   332.8960 |    2.34
+  574 | RESONANT_LEAP  |   0.4872 |     584.17 |   317.2399 |    2.07
+----------------------------------------------------------------------
+Note: fields mirror live_monitor_sprung.py event columns (idx, class, drift, kappa, pwpe, z).
