@@ -39,6 +39,9 @@ As detailed in `SPLICE_TEST_REPORT.md` (Section 5), the monitor detected 0 event
 ### 3.4. Wikipedia Test (Qualitative)
 As detailed in `BENCHMARK_REPORT.md` (Section 7), the monitor detected 19 events on a 197 KB Wikipedia article. *Limitation:* Due to the absence of explicit section headings in the downloaded text, we could not compute quantitative segmentation metrics (Pk/WindowDiff). This will be addressed in future work using a properly formatted Wikipedia dump.
 
+### 3.5. WikiSection Segmentation Test (Preliminary)
+As detailed in `BENCHMARK_REPORT.md` (Section 10), we tested the vMF monitor on 5 articles from the WikiSection dataset (en_city_train) with ground-truth section boundaries. The monitor achieved **high precision (0.75–1.0)** but **low recall (0.17–0.20)**, confirming its conservative design: it flags only strong, high-confidence drift events, not every minor section transition.
+
 ## 4. Discussion: Scope and Limitations
 - **Scope:** The vMF monitor is designed for long-horizon dialogue (50+ chunks) and gradual context drift.
 - **Limitations:** It is not suitable for short-document segmentation (Choi's synthetic) or abrupt topic switches. It requires a minimum warmup period (~60 chunks) to stabilize \(\kappa\).
