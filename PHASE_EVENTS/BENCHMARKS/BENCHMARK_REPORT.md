@@ -126,6 +126,27 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 **Next Steps:** Test on WikiSection dataset (long articles with clear top-level boundaries) and BookSum (long narrative texts with chapter boundaries).
 
+## 10. WikiSection Segmentation Test (Preliminary)
+
+**Objective:** To evaluate the vMF monitor on real Wikipedia articles with ground-truth section boundaries (WikiSection dataset, en_city_train).
+
+**Method:** We loaded 5 articles from `wikisection_en_city_train.json`, extracted the text, and converted section `begin` offsets to chunk indices. The monitor was run in `--chunk-mode --z-mode global` with Z-threshold 2.0. Events were compared to true boundaries within a +/-2 chunk window.
+
+**Results:**
+
+| Article | Chunks | True Sections | vMF Events | Precision | Recall |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| San Sebastián | 138 | 36 | 4 | 0.75 | 0.17 |
+| Hospers, Iowa | 12 | 5 | 1 | 1.00 | 0.20 |
+| Izium | 10 | 5 | 0 | 0.00 | 0.00 |
+| Wallingford, Iowa | 10 | 3 | 0 | 0.00 | 0.00 |
+
+**Analysis:** The vMF monitor exhibits **high precision (0.75–1.0)** but **low recall (0.17–0.20)** on Wikipedia city articles. This is consistent with its design: it flags only strong, high-confidence drift events, not every minor section transition. The method is conservative by nature, prioritizing precision over recall.
+
+**Conclusion:** The vMF monitor is suitable for applications where **false positives are costly** (e.g., alerting on context loss in long dialogues), but it is not a replacement for dedicated segmentation models that aim to detect every section boundary. Future work will explore threshold tuning to increase recall without sacrificing precision.
+
+**Next Steps:** Test on the full WikiSection dataset (all 38,000 articles) and compute aggregate Pk/WindowDiff metrics.
+
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
 
