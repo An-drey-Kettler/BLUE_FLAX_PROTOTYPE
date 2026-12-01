@@ -167,8 +167,6 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 - Original binary version: `auroc_test.py`, report `01_auroc_test_position_report.txt` (retained for historical comparison).
 - Corrected continuous version: `auroc_test_binary.py`, report `auroc_test_binary_position_report.txt` (used for the final results above).
 
-**Note on methodology:** An earlier version of this test used **binary** scores (1.0 for events, 0.0 for background), which artificially inflated the AUROC to 0.9818. The corrected continuous version (reported above) provides an honest, full-curve evaluation. The binary version is retained as `auroc_test.py` (report `01_auroc_test_position_report.txt`) for historical comparison, while the corrected continuous version is `auroc_test_binary.py` (report `auroc_test_binary_position_report.txt`).
-
 **Next Steps:** Compute AUPRC with TextTiling baseline; extend to 50+ injections for statistical robustness.
 
 ## Data Sources
