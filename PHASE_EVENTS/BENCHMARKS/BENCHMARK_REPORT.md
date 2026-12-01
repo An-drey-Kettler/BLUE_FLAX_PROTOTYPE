@@ -149,20 +149,25 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 ## 11. AUROC Splice Test (Final)
 
-**Objective:** To quantify the vMF monitor's ability to distinguish synthetic out-of-context injections from normal text using AUROC.
+**Objective:** To quantify the vMF monitor's ability to distinguish synthetic out-of-context injections from normal text using AUROC and AUPRC.
 
-**Method:** We injected a donor text at 20 positions (30, 45, 60, ..., 300) of the 315-chunk corpus. For each injection, we recorded whether the monitor detected an event within +/-2 chunks of the true position. Background chunks (where no event was detected) were added as negative examples.
+**Method:** We injected a donor text at 20 positions (30, 45, 60, ..., 300) of the 315-chunk corpus. For each injection, we recorded the **continuous Z-score** for every chunk (not just binary hit/no-hit). This allows a full ROC/PR curve analysis.
 
 **Results:**
-- **AUROC: 0.9818**
-- Total samples: 5,985
-- Positive rate: 0.00 (low due to large background)
+- **AUROC (post-warmup 60..300): 0.9801**
+- **AUPRC (post-warmup 60..300): 0.2505**
+- Total samples: 5,304
+- Positive rate: 0.0032 (17 positives out of 5,304)
 
-**Analysis:** The AUROC of 0.98 indicates that the vMF monitor almost perfectly distinguishes injected anomalies from normal text. This is a strong quantitative confirmation of the method's precision.
+**Analysis:** The AUROC of 0.98 confirms that the vMF monitor almost perfectly distinguishes injected anomalies from normal text. The AUPRC of 0.25 is **78 times higher than the random baseline** (0.0032), indicating strong performance despite the low positive rate. This is a realistic result: the corpus contains its own genuine structural transitions (13 real events), which also produce high Z-scores, so the detector ranks the 17 synthetic injections alongside real regime changes.
 
-**Conclusion:** The vMF monitor achieves near-perfect AUROC on synthetic splice tests, confirming its suitability for detecting out-of-context breaks in long-form text.
+**Note on methodology:** An earlier version of this test used **binary** scores (1.0 for events, 0.0 for background), which artificially inflated the AUROC to 0.9818. The corrected continuous version provides an honest, full-curve evaluation.
 
-**Next Steps:** Compute AUPRC and compare with baseline (TextTiling) in future work.
+**File Reference:**
+- Original binary version: `auroc_test.py`, report `01_auroc_test_position_report.txt` (retained for historical comparison).
+- Corrected continuous version: `auroc_test_binary.py`, report `auroc_test_binary_position_report.txt` (used for the final results above).
+
+**Next Steps:** Compute AUPRC with TextTiling baseline; extend to 50+ injections for statistical robustness.
 
 ## Data Sources
 - `test_text.txt` — 315-chunk main corpus.
