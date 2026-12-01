@@ -190,6 +190,7 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 - `spliced_test.txt` — Synthetic splice test (injection at chunk 150).
 - `synthetic_choi_dataset.json` — Choi-style synthetic dataset (for negative test).
 - WikiSection dataset — downloaded from https://github.com/sebastianarnold/WikiSection (en_city_train subset used; not included in repo due to size).
+- `texttiling_boundaries.txt` — TextTiling baseline boundaries (for comparison with vMF).
 
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
