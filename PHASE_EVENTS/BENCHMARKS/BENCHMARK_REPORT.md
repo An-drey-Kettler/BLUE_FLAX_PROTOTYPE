@@ -164,6 +164,11 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 **Next Steps:** Compute AUPRC and compare with baseline (TextTiling) in future work.
 
+## Data Sources
+- `test_text.txt` — 315-chunk main corpus.
+- `spliced_test.txt` — Synthetic splice test (injection at chunk 150).
+- `synthetic_choi_dataset.json` — Choi-style synthetic dataset (for negative test).
+- WikiSection dataset — downloaded from https://github.com/sebastianarnold/WikiSection (en_city_train subset used; not included in repo due to size).
 
 ---
 *Note: This report serves as empirical validation for the vMF architecture described in the main repository README.*
