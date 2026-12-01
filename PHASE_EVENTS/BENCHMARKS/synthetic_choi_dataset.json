@@ -1,0 +1,242 @@
+[
+  {
+    "id": "doc_00",
+    "sentences": [
+      "Stars are born in nebulae.",
+      "Black holes have intense gravitational pull.",
+      "Space exploration fascinates humanity.",
+      "The universe is vast and mysterious.",
+      "On the other hand, there is a different perspective.",
+      "Dogs bark to communicate.",
+      "Dogs are loyal companions.",
+      "Training a dog requires patience.",
+      "They enjoy playing fetch in the park.",
+      "Thus, we can also look at this from a new angle.",
+      "Many people keep cats as pets.",
+      "They like to sleep in sunny spots.",
+      "Cats are furry animals.",
+      "Cats purr when they are happy."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_01",
+    "sentences": [
+      "The universe is vast and mysterious.",
+      "Space exploration fascinates humanity.",
+      "Black holes have intense gravitational pull.",
+      "Stars are born in nebulae.",
+      "Thus, we can also look at this from a new angle.",
+      "Dogs are loyal companions.",
+      "Training a dog requires patience.",
+      "Dogs bark to communicate.",
+      "They enjoy playing fetch in the park.",
+      "Thus, we can also look at this from a new angle.",
+      "Cats are furry animals.",
+      "Many people keep cats as pets.",
+      "They like to sleep in sunny spots.",
+      "Cats purr when they are happy."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_02",
+    "sentences": [
+      "They enjoy playing fetch in the park.",
+      "Training a dog requires patience.",
+      "Dogs are loyal companions.",
+      "Dogs bark to communicate.",
+      "Thus, we can also look at this from a new angle.",
+      "Space exploration fascinates humanity.",
+      "Stars are born in nebulae.",
+      "The universe is vast and mysterious.",
+      "Black holes have intense gravitational pull.",
+      "However, let's consider another aspect.",
+      "Baking requires precise measurements.",
+      "A good chef tastes as they go.",
+      "Fresh ingredients make a difference.",
+      "Cooking is a creative art."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_03",
+    "sentences": [
+      "Many people keep cats as pets.",
+      "Cats purr when they are happy.",
+      "Cats are furry animals.",
+      "They like to sleep in sunny spots.",
+      "Moving on to a related topic,",
+      "Baking requires precise measurements.",
+      "Cooking is a creative art.",
+      "A good chef tastes as they go.",
+      "Fresh ingredients make a difference.",
+      "On the other hand, there is a different perspective.",
+      "Stars are born in nebulae.",
+      "Black holes have intense gravitational pull.",
+      "Space exploration fascinates humanity.",
+      "The universe is vast and mysterious."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_04",
+    "sentences": [
+      "Fresh ingredients make a difference.",
+      "A good chef tastes as they go.",
+      "Cooking is a creative art.",
+      "Baking requires precise measurements.",
+      "Thus, we can also look at this from a new angle.",
+      "Cats are furry animals.",
+      "Many people keep cats as pets.",
+      "They like to sleep in sunny spots.",
+      "Cats purr when they are happy.",
+      "However, let's consider another aspect.",
+      "They enjoy playing fetch in the park.",
+      "Dogs bark to communicate.",
+      "Training a dog requires patience.",
+      "Dogs are loyal companions."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_05",
+    "sentences": [
+      "Black holes have intense gravitational pull.",
+      "Space exploration fascinates humanity.",
+      "Stars are born in nebulae.",
+      "The universe is vast and mysterious.",
+      "Moving on to a related topic,",
+      "Cooking is a creative art.",
+      "Fresh ingredients make a difference.",
+      "A good chef tastes as they go.",
+      "Baking requires precise measurements.",
+      "Thus, we can also look at this from a new angle.",
+      "Dogs bark to communicate.",
+      "Dogs are loyal companions.",
+      "They enjoy playing fetch in the park.",
+      "Training a dog requires patience."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_06",
+    "sentences": [
+      "Dogs are loyal companions.",
+      "They enjoy playing fetch in the park.",
+      "Training a dog requires patience.",
+      "Dogs bark to communicate.",
+      "However, let's consider another aspect.",
+      "Stars are born in nebulae.",
+      "Space exploration fascinates humanity.",
+      "The universe is vast and mysterious.",
+      "Black holes have intense gravitational pull.",
+      "Thus, we can also look at this from a new angle.",
+      "Baking requires precise measurements.",
+      "A good chef tastes as they go.",
+      "Cooking is a creative art.",
+      "Fresh ingredients make a difference."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_07",
+    "sentences": [
+      "Fresh ingredients make a difference.",
+      "Cooking is a creative art.",
+      "A good chef tastes as they go.",
+      "Baking requires precise measurements.",
+      "Moving on to a related topic,",
+      "The universe is vast and mysterious.",
+      "Black holes have intense gravitational pull.",
+      "Stars are born in nebulae.",
+      "Space exploration fascinates humanity.",
+      "Thus, we can also look at this from a new angle.",
+      "Training a dog requires patience.",
+      "They enjoy playing fetch in the park.",
+      "Dogs bark to communicate.",
+      "Dogs are loyal companions."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_08",
+    "sentences": [
+      "Space exploration fascinates humanity.",
+      "Black holes have intense gravitational pull.",
+      "The universe is vast and mysterious.",
+      "Stars are born in nebulae.",
+      "Thus, we can also look at this from a new angle.",
+      "Dogs are loyal companions.",
+      "Training a dog requires patience.",
+      "Dogs bark to communicate.",
+      "They enjoy playing fetch in the park.",
+      "Thus, we can also look at this from a new angle.",
+      "A good chef tastes as they go.",
+      "Cooking is a creative art.",
+      "Baking requires precise measurements.",
+      "Fresh ingredients make a difference."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  },
+  {
+    "id": "doc_09",
+    "sentences": [
+      "Fresh ingredients make a difference.",
+      "A good chef tastes as they go.",
+      "Cooking is a creative art.",
+      "Baking requires precise measurements.",
+      "Moving on to a related topic,",
+      "Dogs bark to communicate.",
+      "Training a dog requires patience.",
+      "They enjoy playing fetch in the park.",
+      "Dogs are loyal companions.",
+      "Thus, we can also look at this from a new angle.",
+      "Stars are born in nebulae.",
+      "The universe is vast and mysterious.",
+      "Black holes have intense gravitational pull.",
+      "Space exploration fascinates humanity."
+    ],
+    "boundaries": [
+      0,
+      4,
+      9
+    ]
+  }
+]
