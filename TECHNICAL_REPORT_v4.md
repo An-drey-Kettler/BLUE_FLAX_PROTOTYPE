@@ -38,7 +38,7 @@ As detailed in `SPLICE_TEST_REPORT.md` (Section 5), the monitor detected 0 event
 As detailed in `BENCHMARK_REPORT.md` (Section 10), we tested the vMF monitor on 5 articles from WikiSection (en_city_train) with ground-truth boundaries. The monitor achieved **high precision (0.75–1.0)** but **low recall (0.17–0.20)**, consistent with its conservative design.
 
 ### 3.5. TextTiling Baseline Comparison
-As detailed in `BENCHMARK_REPORT.md` (Section 12), TextTiling detected **14 boundaries** vs. **13 vMF events** on the same corpus. This confirms that the vMF monitor is not over- or under-segmenting relative to a well-established baseline, while providing additional semantic classification.
+As detailed in `BENCHMARK_REPORT.md` (Section 12), we compared the vMF monitor with TextTiling on 5 WikiSection articles. TextTiling is a dense segmenter (49 boundaries on San Sebastián, recall 0.86, precision 0.61), while vMF is a conservative drift detector (4 events, precision 0.75, recall 0.17). The two methods serve different engineering roles: TextTiling excels at structural segmentation, vMF excels at context-aware drift detection with high precision.
 
 ## 4. Discussion: Scope and Limitations
 - **Scope:** The vMF monitor is designed for long-horizon dialogue (50+ chunks) and gradual context drift.
