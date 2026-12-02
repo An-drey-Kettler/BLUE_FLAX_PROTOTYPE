@@ -1,7 +1,7 @@
 # PROJECT_BLUE_FLAX: Technical Report v4 (Final)
 
 **Date:** December 2, 2026  
-**Authors:** Andrey Kettler (Operator) & SAINT/Architect (LLM, Co-author)  
+**Authors:** Andrey Kettler (Human, Operator) & SAINT/Architect (LLM, Co-author)  
 **Status:** Final (for external review and investor diligence)
 
 ## 1. Abstract
