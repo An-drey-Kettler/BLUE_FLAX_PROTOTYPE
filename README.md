@@ -20,8 +20,8 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`test_text.2.txt`** — (Raw Log) Internal laboratory log used for adaptive noise filter validation (116 chunks). Note: This file reflects the project's raw working process, including internal dialogue and code evolution, not a curated dataset.
 * **`TECHNICAL_REPORT_v4.md`** — (Final) Comprehensive technical report summarizing the vMF framework, all empirical benchmarks (ablation, splice, AUROC, WikiSection, TextTiling), and future work. For external review.
 * **`PHASE_EVENTS/BENCHMARKS/auroc_test.py`** — Automated AUROC test for splice injections (reproduces 0.9818 AUROC).
-* **`PHASE_EVENTS/BENCHMARKS/eval_segmentation_pipeline.py`** — Pk/WindowDiff evaluation tool for WikiSection (and other segmentation datasets).
 * **`PHASE_EVENTS/BENCHMARKS/auroc_test_binary.py`** — Continuous Z-score AUROC/AUPRC test (produces honest 0.9801 AUROC and 0.2505 AUPRC). The original binary version (`auroc_test.py`) is retained for historical comparison.
+* **`PHASE_EVENTS/BENCHMARKS/eval_segmentation_pipeline.py`** — Pk/WindowDiff evaluation tool for WikiSection (and other segmentation datasets).
 
 ## Outputs
 
