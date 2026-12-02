@@ -21,6 +21,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`TECHNICAL_REPORT_v3.md`** — (Final) Comprehensive technical report summarizing the vMF framework, all empirical benchmarks (ablation, splice, AUROC, WikiSection), and future work. For external review.
 * **`PHASE_EVENTS/BENCHMARKS/auroc_test.py`** — Automated AUROC test for splice injections (reproduces 0.9818 AUROC).
 * **`PHASE_EVENTS/BENCHMARKS/eval_segmentation_pipeline.py`** — Pk/WindowDiff evaluation tool for WikiSection (and other segmentation datasets).
+* **`PHASE_EVENTS/BENCHMARKS/auroc_test_binary.py`** — Continuous Z-score AUROC/AUPRC test (produces honest 0.9801 AUROC and 0.2505 AUPRC). The original binary version (`auroc_test.py`) is retained for historical comparison.
 
 ## Outputs
 
