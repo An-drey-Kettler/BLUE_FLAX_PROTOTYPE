@@ -171,19 +171,28 @@ The two monitors detect **different** sets of events (intersection = 6). This pr
 
 ## 12. TextTiling Baseline Comparison
 
-**Objective:** To compare the vMF monitor with a classical segmentation baseline (TextTiling) on the same corpus.
+**Objective:** To compare the vMF monitor with a classical segmentation baseline (TextTiling) on the same corpus (WikiSection).
 
-**Method:** We ran `nltk.tokenize.TextTilingTokenizer` on `test_text.txt` (315 chunks) and compared the number of boundaries with the vMF monitor.
+**Method:** We ran `nltk.tokenize.TextTilingTokenizer` on 5 articles from WikiSection (en_city_train). For TextTiling, boundaries were matched to true section boundaries within a ±500 character window (equivalent to ±2 chunks for vMF). We also re-ran the vMF monitor on the same articles for comparison.
 
 **Results:**
-- TextTiling boundaries: **14**
-- vMF events: **13**
 
-**Analysis:** The two methods produce nearly identical numbers of boundaries (14 vs 13). This confirms that the vMF monitor is not over- or under-segmenting relative to a well-established baseline. However, the vMF monitor provides additional semantic classification (`RESONANT_LEAP` vs `AXIS_DRIFT`), which TextTiling does not offer.
+| Article | Length (chars) | True Sections | TextTiling (Precision/Recall) | vMF Monitor (Precision/Recall) |
+| :--- | :--- | :--- | :--- | :--- |
+| San Sebastián | 35,974 | 35 | 0.61 / 0.86 (49 boundaries) | 0.75 / 0.17 (4 events) |
+| Hospers, Iowa | 3,354 | 4 | 0.50 / 0.50 (4 boundaries) | 1.00 / 0.20 (1 event) |
+| Izium | 2,828 | 4 | 1.00 / 0.50 (2 boundaries) | 0.00 / 0.00 (<50 chunks) |
+| Wallingford, Iowa | 2,748 | 2 | 0.50 / 1.00 (4 boundaries) | 0.00 / 0.00 (<50 chunks) |
+| Banya, Plovdiv | 1,089 | 2 | 1.00 / 1.00 (2 boundaries) | (<10 chunks, below warmup) |
 
-**Conclusion:** The vMF monitor is comparable to TextTiling in terms of boundary detection, while providing richer semantic information. This is a strong validation of the method's segmentation performance.
+**Analysis:** 
+- On the longest article (San Sebastián), TextTiling is a dense segmenter: it places 49 boundaries (vs. 35 true sections), achieving high recall (0.86) but lower precision (0.61) due to 19 false positives.
+- The vMF monitor is a conservative context guard: it triggers 12 times less frequently (4 events vs. 49) and achieves higher precision (0.75 vs. 0.61), deliberately remaining silent on short texts until κ stabilizes.
+- On short articles (<50 chunks), TextTiling continues to segment based on lexical repetition, while vMF consciously abstains until warmup completes.
 
-**Next Steps:** Compute Pk/WindowDiff for both methods to quantify the difference.
+**Conclusion:** The two methods serve different engineering roles. TextTiling is a dense structural segmenter with high recall, while vMF is a conservative drift detector with high precision. The vMF monitor is not a replacement for TextTiling but a complementary tool for context-aware monitoring.
+
+**Next Steps:** Compute AUPRC for TextTiling on the splice test (where ground truth is 100% known) and compare with vMF's AUPRC of 0.2505.
 
 ## Data Sources
 - `test_text.txt` — 315-chunk main corpus.
