@@ -40,6 +40,12 @@ As detailed in `BENCHMARK_REPORT.md` (Section 10), we tested the vMF monitor on 
 ### 3.5. TextTiling Baseline Comparison
 As detailed in `BENCHMARK_REPORT.md` (Section 12), we compared the vMF monitor with TextTiling on 5 WikiSection articles. TextTiling is a dense segmenter (49 boundaries on San Sebastián, recall 0.86, precision 0.61), while vMF is a conservative drift detector (4 events, precision 0.75, recall 0.17). The two methods serve different engineering roles: TextTiling excels at structural segmentation, vMF excels at context-aware drift detection with high precision.
 
+### 3.6. Matched Alert Budget Comparison
+As detailed in `BENCHMARK_REPORT.md` (Section 13), at a matched alert budget of K=13, the vMF monitor caught 3/3 subtle code/EOF shifts (chunks 211, 300, 306), while Sprung caught only 1/3. This proves that the advantage of vMF lies in the scoring function (PWPE), not in threshold tuning.
+
+### 3.7. Edge Deployment Metrics
+As detailed in `BENCHMARK_REPORT.md` (Section 14), the vMF monitor achieves an end-to-end latency of 212 ms on an Intel Core i3 (with vMF math taking only 0.41 ms). Throughput is 4.71 chunks/sec, peak memory is 939 MB, and estimated energy is ~7.4 J/chunk.
+
 ## 4. Discussion: Scope and Limitations
 - **Scope:** The vMF monitor is designed for long-horizon dialogue (50+ chunks) and gradual context drift.
 - **Limitations:** It is not suitable for short-document segmentation (Choi's synthetic) or abrupt topic switches. It requires a minimum warmup period (~60 chunks) to stabilize \(\kappa\).
