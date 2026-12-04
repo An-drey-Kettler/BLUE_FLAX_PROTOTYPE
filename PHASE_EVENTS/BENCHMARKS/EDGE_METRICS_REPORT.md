@@ -27,4 +27,4 @@
 
 **Analysis:** The vMF math itself is practically free (0.41 ms), taking only 0.19% of the total processing time. The end-to-end latency (212 ms) is dominated by the embedding step (SentenceTransformer on CPU). Throughput (4.71 chunks/sec) is 5–8 times faster than human reading speed, enabling real-time monitoring. Peak memory (939 MB) is modest and can be further reduced by exporting the encoder to ONNX/INT8.
 
-*Raw data: see `EDGE_METRICS_REPORT.txt` and `MATCHED_BUDGET_REPORT.txt` in this directory.*
+*Raw data: see `EDGE_METRICS_REPORT.txt` in this directory.*
