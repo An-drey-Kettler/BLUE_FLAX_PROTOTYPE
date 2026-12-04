@@ -31,3 +31,5 @@
 - VMF: 3/3 (211, 300, 306)
 
 **Conclusion:** At the strict budget (K=13), vMF catches all 3 subtle shifts, while Sprung catches only 1. This proves that the advantage of vMF lies in the scoring function (PWPE), not in threshold tuning.
+
+*Raw data: see `MATCHED_BUDGET_REPORT.txt` in this directory.*
