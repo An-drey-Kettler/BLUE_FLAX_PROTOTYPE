@@ -1,0 +1,37 @@
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python matched_budget_benchmark.py
+========================================================================
+PROJECT_BLUE_FLAX — Matched Alert Budget Benchmark (SPRUNG vs VMF)
+========================================================================
+[*] Loading encoder: paraphrase-multilingual-MiniLM-L12-v2...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 625.86it/s]
+[*] Corpus: test_text.txt | Total chunks: 315
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2523.92it/s]
+[*] Baseline default alerts (dist >= 0.45): 221 / 315
+[*] VMF default alerts (Z >= 2.0)        : 13 / 315
+[*] Annotated reference transitions      : [80, 96, 136, 140, 209, 211, 227, 237, 238, 239, 300, 304, 306]
+
+------------------------------------------------------------------------
+SCENARIO A: STRICT MATCHED BUDGET (K = 13 alerts, 4.1% alert rate)
+------------------------------------------------------------------------
+Effective thresholds -> SPRUNG dist >= 0.7613 | VMF Z >= 2.0149
+SPRUNG Top-13 alerts : [28, 80, 81, 116, 153, 164, 169, 192, 193, 262, 306, 308, 313]
+VMF Top-13 alerts    : [80, 96, 136, 140, 209, 211, 227, 237, 238, 239, 300, 304, 306]
+Overlap between methods : 2 / 13 chunks -> [80, 306]
+SPRUNG unique picks     : [28, 81, 116, 153, 164, 169, 192, 193, 262, 308, 313]
+VMF unique picks        : [96, 136, 140, 209, 211, 227, 237, 238, 239, 300, 304]
+
+Capture of subtle code/EOF shifts [211, 300, 306] at K=13:
+  - SPRUNG caught: 1/3 -> [306]
+  - VMF caught   : 3/3 -> [211, 300, 306]
+
+------------------------------------------------------------------------
+SCENARIO B: HIGH MATCHED BUDGET (K = 221 alerts, 70.2% alert rate)
+------------------------------------------------------------------------
+Effective thresholds -> SPRUNG dist >= 0.4510 | VMF Z >= -0.7637
+Overlap between methods : 174 / 221 chunks (78.7% agreement)
+Capture of subtle code/EOF shifts [211, 300, 306] at K=221:
+  - SPRUNG caught: 3/3 -> [211, 300, 306]
+  - VMF caught   : 3/3 -> [211, 300, 306]
+========================================================================
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$
+
