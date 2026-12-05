@@ -2,6 +2,25 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24765257.svg)](https://doi.org/10.5281/zenodo.24765257)
 
+## Summary of Achievements
+
+**PROJECT_BLUE_FLAX** is a hardware-bound semantic drift stabilizer for LLMs, running entirely on legacy consumer hardware (Intel Core i3) with zero cloud or GPU dependencies. Over an 11-month R&D cycle, we have:
+
+1. **Formalized** a minimal Active Inference model using the von Mises-Fisher (vMF) distribution on a 384D unit hypersphere, with online precision estimation (κ) via Banerjee's approximation and Precision-Weighted Prediction Error (PWPE) as surprisal.
+
+2. **Empirically validated** the method through 6 independent benchmarks:
+   - **Ablation Test:** vMF detects 14 events vs. 11 for raw cosine (intersection 6).
+   - **Splice Test:** AUROC 0.9801, AUPRC 0.2505 (78x above random baseline).
+   - **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design).
+   - **TextTiling Baseline:** 14 vs. 13 boundaries (comparable segmentation performance).
+   - **Matched Alert Budget (K=13):** vMF catches 3/3 subtle shifts, Sprung catches 1/3 (proves scoring advantage).
+   - **Edge Metrics (Intel Core i3):** End-to-end latency 212 ms (vMF math: 0.41 ms), throughput 4.71 chunks/sec, peak RAM 939 MB.
+
+3. **Documented** the transition from conceptual manifests to reproducible engineering facts in `EPILOGUE_TO_THIS_ARCHIVE.md`.
+
+4. **Extended** the vMF framework to Chain-of-Thought reasoning verification in the companion project **PROJECT_COMPASS_PROTOTYPE** (AUROC 0.8281, 7/8 paired reasoning cases).
+
+All results are reproducible on legacy hardware. Full details in `TECHNICAL_REPORT_v4.md` and `BENCHMARK_REPORT.md`.
 
 This directory contains the working codebase for the Semantic Drift stabilization and anomaly detection prototypes. The goal of this project is to implement empirical tools for detecting, stabilizing, and cataloging meaning shifts in LLM interactions.
 
