@@ -20,7 +20,7 @@
 
 4. **Extended** the vMF framework to Chain-of-Thought reasoning verification in the companion project **PROJECT_COMPASS_PROTOTYPE**, achieving **8/8** on base reasoning cases and **100/100** on adversarial paraphrased ProntoQA (AUROC 0.9991).
 
-5. **Unified** the stream and reasoning guards into **BARCHER_GUARD** (dual-circuit edge guardrail, 0.303 ms math overhead, 935.6 MB peak RAM). See [BARCHER_GUARD](https://github.com/An-drey-Kettler/BARCHER_GUARD).
+5. **Unified** the stream and reasoning guards into **BARCHER_GUARD** (dual-circuit edge guardrail, 0.303 ms math overhead, 935.6 MB peak RAM). See [BARCHER_GUARD](https://github.com/An-drey-Kettler/BARCHER_GUARD); DOI: 10.5281/zenodo.24888062.
 
 All results are reproducible on legacy hardware. Full details in TECHNICAL_REPORT_v4.md, BENCHMARK_REPORT.md, and in PROJECT_COMPASS_PROTOTYPE.
 
