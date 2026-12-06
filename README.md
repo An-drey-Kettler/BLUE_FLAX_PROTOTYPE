@@ -20,7 +20,9 @@
 
 4. **Extended** the vMF framework to Chain-of-Thought reasoning verification in the companion project **PROJECT_COMPASS_PROTOTYPE** (AUROC 0.8281, 7/8 paired reasoning cases).
 
-All results are reproducible on legacy hardware. Full details in `TECHNICAL_REPORT_v4.md` and `BENCHMARK_REPORT.md`.
+5. **Extended** the vMF framework to Chain-of-Thought reasoning verification in the companion project **PROJECT_COMPASS_PROTOTYPE**, achieving **8/8** on base reasoning cases and **100/100** on adversarial paraphrased ProntoQA (AUROC 0.9991).
+
+All results are reproducible on legacy hardware. Full details in TECHNICAL_REPORT_v4.md, BENCHMARK_REPORT.md, and in PROJECT_COMPASS_PROTOTYPE.
 
 This directory contains the working codebase for the Semantic Drift stabilization and anomaly detection prototypes. The goal of this project is to implement empirical tools for detecting, stabilizing, and cataloging meaning shifts in LLM interactions.
 
