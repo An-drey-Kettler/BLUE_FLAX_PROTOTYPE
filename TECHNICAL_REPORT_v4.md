@@ -69,6 +69,7 @@ Future work will focus on:
 - Testing on the full WikiSection dataset (38,000 articles).
 - Developing a logic-aware encoder to resolve symbolic negation cases (e.g., `A * B != B * A`).
 - Integrating with Active Inference frameworks for real-time agent monitoring.
-
+- **Extended** to Chain-of-Thought reasoning verification in `PROJECT_COMPASS_PROTOTYPE` (8/8 base, 100/100 adversarial, AUROC 0.9991).
+  
 ---
 *This report is a living document. Feedback is welcome.*
