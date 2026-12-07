@@ -1,1 +1,19 @@
-Benchmark scripts
+# Benchmark & Evaluation Scripts
+
+This folder contains the benchmark and evaluation scripts used to produce the results reported in `BENCHMARK_REPORT.md` and `TECHNICAL_REPORT_v4.md`.
+
+- `ablation_test.py` — Ablation test (vMF vs Raw Cosine).
+- `auroc_test_binary.py` — AUROC/AUPRC splice test (continuous Z-score).
+- `matched_budget_benchmark.py` — Matched alert budget comparison (vMF vs Sprung).
+- `benchmark_comparison.py` — Original benchmark comparison (sprung vs vmf).
+- `texttiling_baseline.py` — TextTiling baseline (boundary detection).
+- `texttiling_wikisection.py` — TextTiling on WikiSection (ground truth).
+- `edge_metrics_benchmark.py` — Edge hardware metrics (latency, throughput, memory).
+- `eval_segmentation_pipeline.py` — Pk/WindowDiff evaluation.
+- `synthetic_choi_generator.py` / `synthetic_choi_test.py` — Choi's synthetic dataset tests.
+- `splice_test_generator.py` — Synthetic splice injection generator.
+- `verify_letter03.py` / `verify_letter03_seeds.py` — Permutation test verification.
+- `vmf_scorer.py` — Adapter for vMF as a scorer.
+- ... (and other supporting scripts)
+
+**Note:** All scripts use the same encoder (`paraphrase-multilingual-MiniLM-L12-v2`) and corpus (`test_text.txt`), unless otherwise specified.
