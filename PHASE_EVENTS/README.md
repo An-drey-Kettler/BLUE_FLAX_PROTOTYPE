@@ -8,7 +8,7 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `live_vmf_rolling_chunk_report.txt` — vMF report (rolling Z-score, chunk mode).
 - `live_vmf_test_text_report.txt` — vMF report (test corpus).
 - `spliced_report.txt` — vMF report (spliced corpus).
-- `wiki_report.txt` — vMF report (Wikipedia article).
+- `wiki_report.txt` — vMF report (Wikipedia article "Artificial Intelligence", 19 events).
 
 ## BENCHMARKS/
 - `ABLATION_TEST_VMF.txt` — Ablation test (vMF vs Raw Cosine).
@@ -24,4 +24,3 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `spliced_report.txt` — Splice test raw log.
 - `synthetic_choi_dataset.json` — Choi's synthetic dataset.
 - `texttiling_boundaries.txt` — TextTiling boundaries.
-- `wiki_report.txt` — vMF report (Wikipedia article "Artificial Intelligence", 19 events).
