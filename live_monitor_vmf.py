@@ -50,6 +50,23 @@ def is_noise_line(line):
         return True
     return False
 
+def smart_chunk_text(text, max_chars=350, min_chars=60):
+    """Sentence-aware chunking (same logic as vector_stabilizer_v3/v4)."""
+    sentences = re.split(r'(?<=[.!?…])\s+|\n+', text.strip())
+    chunks, cur = [], ""
+    for s in sentences:
+        s = s.strip()
+        if not s:
+            continue
+        if len(cur) + len(s) + 1 <= max_chars:
+            cur = f"{cur} {s}".strip()
+        else:
+            if len(cur) >= min_chars:
+                chunks.append(cur)
+            cur = s
+    if len(cur) >= min_chars:
+        chunks.append(cur)
+    return chunks
 
 # ---------------------------------------------------------------------------
 # CLI COMPATIBILITY: mirror sprung's interface
@@ -94,6 +111,17 @@ def parse_args(argv=None):
         help="Rolling history window size for Z-score and median kappa",
     )
     p.add_argument(
+        "--z-mode",
+        choices=["rolling", "global"],
+        default="rolling",
+        help="Z-score mode: rolling (streaming) or global (batch, reproduces v4)",
+    )
+    p.add_argument(
+        "--chunk-mode",
+        action="store_true",
+        help="Chunk text via smart_chunk_text (sentence-aware, 350 chars) instead of line-by-line",
+    )
+    p.add_argument(
         "--report",
         default="PHASE_EVENTS/live_vmf_report.txt",
         help="Report output path (compare with sprung logs)",
@@ -110,18 +138,23 @@ def parse_args(argv=None):
 # Core online state
 # ---------------------------------------------------------------------------
 class VMFMonitor:
-    def __init__(self, encoder_name, beta=0.85, warmup=5, z_threshold=2.0, window=500):
-        self.model = SentenceTransformer(encoder_name)
+    def __init__(self, encoder_name, beta=0.85, warmup=5, z_threshold=2.0, window=500, z_mode="rolling"):
+        if isinstance(encoder_name, str):
+            self.model = SentenceTransformer(encoder_name)
+        else:
+            self.model = encoder_name
         self.d = self.model.get_embedding_dimension()
         self.beta = beta
         self.warmup = warmup
         self.z_threshold = z_threshold
+        self.z_mode = z_mode
+        self.window = window
+        self.pwpe_hist = deque(maxlen=window)
+        self.kappa_hist = deque(maxlen=window)
         self.running_vec = None
         self.mu = None
         self.kappa_prev = None
         self.n = 0
-        self.pwpe_hist = deque(maxlen=window)
-        self.kappa_hist = deque(maxlen=window)
 
     def _unit(self, v):
         n = np.linalg.norm(v)
@@ -158,18 +191,21 @@ class VMFMonitor:
         # Evaluate Z-score after warmup against prior history
         z = 0.0
         cls = "WARMUP" if self.n <= self.warmup else "NORMAL"
-        if self.n > self.warmup and len(self.pwpe_hist) >= 3:
-            arr = np.array(self.pwpe_hist)
-            m, s = float(arr.mean()), float(arr.std()) + 1e-8
-            z = (pwpe - m) / s
-            if z >= self.z_threshold:
-                k_med = float(np.median(self.kappa_hist)) if self.kappa_hist else kappa
-                cls = "RESONANT_LEAP" if kappa >= k_med else "AXIS_DRIFT"
+        if self.n > self.warmup:
+            self.pwpe_hist.append(pwpe)          # всегда копим (нужно для global)
+            if len(self.pwpe_hist) >= 3:
+                if self.z_mode == "global":
+                    arr = np.array(self.pwpe_hist)          # весь массив = эталон v4
+                else:  # rolling
+                    arr = np.array(list(self.pwpe_hist)[-self.window:])
+                m, s = float(arr.mean()), float(arr.std()) + 1e-8
+                z = (pwpe - m) / s
+                if z >= self.z_threshold:
+                    k_med = float(np.median(self.kappa_hist)) if self.kappa_hist else kappa
+                    cls = "RESONANT_LEAP" if kappa >= k_med else "AXIS_DRIFT"
 
         self.kappa_prev = kappa
-        self.kappa_hist.append(kappa)
-        if self.n > self.warmup:
-            self.pwpe_hist.append(pwpe)
+        self.kappa_hist.append(kappa)        
 
         return dict(
             idx=self.n,
@@ -219,29 +255,43 @@ def run(args):
         warmup=args.warmup,
         z_threshold=args.z_threshold,
         window=args.window,
+        z_mode=args.z_mode,
     )
     events = []
-    stream = sys.stdin if args.input == "-" else open(args.input, "r", encoding="utf-8")
-    try:
-        for raw in stream:
-            line = raw.rstrip("\n")
-            if is_noise_line(line):
-                continue
-            res = mon.step(line)
-            if not args.quiet:
-                print(
-                    f"[{res['idx']:>4}] {res['cls']:<14} drift={res['drift']:.4f} "
-                    f"kappa={res['kappa']:.2f} pwpe={res['pwpe']:.4f} z={res['z']:.2f}",
-                    flush=True,
-                )
-            if res["cls"] in ("RESONANT_LEAP", "AXIS_DRIFT"):
-                events.append(res)
-    finally:
-        if stream is not sys.stdin:
-            stream.close()
+
+    def emit(text):
+        res = mon.step(text)
+        if not args.quiet:
+            print(
+                f"[{res['idx']:>4}] {res['cls']:<14} drift={res['drift']:.4f} "
+                f"kappa={res['kappa']:.2f} pwpe={res['pwpe']:.4f} z={res['z']:.2f}",
+                flush=True,
+            )
+        if res["cls"] in ("RESONANT_LEAP", "AXIS_DRIFT"):
+            events.append(res)
+
+    if args.chunk_mode:
+        if args.input == "-":
+            text = sys.stdin.read()
+        else:
+            with open(args.input, "r", encoding="utf-8") as f:
+                text = f.read()
+        for ch in smart_chunk_text(text):
+            emit(ch)
+    else:
+        stream = sys.stdin if args.input == "-" else open(args.input, "r", encoding="utf-8")
+        try:
+            for raw in stream:
+                line = raw.rstrip("\n")
+                if is_noise_line(line):
+                    continue
+                emit(line)
+        finally:
+            if stream is not sys.stdin:
+                stream.close()
+
     export_report(events, args.report, args.encoder, args.warmup, args.z_threshold)
 
 
 if __name__ == "__main__":
     run(parse_args())
-
