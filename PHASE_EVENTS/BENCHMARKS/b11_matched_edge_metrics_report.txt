@@ -1,0 +1,14 @@
+====================================================================================
+PROJECT_BLUE_FLAX — Item B11 Audit: Matched Pipeline Edge Hardware Benchmark
+Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Chunker: smart_chunk_text (315 chunks)
+====================================================================================
+Post-Warmup Measured Chunks : 305 (after 10 warmup chunks)
+End-to-End Latency Mean     : 228.13 ms/chunk
+End-to-End Latency p50      : 184.75 ms/chunk
+End-to-End Latency p95      : 484.57 ms/chunk
+End-to-End Latency p99      : 559.52 ms/chunk
+Sustained Throughput        : 4.38 chunks/s (1236 chars/s)
+Peak Process Memory (RSS)   : 1404.5 MB (CPU-only, offline)
+Total Benchmark Wall-Time   : 139.55 s
+====================================================================================
+08.12.2026 @ 06:16 local time, Beacon-3 & Kettler
