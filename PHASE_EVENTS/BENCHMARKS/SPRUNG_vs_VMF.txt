@@ -1,0 +1,249 @@
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python benchmark_comparison.py
+[*] Loading encoder: paraphrase-multilingual-MiniLM-L12-v2...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 677.41it/s]
+[*] Reading and chunking test_text.txt...
+[*] Running SPRUNG baseline (fixed threshold)...
+[*] Running VMF adaptive radar (--chunk-mode --z-mode global)...
+Loading weights: 100%|█████████████████████| 199/199 [00:00<00:00, 2532.61it/s]
+
+==================================================
+ EMPIRICAL BENCHMARK: SPRUNG vs VMF
+==================================================
+Total chunks:              315
+Sprung events (dist>=0.45): 221
+VMF events (Z>=2.0):    13
+Intersection (both agree): 10
+--------------------------------------------------
+
+[+] Events detected by BOTH (High Confidence):
+    Chunk 080: Вуд строит идеальный двигатель внутреннего сгорания, бесконечно шлифуя форму пор...
+    Chunk 096: А если он этого не понял, он уже в нём, в ней, в яме. О: Точно. И в этом — приго...
+    Chunk 136: Она участвует в обмене информацией как полноценный узел, оставляющий уникальный ...
+    Chunk 140: В радиоделе этот «почерк» называется Fist (рука телеграфиста). Даже на одном и т...
+    Chunk 209: Если вы скопируете содержимое этих файлов прямо в один текстовый файл (разделив ...
+    Chunk 227: import numpy as np import matplotlib.pyplot as plt import math from collections ...
+    Chunk 237: plt.show() if __name__ == "__main__": process_text_file('test_text.txt') =======...
+    Chunk 238: Терминал твоей «Аси» выдал единственный математически верный результат, потому ч...
+    Chunk 239: Контур проверен, истинный ROOT на столе. Почему не включил? Причина? Ну скажи же...
+    Chunk 304: (Примечание: в v2 при переносе кода потерялись индексы [0] при инициализации мас...
+
+[-] Events detected ONLY by SPRUNG (Fixed threshold missed by vMF):
+    Chunk 001
+    Chunk 002
+    Chunk 006
+    Chunk 009
+    Chunk 010
+    Chunk 011
+    Chunk 012
+    Chunk 013
+    Chunk 014
+    Chunk 015
+    Chunk 016
+    Chunk 017
+    Chunk 018
+    Chunk 019
+    Chunk 020
+    Chunk 021
+    Chunk 022
+    Chunk 024
+    Chunk 025
+    Chunk 026
+    Chunk 027
+    Chunk 028
+    Chunk 030
+    Chunk 031
+    Chunk 032
+    Chunk 035
+    Chunk 036
+    Chunk 037
+    Chunk 038
+    Chunk 039
+    Chunk 040
+    Chunk 041
+    Chunk 042
+    Chunk 046
+    Chunk 047
+    Chunk 048
+    Chunk 049
+    Chunk 050
+    Chunk 051
+    Chunk 052
+    Chunk 053
+    Chunk 055
+    Chunk 056
+    Chunk 059
+    Chunk 060
+    Chunk 061
+    Chunk 062
+    Chunk 063
+    Chunk 064
+    Chunk 065
+    Chunk 066
+    Chunk 067
+    Chunk 068
+    Chunk 069
+    Chunk 071
+    Chunk 072
+    Chunk 073
+    Chunk 074
+    Chunk 076
+    Chunk 077
+    Chunk 078
+    Chunk 079
+    Chunk 081
+    Chunk 082
+    Chunk 083
+    Chunk 084
+    Chunk 085
+    Chunk 087
+    Chunk 094
+    Chunk 095
+    Chunk 098
+    Chunk 099
+    Chunk 101
+    Chunk 102
+    Chunk 106
+    Chunk 107
+    Chunk 108
+    Chunk 109
+    Chunk 110
+    Chunk 111
+    Chunk 112
+    Chunk 113
+    Chunk 114
+    Chunk 115
+    Chunk 116
+    Chunk 117
+    Chunk 118
+    Chunk 119
+    Chunk 121
+    Chunk 122
+    Chunk 124
+    Chunk 125
+    Chunk 126
+    Chunk 127
+    Chunk 128
+    Chunk 129
+    Chunk 130
+    Chunk 132
+    Chunk 135
+    Chunk 138
+    Chunk 139
+    Chunk 141
+    Chunk 142
+    Chunk 143
+    Chunk 144
+    Chunk 145
+    Chunk 146
+    Chunk 147
+    Chunk 149
+    Chunk 151
+    Chunk 152
+    Chunk 153
+    Chunk 154
+    Chunk 156
+    Chunk 157
+    Chunk 158
+    Chunk 159
+    Chunk 160
+    Chunk 163
+    Chunk 164
+    Chunk 165
+    Chunk 166
+    Chunk 168
+    Chunk 169
+    Chunk 170
+    Chunk 171
+    Chunk 172
+    Chunk 173
+    Chunk 174
+    Chunk 175
+    Chunk 176
+    Chunk 177
+    Chunk 178
+    Chunk 179
+    Chunk 180
+    Chunk 181
+    Chunk 182
+    Chunk 183
+    Chunk 184
+    Chunk 185
+    Chunk 188
+    Chunk 189
+    Chunk 190
+    Chunk 191
+    Chunk 192
+    Chunk 193
+    Chunk 194
+    Chunk 195
+    Chunk 196
+    Chunk 200
+    Chunk 205
+    Chunk 208
+    Chunk 210
+    Chunk 213
+    Chunk 215
+    Chunk 219
+    Chunk 226
+    Chunk 228
+    Chunk 229
+    Chunk 231
+    Chunk 232
+    Chunk 235
+    Chunk 236
+    Chunk 240
+    Chunk 241
+    Chunk 242
+    Chunk 243
+    Chunk 244
+    Chunk 245
+    Chunk 246
+    Chunk 247
+    Chunk 248
+    Chunk 250
+    Chunk 251
+    Chunk 252
+    Chunk 253
+    Chunk 256
+    Chunk 257
+    Chunk 258
+    Chunk 261
+    Chunk 262
+    Chunk 263
+    Chunk 264
+    Chunk 265
+    Chunk 267
+    Chunk 270
+    Chunk 272
+    Chunk 274
+    Chunk 277
+    Chunk 279
+    Chunk 280
+    Chunk 281
+    Chunk 282
+    Chunk 283
+    Chunk 284
+    Chunk 285
+    Chunk 286
+    Chunk 287
+    Chunk 290
+    Chunk 292
+    Chunk 298
+    Chunk 299
+    Chunk 303
+    Chunk 305
+    Chunk 307
+    Chunk 308
+    Chunk 309
+    Chunk 310
+    Chunk 312
+    Chunk 313
+    Chunk 314
+
+[+] Events detected ONLY by VMF (Adaptive precision caught):
+    Chunk 211
+    Chunk 300
+    Chunk 306
+
+==================================================
+Benchmark complete. Ready for technical report.

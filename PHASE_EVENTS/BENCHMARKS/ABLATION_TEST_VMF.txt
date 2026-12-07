@@ -1,0 +1,30 @@
+[*] Loading encoder: paraphrase-multilingual-MiniLM-L12-v2...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 623.27it/s]
+[*] Chunks: 315
+
+==================================================
+ ABLATION TEST: VMF (with κ) vs RAW COSINE (no κ)
+==================================================
+VMF events (Z>=2.0):  14
+Raw events (Z>=2.0):  11
+Intersection:                  6
+
+[+] Events detected ONLY by VMF:
+    Chunk 005
+    Chunk 006
+    Chunk 095
+    Chunk 135
+    Chunk 139
+    Chunk 226
+    Chunk 236
+    Chunk 299
+
+[+] Events detected ONLY by RAW:
+    Chunk 037
+    Chunk 185
+    Chunk 191
+    Chunk 306
+    Chunk 313
+==================================================
+29.11.26 15:24 Kamchatka local time
+==================================================
