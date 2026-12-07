@@ -46,6 +46,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`PHASE_EVENTS/BENCHMARKS/edge_metrics_benchmark.py`** — End-to-end edge hardware benchmark (latency, throughput, memory, energy) for Intel Core i3.
 * **`PHASE_EVENTS/BENCHMARKS/matched_budget_benchmark.py`** — Matched alert budget comparison (vMF vs Sprung at K=13 and K=221).
 * **`PHASE_EVENTS/BENCHMARKS/eval_segmentation_pipeline.py`** — Pk/WindowDiff evaluation tool for WikiSection (and other segmentation datasets).
+* **`scripts/`** — Benchmark and evaluation scripts (see `scripts/README.md` for full list). All scripts used to produce the results in `BENCHMARK_REPORT.md` and `TECHNICAL_REPORT_v4.md`.
 
 ## Outputs
 
