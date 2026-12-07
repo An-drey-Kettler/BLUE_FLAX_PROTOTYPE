@@ -15,5 +15,7 @@ This folder contains the benchmark and evaluation scripts used to produce the re
 - `verify_letter03.py` / `verify_letter03_seeds.py` — Permutation test verification.
 - `vmf_scorer.py` — Adapter for vMF as a scorer.
 - ... (and other supporting scripts)
+- `audit_b8_baselines.py` — B8 & B13 audit (bootstrap 95% CI + baselines for AUROC).
+- `audit_b11_edge_matched.py` — B11 audit (matched pipeline edge metrics: mean/p50/p95/p99 latencies).
 
 **Note:** All scripts use the same encoder (`paraphrase-multilingual-MiniLM-L12-v2`) and corpus (`test_text.txt`), unless otherwise specified.
