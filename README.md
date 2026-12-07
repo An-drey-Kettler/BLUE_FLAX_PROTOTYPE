@@ -69,7 +69,8 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - **AUROC/AUPRC (Splice Test):** AUROC 0.9801, AUPRC 0.2505 (78x above random baseline). See `PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md` (Section 11).
 - **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design). See Section 10.
 - **TextTiling Baseline:** 14 boundaries vs. 13 vMF events (comparable performance). See Section 12.
-  
+- **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9801, AUPRC 0.2505 (17 positives, 5,304 samples).  
+
 ## Quick Start
 
 To initialize the local vector-space environment and execute the stabilization analyzers, clone the archive, create a virtual environment, and install the required dependencies:
