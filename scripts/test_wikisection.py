@@ -1,0 +1,90 @@
+#!/usr/bin/env python3
+# -*- coding: utf-8 -*-
+"""
+test_wikisection.py — Test vMF segmentation on WikiSection dataset.
+PROJECT_BLUE_FLAX | Architect & Operator
+"""
+import json
+import numpy as np
+from live_monitor_vmf import VMFMonitor, smart_chunk_text
+
+ENCODER = "paraphrase-multilingual-MiniLM-L12-v2"
+DATASET_FILE = "wikisection_en_city_train.json"
+
+def load_articles(filepath, limit=5):
+    with open(filepath, "r", encoding="utf-8") as f:
+        data = json.load(f)
+    return data[:limit]
+
+def char_offset_to_chunk_index(chunks, char_offset):
+    """Находит индекс чанка, в котором находится данный символ."""
+    current_len = 0
+    for i, ch in enumerate(chunks):
+        if current_len + len(ch) > char_offset:
+            return i
+        current_len += len(ch) + 1  # +1 за пробел/перенос
+    return len(chunks) - 1
+
+def main():
+    print(f"[*] Loading {DATASET_FILE}...")
+    articles = load_articles(DATASET_FILE, limit=5)
+    print(f"[*] Loaded {len(articles)} articles")
+    
+    from sentence_transformers import SentenceTransformer
+    model = SentenceTransformer(ENCODER)
+    
+    for art in articles:
+        title = art.get("title", "Unknown")
+        text = art["text"]
+        annotations = art.get("annotations", [])
+        
+        print(f"\n[*] Article: {title}")
+        print(f"    Text length: {len(text)} chars")
+        print(f"    Sections: {len(annotations)}")
+        
+        chunks = smart_chunk_text(text)
+        print(f"    Chunks: {len(chunks)}")
+        
+        if len(chunks) < 10:
+            print("    Too short, skipping.")
+            continue
+            
+        # Прогоняем vMF
+        mon = VMFMonitor(model, beta=0.85, warmup=5, z_threshold=2.0, window=500, z_mode="global")
+        events = []
+        for i, ch in enumerate(chunks):
+            res = mon.step(ch)
+            if res["cls"] in ("RESONANT_LEAP", "AXIS_DRIFT"):
+                events.append(i)
+                
+        # Переводим истинные границы в индексы чанков
+        true_boundaries = []
+        for ann in annotations:
+            begin = ann.get("begin", 0)
+            idx = char_offset_to_chunk_index(chunks, begin)
+            true_boundaries.append(idx)
+            
+        # Сравниваем
+        print(f"    vMF events: {len(events)} (indices: {events})")
+        print(f"    True boundaries: {len(true_boundaries)} (indices: {true_boundaries[:10]}...)")
+        
+        # Правильный подсчет Precision и Recall
+        # Precision: сколько из предсказанных событий попали в окно +/-2 от истинной границы
+        true_hits = 0
+        for ev in events:
+            if any(abs(ev - tb) <= 2 for tb in true_boundaries):
+                true_hits += 1
+        precision = true_hits / len(events) if events else 0.0
+        
+        # Recall: сколько из истинных границ попали в окно +/-2 от предсказанного события
+        matched_true = 0
+        for tb in true_boundaries:
+            if any(abs(ev - tb) <= 2 for ev in events):
+                matched_true += 1
+        recall = matched_true / len(true_boundaries) if true_boundaries else 0.0
+        
+        print(f"    Precision: {precision:.2f}, Recall: {recall:.2f}")
+
+if __name__ == "__main__":
+    main()
+
