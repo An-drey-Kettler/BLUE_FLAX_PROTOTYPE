@@ -6,7 +6,7 @@
 
 **PROJECT_BLUE_FLAX** is a hardware-bound semantic drift stabilizer for LLMs, running entirely on legacy consumer hardware (Intel Core i3) with zero cloud or GPU dependencies. Over an 11-month R&D cycle, we have:
 
-1. **Formalized** a minimal Active Inference model using the von Mises-Fisher (vMF) distribution on a 384D unit hypersphere, with online precision estimation (κ) via Banerjee's approximation and Precision-Weighted Prediction Error (PWPE) as surprisal.
+1. **Formalized** a minimal precision-weighted predictive-coding change detector using the von Mises-Fisher (vMF) distribution on a 384D unit hypersphere, with online precision estimation (κ) via Banerjee's approximation and Precision-Weighted Prediction Error (PWPE) as surprisal.
 
 2. **Empirically validated** the method through 6 independent benchmarks:
    - **Ablation Test:** vMF detects 14 events vs. 11 for raw cosine (intersection 6).
