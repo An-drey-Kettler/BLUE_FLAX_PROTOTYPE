@@ -32,3 +32,4 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `spliced_report.txt` — Splice test raw log.
 - `synthetic_choi_dataset.json` — Choi's synthetic dataset.
 - `texttiling_boundaries.txt` — TextTiling boundaries.
+- `validation_stats_test.txt` — Exploratory threshold-split validation log (`validation_stats.py`: Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99).
