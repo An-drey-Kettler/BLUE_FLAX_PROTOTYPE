@@ -5,7 +5,7 @@
 **Status:** Final (for external review and investor diligence)
 
 ## 1. Abstract
-This report presents the final technical overview of the BLUE_FLAX prototype, incorporating all feedback from the Active Inference Institute. We detail the von Mises-Fisher (vMF) Active Inference model, the ablation test (vMF vs. raw cosine), the automated splice test (AUROC 0.9801, AUPRC 0.2505), the WikiSection segmentation test (high precision, low recall), and the TextTiling baseline comparison (13 vs. 14 boundaries). We conclude with a discussion of scope, limitations, and future work.
+This report presents the final technical overview of the BLUE_FLAX prototype, incorporating all feedback from the Active Inference Institute. We detail the von Mises-Fisher (vMF) precision-weighted predictive-coding change detector, the ablation test (vMF vs. raw cosine), the automated splice test (AUROC 0.9801, AUPRC 0.2505), the WikiSection segmentation test (high precision, low recall), and the TextTiling baseline comparison (13 vs. 14 boundaries). We conclude with a discussion of scope, limitations, and future work.
 
 ## 2. Mathematical Framework (vMF Active Inference)
 Incoming semantic chunks are embedded locally (384D unit vectors \(x_t \in S^{383}\)) and modeled as a dynamic trajectory under a von Mises-Fisher (vMF) distribution centered on an EMA-stabilized running mean direction \(\mu_t\). 
@@ -57,7 +57,7 @@ The BLUE_FLAX prototype provides a mathematically grounded, hardware-bound solut
 ## 6. Conclusion (Summa Summarum)
 
 The BLUE_FLAX prototype has achieved its primary objectives:
-- **Formalized** a minimal Active Inference model (vMF/PWPE) on the 384D hypersphere.
+- **Formalized** a minimal precision-weighted predictive-coding change monitor (vMF/PWPE) on the 384D hypersphere.
 - **Validated** it through 6 independent benchmarks (ablation, splice, WikiSection, TextTiling, matched budget, edge metrics).
 - **Demonstrated** real-time performance on legacy hardware (Intel Core i3, 212 ms latency, 4.71 chunks/sec).
 - **Extended** the framework to Chain-of-Thought reasoning verification in the companion project `PROJECT_COMPASS_PROTOTYPE`.
