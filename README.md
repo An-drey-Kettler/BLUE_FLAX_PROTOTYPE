@@ -69,7 +69,9 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design). See Section 10.
 - **TextTiling Baseline:** 14 boundaries vs. 13 vMF events (comparable performance). See Section 12.
 - **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9801, AUPRC 0.2505 (17 positives, 5,304 samples).  
-
+- `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
+- `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
+  
 ## Quick Start
 
 To initialize the local vector-space environment and execute the stabilization analyzers, clone the archive, create a virtual environment, and install the required dependencies:
