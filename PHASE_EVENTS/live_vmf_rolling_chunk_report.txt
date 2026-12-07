@@ -1,0 +1,22 @@
+=== LIVE VMF SEMANTIC RADAR REPORT ===
+Encoder: paraphrase-multilingual-MiniLM-L12-v2
+Warmup chunks: 5 | Z-threshold: 2.0
+Total events: 13
+======================================================================
+  IDX | CLASS          |    DRIFT |      KAPPA |       PWPE |       Z
+----------------------------------------------------------------------
+   80 | AXIS_DRIFT     |   0.7041 |     393.96 |   320.6719 |    2.18
+   96 | RESONANT_LEAP  |   0.5527 |     534.62 |   336.9396 |    2.53
+  136 | RESONANT_LEAP  |   0.5204 |     548.12 |   320.0298 |    2.33
+  140 | RESONANT_LEAP  |   0.5424 |     506.82 |   306.5007 |    2.04
+  209 | RESONANT_LEAP  |   0.4857 |     561.17 |   300.2011 |    2.07
+  211 | AXIS_DRIFT     |   0.6779 |     452.70 |   363.3588 |    3.18
+  227 | RESONANT_LEAP  |   0.5336 |     561.41 |   341.7326 |    2.79
+  237 | RESONANT_LEAP  |   0.6020 |     539.58 |   385.2411 |    3.54
+  238 | AXIS_DRIFT     |   0.5616 |     483.75 |   303.0040 |    2.01
+  239 | AXIS_DRIFT     |   0.8118 |     390.99 |   392.7299 |    3.54
+  300 | RESONANT_LEAP  |   0.5458 |     513.93 |   314.6698 |    2.27
+  304 | RESONANT_LEAP  |   0.6452 |     485.61 |   370.6652 |    3.23
+  306 | AXIS_DRIFT     |   0.9652 |     344.97 |   437.8550 |    4.29
+----------------------------------------------------------------------
+Note: fields mirror live_monitor_sprung.py event columns (idx, class, drift, kappa, pwpe, z).
