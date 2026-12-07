@@ -33,3 +33,5 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `synthetic_choi_dataset.json` — Choi's synthetic dataset.
 - `texttiling_boundaries.txt` — TextTiling boundaries.
 - `validation_stats_test.txt` — Exploratory threshold-split validation log (`validation_stats.py`: Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99).
+- `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
+- `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
