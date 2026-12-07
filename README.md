@@ -60,7 +60,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`PHASE_EVENTS/`** — This folder contains classified phase events exported by v3. It distinguishes between `RESONANT_LEAP` (a deep semantic shift within the context) and `AXIS_DRIFT` (a breakdown or loss of context).
 
 ## Validation Statistics
-- Exploratory threshold-split stats (`validation_stats.py`): Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99 (descriptive separation of EMA-smoothed `stab_attractor >= 0.36` vs `< 0.36`; note that threshold-splitting an autocorrelated series is descriptive rather than an independent hypothesis test).
+- Exploratory threshold-split stats (`validation_stats.py`, log: `PHASE_EVENTS/BENCHMARKS/validation_stats_test.txt`): Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99 (descriptive separation of EMA-smoothed `stab_attractor >= 0.36` vs `< 0.36`; note that threshold-splitting an autocorrelated series is descriptive rather than an independent hypothesis test).
 - Run `validation_stats.py` to reproduce these numbers from your own data.
 - Benchmark: Adaptive vMF reduces false-positive saturation (70% → 4%) compared to fixed-threshold monitors. See [PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md](PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md) for details.
 - Manual validation: 10 of 13 vMF events confirmed as true structural transitions; 3 flagged as technical code drifts. See [PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md](PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md).
