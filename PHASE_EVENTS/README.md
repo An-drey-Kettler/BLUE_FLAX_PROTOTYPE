@@ -3,11 +3,19 @@
 This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 
 ## Root Files
+- `event_002_AXIS_DRIFT.txt` — vMF event report (axis drift).
+- `event_003_RESONANT_LEAP.txt` — vMF event report (resonant leap).
+- `event_006_RESONANT_LEAP.txt` — vMF event report (resonant leap).
+- `event_012_RESONANT_LEAP.txt` — vMF event report (resonant leap).
+- `event_013_RESONANT_LEAP.txt` — vMF event report (resonant leap).
 - `live_vmf_global_chunk_report.txt` — vMF report (global Z-score, chunk mode).
 - `live_vmf_global_report.txt` — vMF report (global Z-score, line mode).
+- `live_vmf_report.txt` — vMF report (default, line mode).
 - `live_vmf_rolling_chunk_report.txt` — vMF report (rolling Z-score, chunk mode).
 - `live_vmf_test_text_report.txt` — vMF report (test corpus).
+- `phase_events_report.txt` — v3 phase events report (stabilized signal).
 - `spliced_report.txt` — vMF report (spliced corpus).
+- `vmf_active_inference_report.txt` — v4 vMF Active Inference report.
 - `wiki_report.txt` — vMF report (Wikipedia article "Artificial Intelligence", 19 events).
 
 ## BENCHMARKS/
