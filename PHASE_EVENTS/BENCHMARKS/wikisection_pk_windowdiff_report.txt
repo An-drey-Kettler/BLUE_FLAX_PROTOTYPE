@@ -1,0 +1,10 @@
+================================================================================
+PROJECT_BLUE_FLAX — Item B9 & B10 Audit: WikiSection Pk / WindowDiff (N=12 long articles >100 chunks, post-warmup)
+================================================================================
+Method                       | Pk (lower=better)    | WindowDiff (lower=better)
+--------------------------------------------------------------------------------
+Random Chance Baseline       | 0.4948 +/- 0.0721   | 0.4989 +/- 0.0705
+TextTiling (Depth Score)     | 0.3907 +/- 0.0531   | 0.4893 +/- 0.0670
+Adaptive vMF (PWPE Z>=2)     | 0.4724 +/- 0.0815   | 0.4768 +/- 0.0798
+================================================================================
+Runtime: 599.64s on 08.12.2026 finished @ 22:13 local time; by Beacon-3 & Kettler
