@@ -1,0 +1,46 @@
+==========================================================
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python test_wikisection.py
+[*] Loading wikisection_en_city_train.json...
+[*] Loaded 5 articles
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 631.66it/s]
+
+[*] Article: San Sebastián
+    Text length: 35974 chars
+    Sections: 36
+    Chunks: 138
+    vMF events: 4 (indices: [78, 118, 131, 137])
+    True boundaries: 36 (indices: [0, 2, 5, 8, 9, 10, 16, 28, 60, 65]...)
+    Precision: 0.50, Recall: 0.06
+
+[*] Article: Hospers, Iowa
+    Text length: 3354 chars
+    Sections: 5
+    Chunks: 12
+    vMF events: 1 (indices: [11])
+    True boundaries: 5 (indices: [0, 0, 1, 4, 10]...)
+    Precision: 1.00, Recall: 0.20
+
+[*] Article: Izium
+    Text length: 2828 chars
+    Sections: 5
+    Chunks: 10
+    vMF events: 0 (indices: [])
+    True boundaries: 5 (indices: [0, 2, 3, 9, 9]...)
+    Precision: 0.00, Recall: 0.00
+
+[*] Article: Wallingford, Iowa
+    Text length: 2748 chars
+    Sections: 3
+    Chunks: 10
+    vMF events: 0 (indices: [])
+    True boundaries: 3 (indices: [0, 0, 4]...)
+    Precision: 0.00, Recall: 0.00
+
+[*] Article: Banya, Plovdiv Province
+    Text length: 1089 chars
+    Sections: 3
+    Chunks: 4
+    Too short, skipping.
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ 
+==========================================================
+08.12.2026 @ 20:53 Kamchatka local; by Architect & Kettler
