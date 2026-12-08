@@ -36,3 +36,4 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
 - `matched_budget_fixed_report.txt` — Matched budget comparison (independent annotation, K=10: vMF Precision 0.90/Recall 0.90 vs Sprung 0.00/0.00).
+- `wikisection_strict_pm1_report.txt` — WikiSection re-evaluation with strict ±1 chunk tolerance (San Sebastián: Precision 0.50, Recall 0.06).
