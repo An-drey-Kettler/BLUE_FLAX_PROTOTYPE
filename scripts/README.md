@@ -17,6 +17,7 @@ This folder contains the benchmark and evaluation scripts used to produce the re
 - `audit_b8_baselines.py` — B8 & B13 audit (bootstrap 95% CI + baselines for AUROC).
 - `audit_b11_edge_matched.py` — B11 audit (matched pipeline edge metrics: mean/p50/p95/p99 latencies).
 - `audit_matched_budget_fixed.py` — Fixed matched budget comparison (independent annotation, K=10).
+- `audit_b9_b10_wikisection.py` — B9 & B10 audit (Pk/WindowDiff on 12 long WikiSection articles: Random, TextTiling, vMF).
 
 ---
 **Note:** All scripts use the same encoder (`paraphrase-multilingual-MiniLM-L12-v2`) and corpus (`test_text.txt`), unless otherwise specified.
