@@ -66,7 +66,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - Manual validation: 10 of 13 vMF events confirmed as true structural transitions; 3 flagged as technical code drifts. See [PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md](PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md).
 - Synthetic Splice Test: Injected out-of-context chunk detected at the expected location (Chunk 152, Z=2.26). See [`PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md`](PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md).
 - **AUROC/AUPRC (Splice Test):** AUROC 0.9801, AUPRC 0.2505 (78x above random baseline). See `PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md` (Section 11).
-- **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design). See Section 10.
+- **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
 - **TextTiling Baseline:** 14 boundaries vs. 13 vMF events (comparable performance). See Section 12.
 - **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9801, AUPRC 0.2505 (17 positives, 5,304 samples).  
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
