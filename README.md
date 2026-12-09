@@ -14,7 +14,7 @@
    - **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design).
    - **TextTiling Baseline:** 14 vs. 13 boundaries (comparable segmentation performance).
    - **Matched Alert Budget (K=13):** vMF catches 3/3 subtle shifts, Sprung catches 1/3 (proves scoring advantage).
-   - **Edge Metrics (Intel Core i3):** End-to-end latency 212 ms (vMF math: 0.41 ms), throughput 4.71 chunks/sec, peak RAM 939 MB.
+   - **Edge Metrics (Intel Core i3):** End-to-end latency 228.13 ms (p95 484.57 ms, p99 559.52 ms), throughput 4.38 chunks/s (1,236 chars/s), peak RAM 1,404.5 MB. See `PHASE_EVENTS/BENCHMARKS/b11_matched_edge_metrics_report.txt`.
 
 3. **Documented** the transition from conceptual manifests to reproducible engineering facts in `EPILOGUE_TO_THIS_ARCHIVE.md`.
 
