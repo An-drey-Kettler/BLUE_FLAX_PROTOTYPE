@@ -14,7 +14,7 @@
    - **WikiSection (Strict ±1):** Precision 0.50, Recall 0.06 (chance-level).
    - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
    - **Matched Budget (Fixed):** K=10, vMF Precision/Recall 0.90/0.90 vs Sprung 0.00/0.00.
-   - **Edge Metrics (Intel Core i3):** End-to-end latency 228.13 ms (p95 484.57 ms, p99 559.52 ms), throughput 4.38 chunks/s, peak RAM 1,404.5 MB.
+   - **Edge Metrics (Intel Core i3):** End-to-end latency 192.61 ms (p95 330.97 ms, p99 481.66 ms), throughput 5.19 chunks/s (1,460 chars/s), peak RAM 1,006.0 MB. See `PHASE_EVENTS/BENCHMARKS/b11_matched_edge_metrics_report.txt`.
 
 3. **Documented** the transition from conceptual manifests to reproducible engineering facts in `EPILOGUE_TO_THIS_ARCHIVE.md`.
 
