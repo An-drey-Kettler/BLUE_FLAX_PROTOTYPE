@@ -72,14 +72,14 @@ def main():
         # Precision: сколько из предсказанных событий попали в окно +/-2 от истинной границы
         true_hits = 0
         for ev in events:
-            if any(abs(ev - tb) <= 2 for tb in true_boundaries):
+            if any(abs(ev - tb) <= 1 for tb in true_boundaries):
                 true_hits += 1
         precision = true_hits / len(events) if events else 0.0
         
         # Recall: сколько из истинных границ попали в окно +/-2 от предсказанного события
         matched_true = 0
         for tb in true_boundaries:
-            if any(abs(ev - tb) <= 2 for ev in events):
+            if any(abs(ev - tb) <= 1 for ev in events):
                 matched_true += 1
         recall = matched_true / len(true_boundaries) if true_boundaries else 0.0
         
@@ -87,4 +87,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-
