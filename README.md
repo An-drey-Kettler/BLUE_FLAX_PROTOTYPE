@@ -11,9 +11,6 @@
 2. **Empirically validated** the method through multiple benchmarks:
    - **Ablation Test:** vMF detects 14 events vs. 11 for raw cosine (intersection 6).
    - **Splice Test:** AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).
-   - **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). Dataset SHA256[:16]: f077654c7a2e8309. See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
-   - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
-   - **Matched Budget (Fixed):** K=10, vMF Precision/Recall 0.90/0.90 vs Sprung 0.00/0.00.
    - **Edge Metrics (Intel Core i3):** End-to-end latency 192.61 ms (p95 330.97 ms, p99 481.66 ms), throughput 5.19 chunks/s (1,460 chars/s), peak RAM 1,006.0 MB. See `PHASE_EVENTS/BENCHMARKS/b11_matched_edge_metrics_report.txt`.
 
 3. **Documented** the transition from conceptual manifests to reproducible engineering facts in `EPILOGUE_TO_THIS_ARCHIVE.md`.
@@ -66,7 +63,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - Manual validation: 10 of 13 vMF events confirmed as true structural transitions; 3 flagged as technical code drifts. See [PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md](PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md).
 - Synthetic Splice Test: Injected out-of-context chunk detected at the expected location (Chunk 152, Z=2.26). See [`PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md`](PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md).
 - **AUROC/AUPRC (Splice Test):** AUROC 0.9806, AUPRC 0.2582 (17 positives, 5,304 samples, prior-only normalization). See `PHASE_EVENTS/BENCHMARKS/auroc_prior_only_report.txt` and `BENCHMARK_REPORT.md` (Section 11).
-- **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
+- **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). Dataset SHA256[:16]: f077654c7a2e8309. See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
 - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49 (vMF is not a structural segmenter). See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
 - **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).  
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
