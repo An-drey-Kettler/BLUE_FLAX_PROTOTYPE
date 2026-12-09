@@ -68,7 +68,6 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - **AUROC/AUPRC (Splice Test):** AUROC 0.9806, AUPRC 0.2582 (17 positives, 5,304 samples, prior-only normalization). See `PHASE_EVENTS/BENCHMARKS/auroc_prior_only_report.txt` and `BENCHMARK_REPORT.md` (Section 11).
 - **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
 - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49 (vMF is not a structural segmenter). See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
-- **TextTiling Baseline:** TextTiling Pk=0.39 vs vMF Pk=0.47 (TextTiling outperforms vMF on structural segmentation). See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
 - **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).  
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
