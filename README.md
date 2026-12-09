@@ -69,7 +69,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
 - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49 (vMF is not a structural segmenter). See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
 - **TextTiling Baseline:** 14 boundaries vs. 13 vMF events (comparable performance). See Section 12.
-- **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9801, AUPRC 0.2505 (17 positives, 5,304 samples).  
+- **Reproducibility:** `auroc_test_binary.py` runs from scratch and yields AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).  
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
 - **Matched Budget (Fixed):** On independent annotation (10 true positives), vMF achieves Precision 0.90 / Recall 0.90 (9/10) vs Sprung 0.00 / 0.00 (0/10). Script: `scripts/audit_matched_budget_fixed.py`. Report: `PHASE_EVENTS/BENCHMARKS/matched_budget_fixed_report.txt`.
