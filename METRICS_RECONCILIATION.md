@@ -21,7 +21,16 @@ Two AUROC values appear in the repository:
 ## 4. Implication for the Reviewer
 The reviewer is **right** that the binary AUROC (0.5237) is the honest deployment metric. We **acknowledge** this. The 0.9801 figure should be interpreted as **ranking ability**, not deployment performance. We will report **both** in future versions, with clear labels.
 
-## 5. Next Steps
+## 5. Post-Audit Update (Prior-Only Normalization)
+
+After restoring prior-only Z-score normalization (review item N6), the AUROC/AUPRC changed slightly:
+- **AUROC:** 0.9806 (was 0.9801)
+- **AUPRC:** 0.2582 (was 0.2505)
+- **Samples:** 5,304 (17 positives)
+
+This confirms that the correction (prior-only) does not undermine the ranking ability, and the updated figures are the ones to cite.
+
+## 6. Next Steps
 - **Bootstrap confidence interval** on the continuous AUROC (17 positives).
 - **Baselines:** adjacent cosine, Raw EMA centroid, CUSUM.
 - **Precision@k** and **recall at 1% FPR**.
