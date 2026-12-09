@@ -47,8 +47,8 @@ def main():
             
     # Matched budget: take top-K from each (K = len(ANNOTATED_TRUE_POSITIVES))
     K = len(ANNOTATED_TRUE_POSITIVES)
-    vmf_top = sorted(vmf_events)[:K]
-    sprung_top = sorted(sprung_events)[:K]
+    vmf_top = sorted(vmf_events)[:K]  # TODO: replace with top-K by score (N2)
+    sprung_top = sorted(sprung_events)[:K]  # TODO: replace with top-K by score (N2)
     
     # Precision/Recall against annotated true positives
     def pr(events, true_positives, tol=2):
