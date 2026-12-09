@@ -1,0 +1,13 @@
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python auroc_test_binary.py
+[*] Reading test_text.txt...
+[*] Total chunks: 315
+[*] Loading model and precomputing embeddings once...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 633.04it/s]
+Batches: 100%|█████████████████████████████████| 10/10 [01:18<00:00,  7.88s/it]
+
+[*] AUROC (post-warmup 60..300): 0.9806
+[*] AUPRC (post-warmup 60..300): 0.2582
+[*] Total samples: 5304 | Positives: 17
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$
+================================================================================
+09.12.2026 @ 18:47 local; by Architect & Kettler
