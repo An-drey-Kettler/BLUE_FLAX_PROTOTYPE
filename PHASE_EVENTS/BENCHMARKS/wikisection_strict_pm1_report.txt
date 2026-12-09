@@ -1,8 +1,5 @@
-==========================================================
-(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ python test_wikisection.py
 [*] Loading wikisection_en_city_train.json...
 [*] Loaded 5 articles
-Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 631.66it/s]
 
 [*] Article: San Sebastián
     Text length: 35974 chars
@@ -24,15 +21,15 @@ Loading weights: 100%|███████████████████�
     Text length: 2828 chars
     Sections: 5
     Chunks: 10
-    vMF events: 0 (indices: [])
+    vMF events: 1 (indices: [9])
     True boundaries: 5 (indices: [0, 2, 3, 9, 9]...)
-    Precision: 0.00, Recall: 0.00
+    Precision: 1.00, Recall: 0.40
 
 [*] Article: Wallingford, Iowa
     Text length: 2748 chars
     Sections: 3
     Chunks: 10
-    vMF events: 0 (indices: [])
+    vMF events: 1 (indices: [9])
     True boundaries: 3 (indices: [0, 0, 4]...)
     Precision: 0.00, Recall: 0.00
 
@@ -41,6 +38,5 @@ Loading weights: 100%|███████████████████�
     Sections: 3
     Chunks: 4
     Too short, skipping.
-(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ 
-==========================================================
-08.12.2026 @ 20:53 Kamchatka local; by Architect & Kettler
+================================================================================
+09.12.2026 by Beacon & Kettler
