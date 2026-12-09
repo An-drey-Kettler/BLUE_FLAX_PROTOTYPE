@@ -8,13 +8,13 @@
 
 1. **Formalized** a minimal precision-weighted predictive-coding change detector using the von Mises-Fisher (vMF) distribution on a 384D unit hypersphere, with online precision estimation (κ) via Banerjee's approximation and Precision-Weighted Prediction Error (PWPE) as surprisal.
 
-2. **Empirically validated** the method through 6 independent benchmarks:
+2. **Empirically validated** the method through multiple benchmarks:
    - **Ablation Test:** vMF detects 14 events vs. 11 for raw cosine (intersection 6).
-   - **Splice Test:** AUROC 0.9801, AUPRC 0.2505 (78x above random baseline).
-   - **WikiSection Segmentation:** Precision 0.75–1.0, Recall 0.17–0.20 (conservative design).
-   - **TextTiling Baseline:** 14 vs. 13 boundaries (comparable segmentation performance).
-   - **Matched Alert Budget (K=13):** vMF catches 3/3 subtle shifts, Sprung catches 1/3 (proves scoring advantage).
-   - **Edge Metrics (Intel Core i3):** End-to-end latency 228.13 ms (p95 484.57 ms, p99 559.52 ms), throughput 4.38 chunks/s (1,236 chars/s), peak RAM 1,404.5 MB. See `PHASE_EVENTS/BENCHMARKS/b11_matched_edge_metrics_report.txt`.
+   - **Splice Test:** AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).
+   - **WikiSection (Strict ±1):** Precision 0.50, Recall 0.06 (chance-level).
+   - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
+   - **Matched Budget (Fixed):** K=10, vMF Precision/Recall 0.90/0.90 vs Sprung 0.00/0.00.
+   - **Edge Metrics (Intel Core i3):** End-to-end latency 228.13 ms (p95 484.57 ms, p99 559.52 ms), throughput 4.38 chunks/s, peak RAM 1,404.5 MB.
 
 3. **Documented** the transition from conceptual manifests to reproducible engineering facts in `EPILOGUE_TO_THIS_ARCHIVE.md`.
 
