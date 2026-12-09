@@ -188,14 +188,13 @@ class VMFMonitor:
         self.mu = self._unit(self.running_vec)
         kappa = kappa_banerjee_safe(R, self.d)
 
-        # Evaluate Z-score after warmup against prior history
+        # Evaluate Z-score after warmup against PRIOR history (prior-only)
         z = 0.0
         cls = "WARMUP" if self.n <= self.warmup else "NORMAL"
         if self.n > self.warmup:
-            self.pwpe_hist.append(pwpe)          # всегда копим (нужно для global)
             if len(self.pwpe_hist) >= 3:
                 if self.z_mode == "global":
-                    arr = np.array(self.pwpe_hist)          # весь массив = эталон v4
+                    arr = np.array(self.pwpe_hist)          # prior history
                 else:  # rolling
                     arr = np.array(list(self.pwpe_hist)[-self.window:])
                 m, s = float(arr.mean()), float(arr.std()) + 1e-8
@@ -203,6 +202,7 @@ class VMFMonitor:
                 if z >= self.z_threshold:
                     k_med = float(np.median(self.kappa_hist)) if self.kappa_hist else kappa
                     cls = "RESONANT_LEAP" if kappa >= k_med else "AXIS_DRIFT"
+            self.pwpe_hist.append(pwpe)          # append AFTER Z-score (prior-only)        
 
         self.kappa_prev = kappa
         self.kappa_hist.append(kappa)        
