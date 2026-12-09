@@ -65,7 +65,7 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - Benchmark: Adaptive vMF reduces false-positive saturation (70% → 4%) compared to fixed-threshold monitors. See [PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md](PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md) for details.
 - Manual validation: 10 of 13 vMF events confirmed as true structural transitions; 3 flagged as technical code drifts. See [PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md](PHASE_EVENTS/BENCHMARKS/ANNOTATION_RESULTS.md).
 - Synthetic Splice Test: Injected out-of-context chunk detected at the expected location (Chunk 152, Z=2.26). See [`PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md`](PHASE_EVENTS/BENCHMARKS/SPLICE_TEST_REPORT.md).
-- **AUROC/AUPRC (Splice Test):** AUROC 0.9801, AUPRC 0.2505 (78x above random baseline). See `PHASE_EVENTS/BENCHMARKS/BENCHMARK_REPORT.md` (Section 11).
+- **AUROC/AUPRC (Splice Test):** AUROC 0.9806, AUPRC 0.2582 (17 positives, 5,304 samples, prior-only normalization). See `PHASE_EVENTS/BENCHMARKS/auroc_prior_only_report.txt` and `BENCHMARK_REPORT.md` (Section 11).
 - **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
 - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49 (vMF is not a structural segmenter). See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
 - **TextTiling Baseline:** 14 boundaries vs. 13 vMF events (comparable performance). See Section 12.
