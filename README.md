@@ -11,7 +11,7 @@
 2. **Empirically validated** the method through multiple benchmarks:
    - **Ablation Test:** vMF detects 14 events vs. 11 for raw cosine (intersection 6).
    - **Splice Test:** AUROC 0.9806, AUPRC 0.2582 (prior-only normalization, 17 positives, 5,304 samples).
-   - **WikiSection (Strict ±1):** Precision 0.50, Recall 0.06 (chance-level).
+   - **WikiSection (Strict ±1):** San Sebastián: Precision 0.50, Recall 0.06 (chance-level). Dataset SHA256[:16]: f077654c7a2e8309. See `PHASE_EVENTS/BENCHMARKS/wikisection_strict_pm1_report.txt`.
    - **WikiSection (Pk/WindowDiff):** TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
    - **Matched Budget (Fixed):** K=10, vMF Precision/Recall 0.90/0.90 vs Sprung 0.00/0.00.
    - **Edge Metrics (Intel Core i3):** End-to-end latency 192.61 ms (p95 330.97 ms, p99 481.66 ms), throughput 5.19 chunks/s (1,460 chars/s), peak RAM 1,006.0 MB. See `PHASE_EVENTS/BENCHMARKS/b11_matched_edge_metrics_report.txt`.
