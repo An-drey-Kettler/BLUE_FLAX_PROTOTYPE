@@ -1,14 +1,15 @@
-====================================================================================
-PROJECT_BLUE_FLAX — Item B11 Audit: Matched Pipeline Edge Hardware Benchmark
-Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Chunker: smart_chunk_text (315 chunks)
-====================================================================================
-Post-Warmup Measured Chunks : 305 (after 10 warmup chunks)
-End-to-End Latency Mean     : 228.13 ms/chunk
-End-to-End Latency p50      : 184.75 ms/chunk
-End-to-End Latency p95      : 484.57 ms/chunk
-End-to-End Latency p99      : 559.52 ms/chunk
-Sustained Throughput        : 4.38 chunks/s (1236 chars/s)
-Peak Process Memory (RSS)   : 1404.5 MB (CPU-only, offline)
-Total Benchmark Wall-Time   : 139.55 s
-====================================================================================
-08.12.2026 @ 06:16 local time, Beacon-3 & Kettler
+==============================================================================
+PROJECT_BLUE_FLAX — Item B11 Matched Edge Hardware Audit (Exact Pipeline)
+Git commit: unknown | sentence-transformers: 6.3.0 | test_text.txt SHA256[:16]: f077654c7a2e8309
+==============================================================================
+Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Chunks: 315 (smart_chunk_text)
+Model Init Latency : 7093.96 ms
+End-to-End Mean    : 192.61 ms/chunk
+End-to-End p50     : 178.33 ms/chunk
+End-to-End p95     : 330.97 ms/chunk
+End-to-End p99     : 481.66 ms/chunk
+Pure vMF Math Mean : 0.1198 ms/chunk (p95: 0.1860 ms)
+Throughput         : 5.19 chunks/s (1460 chars/s)
+Peak RSS Memory    : 1006.0 MB
+==============================================================================
+09.12.2026 @ 20:45 local by Beacon-3 & Kettler
