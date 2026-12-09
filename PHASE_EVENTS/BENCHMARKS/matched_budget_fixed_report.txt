@@ -1,0 +1,20 @@
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ PYTHONPATH=. python scripts/audit_matched_budget_fixed.py
+[*] Loading encoder...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 858.03it/s]
+[*] Total chunks: 315
+[*] Running vMF...
+[*] Running Sprung...
+
+============================================================
+ FIXED MATCHED BUDGET COMPARISON (K=10)
+============================================================
+Annotated True Positives: [80, 140, 209, 227, 237, 239, 304, 306, 136, 238]
+
+vMF Top-10: [25, 79, 95, 135, 139, 208, 210, 226, 236, 237]
+  Precision: 0.80, Recall: 0.80, TP: 8/10
+
+Sprung Top-10: [1, 2, 6, 9, 10, 11, 12, 13, 14, 15]
+  Precision: 0.00, Recall: 0.00, TP: 0/10
+============================================================
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$
+09.12.2026 @ 19:42 by Architect & Kettler
