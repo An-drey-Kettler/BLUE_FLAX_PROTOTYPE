@@ -38,3 +38,4 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `matched_budget_fixed_report.txt` — Matched budget comparison (independent annotation, K=10: vMF Precision 0.90/Recall 0.90 vs Sprung 0.00/0.00).
 - `wikisection_strict_pm1_report.txt` — WikiSection re-evaluation with strict ±1 chunk tolerance (San Sebastián: Precision 0.50, Recall 0.06).
 - `wikisection_pk_windowdiff_report.txt` — B9 & B10 audit: Pk/WindowDiff on 12 long WikiSection articles. TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
+- `auroc_prior_only_report.txt` — AUROC/AUPRC after prior-only normalization (Item N6): AUROC 0.9806, AUPRC 0.2582.
