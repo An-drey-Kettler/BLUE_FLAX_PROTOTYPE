@@ -35,7 +35,7 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `validation_stats_test.txt` — Exploratory threshold-split validation log (`validation_stats.py`: Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99).
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
-- `matched_budget_fixed_report.txt` — On independent annotation (10 true positives), vMF achieves Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10).
+- `matched_budget_fixed_report.txt` — Matched budget comparison (independent annotation, K=10). vMF: Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10). **Note:** preliminary (N2: top-K by time, not by score).
 - `wikisection_strict_pm1_report.txt` — WikiSection re-evaluation with strict ±1 chunk tolerance (San Sebastián: Precision 0.50, Recall 0.06).
 - `wikisection_pk_windowdiff_report.txt` — B9 & B10 audit: Pk/WindowDiff on 12 long WikiSection articles. TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
 - `auroc_prior_only_report.txt` — AUROC/AUPRC after prior-only normalization (Item N6): AUROC 0.9806, AUPRC 0.2582.
