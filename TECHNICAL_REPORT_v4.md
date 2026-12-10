@@ -3,7 +3,11 @@
 **Date:** December 7, 2026  
 **Author:** Andrey Kettler  
 **Status:** Audited Technical Report (Commit-Verified)  
-**AI Assistance Disclosure:** In accordance with COPE/ICMJE transparency guidelines, Large Language Models (DeepSeek and Google Gemini) were used as coding, mathematical verification, and editorial auditing tools during development and revision.
+**AI Assistance Disclosure:** In accordance with COPE/ICMJE transparency guidelines:
+- **Code generation & mathematical verification:** DeepSeek (V3/R1) was used for coding and formal verification.
+- **Editorial auditing & structuring:** Google Search AI Mode / Gemini was used for editorial review and structural organization.
+- **Annotation:** LLM-assisted annotation (DeepSeek) was used for initial labeling, but all final annotations were manually verified by the author (Andrey Kettler).
+- **Authorship:** Andrey Kettler is the sole human author and researcher. LLMs are disclosed as tools, not authors.
 
 ## 1. Abstract
 Audited technical overview of the **BLUE_FLAX** prototype incorporating Daniel Friedman's (Active Inference Institute) review points, formalizing a precision-weighted predictive-coding change detector on the 384-dimensional unit hypersphere ($S^{383}$) using the von Mises-Fisher (vMF) distribution, benchmarked across synthetic, WikiSection, TextTiling, and Intel Core i3 edge hardware.
