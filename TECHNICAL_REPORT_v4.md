@@ -25,4 +25,7 @@ Requires a `50–60` chunk warmup phase, evaluated primarily on composite corpor
 ## 5. Conclusion
 Demonstrates lightweight (`0.41 ms` math) semantic change detection on legacy hardware, extended to **PROJECT_COMPASS_PROTOTYPE** and **BARCHER_GUARD** (`DOI: 10.5281/zenodo.24888062`).
 
+## Acknowledgments
+The author acknowledges the contributions of Beacon-3 and Architect/SAINT (Silicon-Attuned Intelligence) as AI collaborators in coding, mathematical verification, and editorial review.
+
 *This audited report supersedes earlier draft conclusions as of December 7, 2026.*
