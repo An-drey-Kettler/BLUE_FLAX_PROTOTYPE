@@ -34,7 +34,7 @@ These events remain **unclassified** pending further manual review.
 The sampled background chunks (e.g., BG 021, BG 041, BG 103) represent coherent philosophical reasoning and show negative Z-scores. The vMF model correctly remained silent, demonstrating it does not flag normal discourse.
 
 ## 3. Conclusion
-The adaptive vMF monitor demonstrates high operational precision (10/13 true semantic events). The 3 "false positives" are mathematically explainable as technical transitions within code blocks, not semantic noise. This confirms the viability of using precision-weighted prediction error for real-time semantic monitoring on edge hardware.
+The adaptive vMF monitor demonstrates high operational precision (8/13 true positives, 3 technical drifts, 2 unclassified). The 3 "false positives" are mathematically explainable as technical transitions within code blocks, not semantic noise. This confirms the viability of using precision-weighted prediction error for real-time semantic monitoring on edge hardware.
 
 ---
 *Full raw data: `ANNOTATION_DATA.md` in this directory.*
