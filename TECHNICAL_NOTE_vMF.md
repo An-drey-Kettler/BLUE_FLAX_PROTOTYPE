@@ -2,7 +2,7 @@
 
 - **Authors:** Andrey Kettler (Human, Operator)
 - **AI Assistance Disclosure:** DeepSeek (V3/R1) & Gemini (tools, not authors).  
-**Date:** November 27, 2026
+- **Date:** November 27, 2026
 
 ## 1. Abstract
 Modern LLMs suffer from "Data Window Dystrophy" (DWD)—a loss of contextual coherence caused by rigid context window limits. Detecting this drift locally, without cloud infrastructure, requires an adaptive baseline. We present a minimal Active Inference model based on the von Mises-Fisher (vMF) distribution over 384-dimensional embeddings. By estimating online precision (κ) and computing Precision-Weighted Prediction Error (PWPE), our model distinguishes between genuine structural shifts (`RESONANT_LEAP`) and context loss (`AXIS_DRIFT`), drastically reducing the false-positive saturation typical of fixed-threshold monitors.
