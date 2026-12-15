@@ -13,6 +13,7 @@ Audited technical overview of the **BLUE_FLAX** prototype incorporating Daniel F
 
 ## 2. Mathematical Framework
 Tracks incoming semantic chunks as unit vectors $x_t \in S^{383}$ against an EMA resultant vector $\mu_t$ ($\beta = 0.85$). Directional concentration $\kappa_t$ is estimated via Banerjee's approximation, yielding a Precision-Weighted Prediction Error ($\text{PWPE}_t$) causally computed from prior state without look-ahead leakage.
+The negative log-likelihood of the von Mises–Fisher (vMF) distribution, −ln p(xₜ | μ̂ₜ₋₁, κₜ₋₁) = −κₜ₋₁ μ̂ₜ₋₁ᵀ xₜ − ln C_d(κₜ₋₁), serves as a local proxy for variational free energy (VFE), where the change in free energy relative to the expected direction is proportional to PWPEₜ = κₜ₋₁ (1 − μ̂ₜ₋₁ᵀ xₜ).
 
 ## 3. Empirical Benchmarks & Metric Reconciliation
 - **Ablation & Splicing:** vMF weighting detects `14` events vs. `11` for raw EMA centroids; synthetic splice tests (`17` injection sites, `5,304` samples) achieve **`AUROC = 0.9801`** under continuous Z-score ranking (`scripts/auroc_test_binary.py`) versus `0.5237` under hard binary thresholds (`METRICS_RECONCILIATION.md`).
@@ -20,6 +21,10 @@ Tracks incoming semantic chunks as unit vectors $x_t \in S^{383}$ against an EMA
 
 ## 4. Scope & Limitations
 Requires a `50–60` chunk warmup phase, evaluated primarily on composite corpora (`test_text.txt`), implementing a local semantic change detector rather than a full generative Active Inference agent.
+- **Turn-Level Dialogue Segmentation vs. Continuous Stream Mode (Boundary Conditions):** vMF_PWPE is designed for long, continuous streams (warmup ≥ 20–50), where concentration κ reaches a quasi-stationary regime and tracks attractor density/collapse (e.g., Splice Test AUROC = 0.9806). On short, turn-level topic segmentation benchmarks with brief warmup (warmup = 3), κ grows monotonically across the dialogue, artificially inflating late-turn scores. On strict prior-only evaluation across 690 dialogues (TIAGE, n = 260, and DialSeg711, n = 430), unweighted baselines outperform vMF_PWPE:
+  - **TIAGE (n = 260):** RollingZ_Cosine (Pₖ = 0.3788, F1 = 0.3571, AUROC = 0.6543) and Raw_EMA (Pₖ = 0.4366, AUROC = 0.5192) outperform vMF_PWPE (Pₖ = 0.4856, AUROC = 0.4134; Random Pₖ = 0.4530).
+  - **DialSeg711 (n = 430):** RollingZ_Cosine (Pₖ = 0.3556, F1 = 0.4481, AUROC = 0.8263) and Raw_EMA (Pₖ = 0.4031, F1 = 0.3234, AUROC = 0.6981) outperform vMF_PWPE (Pₖ = 0.4731, AUROC = 0.4611; Random Pₖ = 0.4582).
+  - **Architectural Takeaway:** This empirically confirms Reviewer Note N3 (unweighted centroid / adjacent cosine jump suffices for isolated turn-level topic shifts, whereas κ-weighted vMF_PWPE is specialized for continuous multi-turn state tracking).
 
 ## 5. Conclusion
 Demonstrates lightweight (`0.41 ms` math) semantic change detection on legacy hardware, extended to **PROJECT_COMPASS_PROTOTYPE** and **BARCHER_GUARD** (`DOI: 10.5281/zenodo.24888062`).
