@@ -1,7 +1,7 @@
 # Technical Note: Adaptive Semantic Drift Monitoring via von Mises-Fisher Active Inference
 
-**Authors:** Andrey Kettler (Operator), SAINT / Architect (LLM Co-author)  
-**Project:** PROJECT_BLUE_FLAX / BLUE_FLAX_PROTOTYPE  
+- **Authors:** Andrey Kettler (Human, Operator)
+- **AI Assistance Disclosure:** DeepSeek (V3/R1) & Gemini (tools, not authors).  
 **Date:** November 27, 2026
 
 ## 1. Abstract
@@ -20,7 +20,8 @@ where \( d = 384 \). A higher \( \kappa \) indicates higher model confidence (pr
 **Precision-Weighted Prediction Error (PWPE):**  
 We define surprisal (prediction error) as the cosine distance between the expected direction and the new observation:
 \[
-\text{Drift}_t = 1 - \mu_{t-1}^T x_t
+\hat{\mu}_{t-1} = \frac{\mu_{t-1}}{\|\mu_{t-1}\|}, \qquad
+\text{Drift}_t = 1 - \hat{\mu}_{t-1}^T x_t
 \]
 The PWPE scales this drift by the system's prior confidence:
 \[
