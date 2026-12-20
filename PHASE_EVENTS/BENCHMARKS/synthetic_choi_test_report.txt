@@ -1,0 +1,32 @@
+[*] Loading dataset: synthetic_choi_dataset.json...
+[*] Total documents: 10
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2863.75it/s]
+[doc_00] sentences=15 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2376.50it/s]
+[doc_01] sentences=19 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2389.51it/s]
+[doc_02] sentences=15 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2365.80it/s]
+[doc_03] sentences=19 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2245.80it/s]
+[doc_04] sentences=11 events=0 eligible=1 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2038.17it/s]
+[doc_05] sentences=15 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2539.46it/s]
+[doc_06] sentences=19 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2399.18it/s]
+[doc_07] sentences=19 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2499.26it/s]
+[doc_08] sentences=19 events=0 eligible=2 matches=0 P=0.00 R=0.00
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 2644.93it/s]
+[doc_09] sentences=9 events=0 eligible=0 matches=0 P=0.00 R=0.00
+
+==================================================
+ SEGMENTATION TEST RESULTS (ALL DOCUMENTS)
+==================================================
+Documents evaluated: 10
+Total eligible boundaries: 17
+Mean Precision: 0.00
+Mean Recall: 0.00
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ 20.12.2026 @ 13:14 by Architect & Kettler
+
