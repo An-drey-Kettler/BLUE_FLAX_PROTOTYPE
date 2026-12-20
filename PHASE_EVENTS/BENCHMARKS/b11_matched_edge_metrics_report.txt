@@ -1,15 +1,14 @@
 ==============================================================================
 PROJECT_BLUE_FLAX — Item B11 Matched Edge Hardware Audit (Exact Pipeline)
-Git commit: unknown | sentence-transformers: 6.3.0 | test_text.txt SHA256[:16]: f077654c7a2e8309
+Git commit: n/a (workspace not under git) | sentence-transformers: 6.3.0 | test_text.txt SHA256[:16]: f077654c7a2e8309 | wikisection_en_city_train.json SHA256[:16]: bb6a0d246b3a8b97 | upstream: github.com/An-drey-Kettler/BLUE_FLAX_PROTOTYPE
 ==============================================================================
 Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Chunks: 315 (smart_chunk_text)
-Model Init Latency : 7093.96 ms
-End-to-End Mean    : 192.61 ms/chunk
-End-to-End p50     : 178.33 ms/chunk
-End-to-End p95     : 330.97 ms/chunk
-End-to-End p99     : 481.66 ms/chunk
-Pure vMF Math Mean : 0.1198 ms/chunk (p95: 0.1860 ms)
-Throughput         : 5.19 chunks/s (1460 chars/s)
-Peak RSS Memory    : 1006.0 MB
+Model Init Latency : 4005.99 ms
+End-to-End Mean    : 183.34 ms/chunk
+End-to-End p50     : 177.59 ms/chunk
+End-to-End p95     : 242.67 ms/chunk
+End-to-End p99     : 393.68 ms/chunk
+Pure vMF Math Mean : 0.1021 ms/chunk (p95: 0.1298 ms)
+Throughput         : 5.45 chunks/s (1534 chars/s)
+Peak RSS Memory    : 1513.1 MB
 ==============================================================================
-09.12.2026 @ 20:45 local by Beacon-3 & Kettler
