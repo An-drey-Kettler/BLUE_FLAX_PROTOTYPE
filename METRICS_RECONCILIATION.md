@@ -21,16 +21,49 @@ Two AUROC values appear in the repository:
 ## 4. Implication for the Reviewer
 The reviewer is **right** that the binary AUROC (0.5237) is the honest deployment metric. We **acknowledge** this. The 0.9801 figure should be interpreted as **ranking ability**, not deployment performance. We will report **both** in future versions, with clear labels.
 
-## 5. Post-Audit Update (Prior-Only Normalization)
+## 5. Post-Audit Update (Prior-Only Normalization → Randomized Sites)
 
-After restoring prior-only Z-score normalization (review item N6), the AUROC/AUPRC changed slightly:
-- **AUROC:** 0.9806 (was 0.9801)
-- **AUPRC:** 0.2582 (was 0.2505)
+After restoring prior-only Z-score normalization (N6) and switching to randomized sites (Item 18, seed 42), the AUROC/AUPRC changed as follows:
+- **AUROC:** 0.9801 → 0.9806 (prior-only) → **0.9842** (prior-only + randomized sites)
+- **AUPRC:** 0.2505 → 0.2582 (prior-only) → **0.4788** (prior-only + randomized sites)
+- **Binary AUROC (Z ≥ 2.0):** **0.8908** (one-trace, same randomized sites)
 - **Samples:** 5,304 (17 positives)
 
-This confirms that the correction (prior-only) does not undermine the ranking ability, and the updated figures are the ones to cite.
+The one-trace metrics now come from the same `auroc_test_binary.py` run: continuous AUROC 0.9842, binary AUROC 0.8908, recall 0.8235, FPR 0.0420 (TP=14, FP=222, FN=3, TN=5065).
 
 ## 6. Next Steps
 - **Bootstrap confidence interval** on the continuous AUROC (17 positives).
 - **Baselines:** adjacent cosine, Raw EMA centroid, CUSUM.
 - **Precision@k** and **recall at 1% FPR**.
+
+## 7. Item 21 — Old Binary Log (0.5237) Retracted; One-Trace Metrics
+
+The script that produced **0.5237** (19 scheduled sites, 6,004 samples, 95 positives) is not preserved (overwritten in place; neither Operator nor Beacon-3/4 has it), so the exact labels and averaging cannot be reconstructed. **0.5237 is therefore retracted as unverifiable** and replaced with one-trace metrics from `auroc_test_binary.py` (17 randomized sites, seed 42, 5,304 samples, 17 positives):
+
+| Metric | Value |
+|--------|-------|
+| Continuous AUROC (ranking) | **0.9842** |
+| Continuous AUPRC | **0.4788** |
+| Binary AUROC (Z ≥ 2.0) | **0.8908** |
+| Recall (Z ≥ 2.0) | **0.8235** |
+| FPR (Z ≥ 2.0) | **0.0420** |
+| TP / FP / FN / TN | 14 / 222 / 3 / 5065 |
+
+Both ranking and Z ≥ 2 metrics now come from the same trace.
+
+## 8. Provenance and Reconciliation (Item 34)
+
+`get_meta()` now reports:
+- `Git commit: n/a (workspace not under git)`
+- `sentence-transformers` version
+- `test_text.txt` SHA256[:16] = `f077654c7a2e8309`
+- `wikisection_en_city_train.json` SHA256[:16] = `bb6a0d246b3a8b97`
+- `wikisection_en_city_test.json` SHA256[:16] = `3074a1f7dd35c2f8`
+- upstream repository URL
+
+WikiSection JSON hashes are reported separately from `test_text.txt`.
+
+**Reconciliation of numbers:**
+- **AUROC:** `0.9801 → 0.9806 → 0.9842` (pre/post prior-only normalization; then randomized sites, Item 18).
+- **End-to-end latency:** `212.4 ms → 192.61 ms → 183.34 ms` (pre/post Item 33: warmup reset, streaming RSS before batch encode, κ cap 1.0e6, separate normalization/classification timing).
+- **0.5237:** retracted (see §7).
