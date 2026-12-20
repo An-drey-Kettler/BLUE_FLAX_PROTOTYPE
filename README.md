@@ -44,6 +44,8 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 * **`PHASE_EVENTS/BENCHMARKS/matched_budget_benchmark.py`** — Matched alert budget comparison (vMF vs Sprung at K=13 and K=221).
 * **`PHASE_EVENTS/BENCHMARKS/eval_segmentation_pipeline.py`** — Pk/WindowDiff evaluation tool for WikiSection (and other segmentation datasets).
 * **`scripts/`** — Benchmark and evaluation scripts (see `scripts/README.md` for full list). All scripts used to produce the results in `BENCHMARK_REPORT.md` and `TECHNICAL_REPORT_v4.md`.
+- `eval_tiage_dialseg.py` — TIAGE & DIALSEG711 benchmark (Pk/WindowDiff/AUROC/F1 for vMF, Raw EMA, RollingZ, Random).
+- `audit_b14_item20.py` — Item 20 held-out + same-language donors (AUROC/AUPRC, entry/recovery/false alarms).
 
 ## Outputs
 
@@ -69,6 +71,12 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
 - **Matched Budget (Fixed):** On unblinded author annotation (10 true positives), vMF achieves Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10). **Note:** This test is preliminary (N2: top-K by time, not by score). See `PHASE_EVENTS/BENCHMARKS/matched_budget_fixed_report.txt`.
+**Note:** all numbers below reflect the post-audit reruns (20.12.2026); older figures are retained only as history where explicitly marked as retracted.
+- **Held-out same-language (Item 20):** 4 Russian donors spliced into `raw_1.txt` (held-out, 160K), randomized sites (17, seed 42): AUROC 0.9990, AUPRC 0.8618 (20,604 samples, 68 positives). See `PHASE_EVENTS/BENCHMARKS/b14_item20_report.txt`.
+- **WikiSection long articles (Item 30):** 12 articles >100 chunks: vMF Pk 0.4724 / WD 0.4768; TextTiling Pk 0.3907 / WD 0.4893; paired ΔPk vMF−Random −0.0098. See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
+- **Synthetic Choi (Item 31):** 10 documents, 9–19 sentences, 17 eligible boundaries, 0 vMF events (regime boundary). See `PHASE_EVENTS/BENCHMARKS/synthetic_choi_test_report.txt`.
+- **Splice test (Item 21):** one-trace: continuous AUROC 0.9842, binary AUROC (Z ≥ 2.0) 0.8908, recall 0.8235, FPR 0.0420 (17 randomized sites, 5,304 samples; old 0.5237 retracted). See `PHASE_EVENTS/BENCHMARKS/auroc_test_binary_position_report.txt`.
+- **TIAGE/DialSeg711:** vMF Pk=0.48 vs Random Pk=0.45 (vMF underperforms); RollingZ_Cosine Pk=0.38 (best). Confirms N3. See `PHASE_EVENTS/BENCHMARKS/TIAGE_DIALSEG_BENCHMARK_REPORT.txt`.
   
 ## Quick Start
 
