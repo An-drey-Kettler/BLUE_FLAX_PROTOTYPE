@@ -71,7 +71,9 @@ This directory contains the working codebase for the Semantic Drift stabilizatio
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline: MiniLM-L12-v2 + smart_chunk_text, mean/p50/p95/p99 latencies).
 - **Matched Budget (Fixed):** On unblinded author annotation (10 true positives), vMF achieves Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10). **Note:** This test is preliminary (N2: top-K by time, not by score). See `PHASE_EVENTS/BENCHMARKS/matched_budget_fixed_report.txt`.
+
 **Note:** all numbers below reflect the post-audit reruns (20.12.2026); older figures are retained only as history where explicitly marked as retracted.
+
 - **Held-out same-language (Item 20):** 4 Russian donors spliced into `raw_1.txt` (held-out, 160K), randomized sites (17, seed 42): AUROC 0.9990, AUPRC 0.8618 (20,604 samples, 68 positives). See `PHASE_EVENTS/BENCHMARKS/b14_item20_report.txt`.
 - **WikiSection long articles (Item 30):** 12 articles >100 chunks: vMF Pk 0.4724 / WD 0.4768; TextTiling Pk 0.3907 / WD 0.4893; paired ΔPk vMF−Random −0.0098. See `PHASE_EVENTS/BENCHMARKS/wikisection_pk_windowdiff_report.txt`.
 - **Synthetic Choi (Item 31):** 10 documents, 9–19 sentences, 17 eligible boundaries, 0 vMF events (regime boundary). See `PHASE_EVENTS/BENCHMARKS/synthetic_choi_test_report.txt`.
