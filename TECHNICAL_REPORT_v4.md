@@ -13,7 +13,7 @@ Audited technical overview of the **BLUE_FLAX** prototype incorporating Daniel F
 
 ## 2. Mathematical Framework
 Tracks incoming semantic chunks as unit vectors $x_t \in S^{383}$ against an EMA resultant vector $\mu_t$ ($\beta = 0.85$). Directional concentration $\kappa_t$ is estimated via Banerjee's approximation, yielding a Precision-Weighted Prediction Error ($\text{PWPE}_t$) causally computed from prior state without look-ahead leakage.
-The negative log-likelihood of the von Mises–Fisher (vMF) distribution, −ln p(xₜ | μ̂ₜ₋₁, κₜ₋₁) = −κₜ₋₁ μ̂ₜ₋₁ᵀ xₜ − ln C_d(κₜ₋₁), serves as a local proxy for variational free energy (VFE), where the change in free energy relative to the expected direction is proportional to PWPEₜ = κₜ₋₁ (1 − μ̂ₜ₋₁ᵀ xₜ).
+For fixed concentration κ, PWPEₜ equals the relative log-likelihood ratio between the mean direction and the observation: PWPEₜ = ln[p(μ̂ₜ₋₁)/p(xₜ)] = κₜ₋₁ (1 − μ̂ₜ₋₁ᵀ xₜ). The normalizer ln C_d(κₜ₋₁) cancels within this ratio but varies across κ; a variational free-energy interpretation would require a specified posterior and objective and is therefore not claimed here.
 
 ## 3. Empirical Benchmarks & Metric Reconciliation
 - **Ablation & Splicing:** vMF weighting detects `14` events vs. `11` for raw EMA centroids; synthetic splice tests (`17` injection sites, `5,304` samples) achieve **`AUROC = 0.9801`** under continuous Z-score ranking (`scripts/auroc_test_binary.py`) versus `0.5237` under hard binary thresholds (`METRICS_RECONCILIATION.md`).
