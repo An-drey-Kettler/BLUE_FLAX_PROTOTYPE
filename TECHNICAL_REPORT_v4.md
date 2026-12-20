@@ -25,6 +25,7 @@ Requires a `50–60` chunk warmup phase, evaluated primarily on composite corpor
   - **TIAGE (n = 260):** RollingZ_Cosine (Pₖ = 0.3788, F1 = 0.3571, AUROC = 0.6543) and Raw_EMA (Pₖ = 0.4366, AUROC = 0.5192) outperform vMF_PWPE (Pₖ = 0.4856, AUROC = 0.4134; Random Pₖ = 0.4530).
   - **DialSeg711 (n = 430):** RollingZ_Cosine (Pₖ = 0.3556, F1 = 0.4481, AUROC = 0.8263) and Raw_EMA (Pₖ = 0.4031, F1 = 0.3234, AUROC = 0.6981) outperform vMF_PWPE (Pₖ = 0.4731, AUROC = 0.4611; Random Pₖ = 0.4582).
   - **Architectural Takeaway:** This empirically confirms Reviewer Note N3 (unweighted centroid / adjacent cosine jump suffices for isolated turn-level topic shifts, whereas κ-weighted vMF_PWPE is specialized for continuous multi-turn state tracking).
+  - **κ initialization (live vs. dialogue scripts):** `live_monitor_vmf.py` starts κ at 10⁶, while `eval_tiage_dialseg.py` initializes `running_vec` directly from `vecs[0]` (r₀ = 1.0, κ₀ ≈ 384). Both initialization schemes are reported explicitly; the dialogue results in §4 are produced with the dialogue-script initialization, not the live default.
 
 ## 5. Conclusion
 Demonstrates lightweight (`0.41 ms` math) semantic change detection on legacy hardware, extended to **PROJECT_COMPASS_PROTOTYPE** and **BARCHER_GUARD** (`DOI: 10.5281/zenodo.24888062`).
