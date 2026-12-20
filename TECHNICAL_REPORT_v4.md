@@ -16,8 +16,8 @@ Tracks incoming semantic chunks as unit vectors $x_t \in S^{383}$ against an EMA
 For fixed concentration κ, PWPEₜ equals the relative log-likelihood ratio between the mean direction and the observation: PWPEₜ = ln[p(μ̂ₜ₋₁)/p(xₜ)] = κₜ₋₁ (1 − μ̂ₜ₋₁ᵀ xₜ). The normalizer ln C_d(κₜ₋₁) cancels within this ratio but varies across κ; a variational free-energy interpretation would require a specified posterior and objective and is therefore not claimed here.
 
 ## 3. Empirical Benchmarks & Metric Reconciliation
-- **Ablation & Splicing:** vMF weighting detects `14` events vs. `11` for raw EMA centroids; synthetic splice tests (`17` injection sites, `5,304` samples) achieve **`AUROC = 0.9801`** under continuous Z-score ranking (`scripts/auroc_test_binary.py`) versus `0.5237` under hard binary thresholds (`METRICS_RECONCILIATION.md`).
-- **Baselines & Hardware:** Shows conservative event rates on WikiSection vs. TextTiling, captures technical shifts in matched-budget tests ($K=13$), and runs on Intel Core i3 M 380 at `212.4 ms/chunk` mean (`p95 = 396 ms`, `0.41 ms` vMF math overhead, `939 MB` peak RSS).
+- **Ablation & Splicing:** vMF weighting detects `14` events vs. `11` for raw EMA centroids; synthetic splice tests (17 randomized sites, seed 42, 5,304 samples) achieve **`AUROC = 0.9842`** under continuous Z-score ranking and **binary AUROC 0.8908** (Z ≥ 2.0, recall 0.8235, FPR 0.0420) from the same trace (`auroc_test_binary.py`); the old `0.5237` is retracted as unverifiable (see `METRICS_RECONCILIATION.md` §7).
+- **Baselines & Hardware:** Shows conservative event rates on WikiSection vs. TextTiling, captures technical shifts in matched-budget tests ($K=13$), and runs on Intel Core i3 M 380 at `183.34 ms/chunk` mean (`p95 = 242.67 ms`, `0.1021 ms` vMF math overhead, `1513.1 MB` peak RSS; see `b11_matched_edge_metrics_report.txt`).
 
 ## 4. Scope & Limitations
 Requires a `50–60` chunk warmup phase, evaluated primarily on composite corpora (`test_text.txt`), implementing a local semantic change detector rather than a full generative Active Inference agent.
