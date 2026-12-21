@@ -19,6 +19,7 @@ This folder contains the benchmark and evaluation scripts used to produce the re
 - `audit_matched_budget_fixed.py` — Fixed matched budget comparison (independent annotation, K=10).
 - `audit_b9_b10_wikisection.py` — B9 & B10 audit (Pk/WindowDiff on 12 long WikiSection articles: Random, TextTiling, vMF).
 - `eval_tiage_dialseg.py` — TIAGE & DIALSEG711 benchmark (Pk/WindowDiff/AUROC/F1 for vMF, Raw EMA, RollingZ, Random).
+- `eval_tiage_dialseg_all_baselines.py` — TIAGE & DIALSEG711 extended benchmark (same + CUSUM, BOCPD); writes `TIAGE_DIALSEG_ALL_BASELINES_REPORT.txt`.
 - `audit_b14_item20.py` — Item 20 held-out + same-language donors (AUROC/AUPRC, entry/recovery/false alarms).
 
 ---
