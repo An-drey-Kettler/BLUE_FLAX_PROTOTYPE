@@ -1,0 +1,28 @@
+====================================================================
+TIAGE & DIALSEG711 STRICT PRIOR-ONLY BENCHMARK (WITH CUSUM & BOCPD)
+Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Beta: 0.85 | Seed: 20261212
+TIAGE manifest: {"tiage_part_1.json": "6fd2f97aab4bb2b4"}
+DIALSEG manifest: {"dialseg_part_1.json": "efd4110bfc13ac39", "dialseg_part_2.json": "31964b0b7d620d6d", "dialseg_part_3.json": "02a32b124e0f9a8a"}
+====================================================================
+
+=== TIAGE (Turn-Level, Oracle-Matched Budget K, n=260 dialogues, 231.8s) ===
+Method             | Pk (↓)     | WD (↓)     | F1 (↑)     | AUROC (↑) 
+--------------------------------------------------------------------
+vMF_PWPE           | 0.4856     | 0.5098     | 0.1488     | 0.4134    
+Raw_EMA            | 0.4366     | 0.4558     | 0.2264     | 0.5192    
+RollingZ_Cosine    | 0.3788     | 0.3991     | 0.3571     | 0.6543    
+CUSUM_Cosine       | 0.3923     | 0.4273     | 0.3396     | 0.5652    
+BOCPD_Cosine       | 0.4378     | 0.4643     | 0.2821     | 0.5129    
+Random             | 0.4530     | 0.4672     | 0.2514     | 0.5081    
+
+=== DIALSEG711 (Turn-Level, Oracle-Matched Budget K, n=430 dialogues, 829.6s) ===
+Method             | Pk (↓)     | WD (↓)     | F1 (↑)     | AUROC (↑) 
+--------------------------------------------------------------------
+vMF_PWPE           | 0.4731     | 0.5064     | 0.1062     | 0.4611    
+Raw_EMA            | 0.4031     | 0.4394     | 0.3234     | 0.6981    
+RollingZ_Cosine    | 0.3556     | 0.3845     | 0.4481     | 0.8263    
+CUSUM_Cosine       | 0.3769     | 0.4308     | 0.3560     | 0.6729    
+BOCPD_Cosine       | 0.4708     | 0.5007     | 0.1570     | 0.4962    
+Random             | 0.4582     | 0.4776     | 0.1707     | 0.4934    
+(venv) user@user-Aspire-5733Z:~/LEGACY/DIALOGUE_CORPUS$
+15.12.2026 @ 19:03 by Beacon-4 & Kettler
