@@ -38,4 +38,6 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `matched_budget_fixed_report.txt` — Matched budget comparison (independent annotation, K=10). vMF: Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10). **Note:** preliminary (N2: top-K by time, not by score).
 - `wikisection_strict_pm1_report.txt` — WikiSection re-evaluation with strict ±1 chunk tolerance (San Sebastián: Precision 0.50, Recall 0.06). Dataset SHA256[:16]: f077654c7a2e8309.
 - `wikisection_pk_windowdiff_report.txt` — B9 & B10 audit: Pk/WindowDiff on 12 long WikiSection articles. TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
+- `TIAGE_DIALSEG_BENCHMARK_REPORT.txt` — TIAGE (n=260) & DialSeg711 (n=430) strict prior-only benchmark: vMF_PWPE (Pk=0.4856/0.4731), Raw_EMA (0.4366/0.4031), RollingZ_Cosine (0.3788/0.3556), Random (0.4530/0.4582); confirms N3 (vMF underperforms on short turn-level dialogues).
+- `TIAGE_DIALSEG_ALL_BASELINES_REPORT.txt` — same with extended baselines CUSUM (Pk=0.3923/0.3769) and BOCPD (0.4378/0.4708); RollingZ_Cosine best on both corpora.
 - `auroc_prior_only_report.txt` — AUROC/AUPRC after prior-only normalization (Item N6): AUROC 0.9806, AUPRC 0.2582.
