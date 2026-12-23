@@ -1,0 +1,7 @@
+{
+  "source": "benjaminbeilharz/better_daily_dialog:test",
+  "total_clean_dialogues": 323,
+  "overlap_dropped": 0,
+  "file": "/home/user/LEGACY/HELD_OUT_BENCHMARK/data/heldout_raw_pool.json",
+  "sha256": "1080b12e125e2905542bcd2b18b57611c221d0e5da3f44c490f67e837c1bc92c"
+}
