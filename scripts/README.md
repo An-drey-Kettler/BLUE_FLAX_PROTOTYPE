@@ -25,6 +25,7 @@ This folder contains the benchmark and evaluation scripts used to produce the re
 - `build_blind_benchmark_set.py` — Builds the 125-dialogue held-out benchmark (50 calibration + 75 test: 25 gradual, 25 abrupt, 25 variance); writes ground truth + blind pack + secret key.
 - `run_blind_benchmark.py` — Runs 5 methods (Raw EMA, vMF PWPE, RollingZ, CUSUM, BOCPD) at fixed 5% FPR; writes `HELDOUT_BLIND_BENCHMARK_REPORT.txt`.
 - `compute_iaa_report.py` — Computes inter-annotator agreement (Cohen's κ, raw & harmonized) and onset accuracy; writes `INTERNAL_CONSISTENCY_REPORT.txt`.
+- `test_wikisection.py` — WikiSection evaluation (San Sebastián, Hospers, Izium, Wallingford): document-start exclusion, one-to-one ±1 matching, dedup, final-chunk exclusion; writes `test_wikisection_report.txt`.
 
 ---
 **Note:** All scripts use the same encoder (`paraphrase-multilingual-MiniLM-L12-v2`) and corpus (`test_text.txt`), unless otherwise specified.
