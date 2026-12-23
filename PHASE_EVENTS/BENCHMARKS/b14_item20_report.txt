@@ -1,16 +1,33 @@
-Batches: 100%|██████████████████████████████████| 10/10 [01:06<00:00,  6.69s/it]
+python audit_b14_item20.py
+[*] Loading model and precomputing embeddings once...
+Loading weights: 100%|██████████████████████| 199/199 [00:00<00:00, 611.35it/s]
+
+[*] Reading raw_1.txt...
+[*] Total chunks: 306
 [*] Randomized sites (seed=42, n=17): [75, 76, 95, 135, 154, 155, 172, 183, 192, 193, 199, 205, 210, 233, 235, 236, 243]
 
-[*] AUROC (all donors, held-out=raw_1.txt): 0.9990
-[*] AUPRC: 0.8618
-[*] Total samples: 20604 | Positives: 68
-[*] Entry Z mean: 4.6572 | p50: 4.3855
-[*] Recovery Z mean: -0.8711 | p50: -1.0301
-[*] False alarms (Z >= 2.0): 373 / 20536
+[*] Reading raw_2.txt...
+[*] Total chunks: 308
+[*] Randomized sites (seed=42, n=17): [75, 77, 96, 136, 155, 156, 173, 184, 193, 195, 200, 206, 211, 235, 237, 238, 245]
 
-[*] Per-donor AUROC:
-    Чёрные дыры обладают: 0.9995
-    Для приготовления бо: 0.9997
-    Марафонская дистанци: 0.9978
-    В тысяча четыреста д: 0.9990
-(venv) 20.12.2026 @ 11:50 by Architect & Kettler
+[*] Reading raw_3.txt...
+[*] Total chunks: 683
+[*] Randomized sites (seed=42, n=17): [107, 108, 112, 171, 298, 301, 348, 353, 419, 446, 462, 471, 484, 486, 501, 533, 604]
+
+[*] Reading raw_4.txt...
+[*] Total chunks: 326
+[*] Randomized sites (seed=42, n=17): [76, 78, 99, 144, 165, 185, 197, 206, 207, 208, 214, 221, 227, 253, 255, 256, 265]
+
+[*] AUROC (all donors, all held-out docs): 0.9976
+[*] AUPRC: 0.7345
+[*] Total samples: 109548 | Positives: 272
+[*] Entry Z mean: 4.5807 | p50: 4.3861
+[*] Recovery Z mean: -0.8691 | p50: -0.9696
+[*] False alarms (Z >= 2.0): 2694 / 109276
+
+[*] Per-document AUROC:
+    raw_1.txt: 0.9990
+    raw_2.txt: 0.9984
+    raw_3.txt: 0.9966
+    raw_4.txt: 0.9979
+(venv) user@user-Aspire-5733Z:~/LEGACY/BLUE_FLAX_PROTOTYPE$ 24.12.2026 @ 06:13 by Architect & Kettler
