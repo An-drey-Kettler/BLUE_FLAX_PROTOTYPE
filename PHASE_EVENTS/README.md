@@ -35,7 +35,7 @@ This folder contains the telemetry and reports from the BLUE_FLAX_PROTOTYPE.
 - `validation_stats_test.txt` — Exploratory threshold-split validation log (`validation_stats.py`: Welch t = 25.09, p = 3.88e-24, Cohen's d = 1.99).
 - `b8_bootstrap_baselines_report.txt` — B8 & B13 audit (1,000-resample bootstrap 95% CI + 3 baselines).
 - `b11_matched_edge_metrics_report.txt` — B11 audit (matched pipeline): mean 192.61 ms, p95 330.97 ms, p99 481.66 ms, peak RSS 1,006.0 MB.
-- - `b14_item20_report.txt` — Item 20: same-language Russian donors + held-out documents (`raw_1..4.txt`), randomized sites (seed 42), entry Z alone: AUROC 0.9976, AUPRC 0.7345 (109,548 samples, 272 positives); per-document AUROC 0.9966–0.9990; false alarms 2,694/109,276 (2.47%).
+- `b14_item20_report.txt` — Item 20: same-language Russian donors + held-out documents (`raw_1..4.txt`), randomized sites (seed 42), entry Z alone: AUROC 0.9976, AUPRC 0.7345 (109,548 samples, 272 positives); per-document AUROC 0.9966–0.9990; false alarms 2,694/109,276 (2.47%).
 - `matched_budget_fixed_report.txt` — Matched budget comparison (independent annotation, K=10). vMF: Precision 0.80 / Recall 0.80 (8/10) vs Sprung 0.00 / 0.00 (0/10). **Note:** preliminary (N2: top-K by time, not by score).
 - `wikisection_strict_pm1_report.txt` — WikiSection re-evaluation with strict ±1 chunk tolerance (San Sebastián: Precision 0.50, Recall 0.06). Dataset SHA256[:16]: f077654c7a2e8309.
 - `wikisection_pk_windowdiff_report.txt` — B9 & B10 audit: Pk/WindowDiff on 12 long WikiSection articles. TextTiling Pk=0.39, vMF Pk=0.47, Random Pk=0.49.
