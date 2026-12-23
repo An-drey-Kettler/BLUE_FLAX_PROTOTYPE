@@ -1,0 +1,48 @@
+============================================================================================
+HELD-OUT BLINDED DIALOGUE BENCHMARK — FIXED 5% STATIONARY FALSE-ALARM BUDGET
+Encoder: paraphrase-multilingual-MiniLM-L12-v2 | Beta: 0.85 | Warmup: 5 | Seed: 20261216
+Ground Truth SHA-256: f7402bdac30537d0 | Calibration Stationary Dialogues: 50
+Test Counts: gradual_turn=25, abrupt_change=25, increased_variance=25
+============================================================================================
+
+1. CALIBRATED THRESHOLDS (Stationary Step-Level FPR = 5.0%):
+Method             |   Cutoff tau |  Calib FPR
+------------------------------------------------
+Raw_EMA            |       1.5834 |      5.14%
+vMF_PWPE           |      -0.2895 |      5.14%
+RollingZ_Cosine    |       2.0806 |      5.14%
+CUSUM_Cosine       |       2.9890 |      5.14%
+BOCPD_Cosine       |       0.0667 |      0.23%
+
+2. GRADUAL TOPIC TURNS (Caught Before Turn Completion t in [t_start, t_end]):
+Method             | Caught% (↑) |  Mean Delay | Pre-Turn FPR | Peak-Z AUROC
+--------------------------------------------------------------------------
+Raw_EMA            |       52.0% |     1.54 st |       12.00% |       0.5840
+vMF_PWPE           |        0.0% |         N/A |        0.00% |       0.0200
+RollingZ_Cosine    |       32.0% |     1.88 st |        4.00% |       0.4848
+CUSUM_Cosine       |       40.0% |     2.40 st |        4.00% |       0.6360
+BOCPD_Cosine       |        0.0% |         N/A |        0.00% |       0.4444
+   -> Paired Delta (Raw_EMA - vMF_PWPE) on Gradual Turns: +52.0 pp (95% CI: [+32.0, +72.0] pp)
+
+3. ABRUPT TOPIC CHANGES (Caught Within [t_jump, t_jump+2]):
+Method             | Caught% (↑) |  Mean Delay | Pre-Jump FPR | Peak-Z AUROC
+--------------------------------------------------------------------------
+Raw_EMA            |       48.0% |     0.50 st |        6.67% |       0.5128
+vMF_PWPE           |        0.0% |         N/A |        0.00% |       0.0200
+RollingZ_Cosine    |        8.0% |     0.00 st |       12.00% |       0.3240
+CUSUM_Cosine       |       20.0% |     0.40 st |        9.33% |       0.5024
+BOCPD_Cosine       |        0.0% |         N/A |        0.00% |       0.3268
+
+4. INCREASED WITHIN-TOPIC VARIANCE (False-Alarm Specificity Test, Lower is Better):
+Method             | Step FPR (↓) | Any-Alarm Run% (↓)
+------------------------------------------------------
+Raw_EMA            |        5.85% |              32.0%
+vMF_PWPE           |        5.26% |              12.0%
+RollingZ_Cosine    |        9.94% |              48.0%
+CUSUM_Cosine       |       26.90% |              40.0%
+BOCPD_Cosine       |        0.00% |               0.0%
+
+============================================================================================
+Elapsed Runtime: 123.8s
+============================================================================================
+16.12.2026 @ 20:47 by Beacon-4 & Kettler
