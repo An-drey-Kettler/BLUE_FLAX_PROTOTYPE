@@ -1,0 +1,35 @@
+========================================================================================
+INTERNAL CONSISTENCY & DISTINGUISHABILITY CHECK (ARCHITECT/ARCHIE & BEACON)
+Disclosure: Two project participants independently labeled 75 shuffled held-out dialogues
+(blinded to blind_key_SECRET.json and detector outputs during labeling, though not blind
+to project hypotheses). This is an internal consistency check, not an external blind study.
+Additionally, Beacon authored the dataset construction script (build_blind_benchmark_set.py)
+and therefore knew the generative templates of the three classes, whereas Architect/Archie
+labeled the texts without inspecting the generator code.
+Beacon SHA-256: f67f9741b1ef5f3c | Archie SHA-256: d532b016ee821f3e
+========================================================================================
+1. Raw Inter-Annotator Agreement (Literal Label Strings) : Cohen's kappa = 0.5000 (Exact match = 66.7%, 50/75)
+   Explanation: Archie's initial label schema assigned bridge-marker transitions (turns 6-8)
+   to 'abrupt_change' while explicitly tagging all 25 bridge cases in notes ('Маркеры-связки
+   на turn 6-8'); Beacon's label assigned those same 25 bridge cases to 'gradual_turn'.
+2. Harmonized Inter-Annotator Agreement (Unified Rule)   : Cohen's kappa = 1.0000 (Exact match = 100.0%, 75/75)
+   Rule applied: Bridge-marker transitions ('Маркеры-связки на turn 6-8') -> 'gradual_turn';
+   unbridged scene cuts ('Без маркера-связки') -> 'abrupt_change'.
+   Note: Archie's raw schema assigned bridge-marker cases (turns 6-8) to 'abrupt_change'
+   (explicitly tagged in notes); after harmonization with Beacon's schema (bridge -> 'gradual_turn'),
+   kappa = 1.0000.
+3. Accuracy vs. Constructed Ground Truth (n=75):
+   - Beacon vs. Ground Truth (authored generator templates) : 100.0% (75/75)
+   - Archie (Raw) vs. Ground Truth                          :  66.7% (50/75)
+   - Archie (Harmonized) vs. Ground Truth                   : 100.0% (75/75)
+4. Onset Localization Accuracy (|t_annotator - t_start| <= 1 turn):
+   - Beacon : 100.0% (MAE = 0.00 turns)
+   - Archie : 100.0% (MAE = 0.67 turns; systematic +1 turn offset from bridge start to target turn)
+----------------------------------------------------------------------------------------
+Methodological Limitation (Semi-Synthetic Scaffolding):
+  Because the gradual-turn and increased-variance subsets contain explicit lexical markers
+  inserted by the construction script, visual/LLM classification of these 75 items is
+  structurally straightforward. This check verifies internal rubric consistency and class
+  separability on the constructed benchmark, and does not claim equivalent human/LLM
+  separability on naturally occurring unscripted conversations.
+========================================================================================
