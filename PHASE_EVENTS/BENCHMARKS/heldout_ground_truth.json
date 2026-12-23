@@ -1,0 +1,3340 @@
+[
+  {
+    "sample_id": "CAL_001",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "May I help you with something ?",
+      "I would like to return some books .",
+      "I ’ ll take them .",
+      "Here you go .",
+      "These books were due two weeks ago .",
+      "Yeah . I totally forgot they were due .",
+      "You will need to pay late fees on these books .",
+      "How much are the late fees ?",
+      "The fee is 25 cents every day .",
+      "I have to pay 25 cents a day ?",
+      "And that ’ s for each book that is late .",
+      "That shouldn ’ t be a problem ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_669"
+    ]
+  },
+  {
+    "sample_id": "CAL_002",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Yes , madam ? Can I help you ?",
+      "Oh , yes , please . But you are just closing , aren't you ?",
+      "Well , yes , we are , madam . The shop shuts down in five minutes .",
+      "I shall not keep you long then . It was about some saucepans you had in your window last week .",
+      "Last week , madam ? I really can't remember which ones you mean . What were they like ?",
+      "Oh , they were lovely . Sort of imitation wood , dark brown color , country-style you know , and the lids , if I remember rightly , they had a sort of leaf pattern , or was it flowers ?",
+      "That's strange . I don't recognize any of the ones we had from that description . Are you sure they were in this shop ?",
+      "Oh , you must know the ones I mean . They were on sale , a real bargain . Reduced to a quarter of the original price . I couldn't believe my eyes when I saw them .",
+      "I am afraid the sales are over now , madam . And you know we all sold out of the saucepans .",
+      "I don't think you did , you know . My neighbor told me she saw some here only yesterday .",
+      "Well , it's all new stock in the window now .",
+      "May I just have a look , to see if there is anything else ?",
+      "Eh , well , madam , as you know we are closing .",
+      "Yes , yes , I am sorry I won't keep you . It must get on your nerves when customers come in right at closing time . But they were such beautiful saucepans . I ’ d have bought them if I had made up my mind on the spot .",
+      "Perhaps madam , if you come back tomorrow , I could show you the whole range of kitchen ware . And there are still one or two things at the sale price .",
+      "Oh , look ! That was the one there . That is the sort of thing I was looking for . But it's not quite the color .",
+      "That might be the artificial lighting , madam . Of course , if you could come back in daylight , you might find it ’ s exactly what you are looking for .",
+      "There it is . That is the pattern ! The set behind you . Thank goodness , they haven't been sold . And thank you so much for being so patient with me . Yes , those are the ones ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_416"
+    ]
+  },
+  {
+    "sample_id": "CAL_003",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "What happened ? Why didn't he win ?",
+      "Didn't you hear ? He was disqualified .",
+      "How did that happen ? He's so talented ! I thought he had a great chance of winning a gold medal !",
+      "If he didn't have any drug problems , he would have won .",
+      "What ? What kind of drugs was he using ?",
+      "He was taking steroids to make him stronger and faster .",
+      "I thought that all athletes were supposed to be regularly tested for drugs .",
+      "They are . The only reason they didn't disqualify him until after the race is because the results from the text only came back afterwards .",
+      "That's so disappointing . I don't know why top athletes would feel the need to take drugs .",
+      "I don't think it's right , but I can understand why they might . Imagine how much pressure there would be to win for your country !",
+      "Regardless of how much pressure you're under , there's never a good reason to take drugs .",
+      "I agree . Hopefully with the new regulations , fewer athletes will try to cheat with drugs .",
+      "Let's hope so ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_847"
+    ]
+  },
+  {
+    "sample_id": "CAL_004",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "That's all the general information of our company . I think you already have good knowledge about our company .",
+      "Yes , I have an overall understanding .",
+      "When we have the final results , we will call you .",
+      "Then when will I get a reply at the latest ?",
+      "If you pass the interview , the personnel department will inform you within two weeks .",
+      "But if I don't pass , will you call me ?",
+      "I'm sorry we won't . You can wait for two weeks . If you don't get a telephone call , it means that you weren't successful .",
+      "Then do I have the chance to get this job ?",
+      "I'm sorry but I can't make the final decision myself , and I have to discuss it with other interviewers .",
+      "I know . No matter what the result will be , I have learned a lot from our conversation .",
+      "Your mentality is very good and that's great .",
+      "Thanks for giving me the opportunity of this interview .",
+      "My pleasure ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_143"
+    ]
+  },
+  {
+    "sample_id": "CAL_005",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "What a nice day !",
+      "yes . How about going out and enjoying the sunshine on the grass ?",
+      "great , let's go !",
+      "hey , darling , I think I might have a little heatstroke from being in the sun all day . I was so relaxed . It felt as if I were in another world .",
+      "exactly . You know , the sunshine and wind remind me of our honeymoon . You remember ? The island , the sound of the waves , the salty sea air and the sunshine ...",
+      "yes , it was wonderful but it's already been a year . How time flies !",
+      "why not go again to celebrate out one-year anniversary ? We can go to the same beach , stay in the same hotel and enjoy a dinner in the same restaurant .",
+      "are you kidding ? Can you afford it ? Do you think we can get a room on such short notice ?",
+      "never mind that , I'll take care of it . Are you available next week ?",
+      "yeah , I think so .",
+      "ok . I'll make the arrangements . It will be great .",
+      "wonderful ! I'll start packing our suitcases ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_999"
+    ]
+  },
+  {
+    "sample_id": "CAL_006",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "What's the problem , Nada ? You look down in the dumps .",
+      "I don't know . My life is a big mess . Everything is so complicated .",
+      "come on , nothing can be that bad .",
+      "but promise me , you'll keep it a secret .",
+      "ok , I promise . So what's troubling you so much ?",
+      "I've fallen in love with my boss .",
+      "really ? Is he married ?",
+      "no , of course not . He is still single .",
+      "then what's your problem ?",
+      "I try to keep it to myself . But there is a lot of gossip about us .",
+      "oh , I see . Office romance tends to be the subject of gossip .",
+      "worse still , he is trying to avoid me these days .",
+      "office romance is very tricky .",
+      "it gives me a lot of pressure and I feel depressed .",
+      "cheer up , Nada . You'll be fine ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_968"
+    ]
+  },
+  {
+    "sample_id": "CAL_007",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hey , did you hear about Jessica's party this weekend ?",
+      "Yeah , but I'm still waiting for my invitation .",
+      "Oh really ? She gave me mine earlier today .",
+      "Well , she'll probably just give me my invitation later on today .",
+      "Yeah , so are you planning on going ?",
+      "I think so . It sounds like it's going to be a lot of fun .",
+      "It really does , I can't wait .",
+      "What time does the party start ?",
+      "It starts at 8 o'clock .",
+      "Oh , well , how many people has she given invites to so far ?",
+      "I'm not sure , but I don't think she's given out that many .",
+      "Well , hopefully she'll give me my invite later on today ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_372"
+    ]
+  },
+  {
+    "sample_id": "CAL_008",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Can I help you ?",
+      "Yes , I would like to buy a Walkman . Can you tell me about the models you have ?",
+      "Well , we have a lot of models here.Did you want to listen to CD's or cassettes or the radio ?",
+      "Mostly cassette tapes .",
+      "Alright . There are several models you may want to look at.This Kreng portable cassette player is very good .",
+      "Kreng ? I've never heard of that company .",
+      "It's a German company.This unit has auto-reverse , recording capability , and an AM / FM radio band.It also has a built-in microphone .",
+      "I suppose I don't want that one then . I don't like auto-reverse . It breaks too easily .",
+      "Really ? Have you had an auto-reverse break before ?",
+      "Yes , twice now . I think it's too high-tech , and so it's the first part that breaks .",
+      "Hmm . You know , the problem might be dust . Did you clean the unit often ?",
+      "Well . No , I didn't clean it.But still , I only had the last one two months , and it broke . I don't trust auto-reverse .",
+      "Alright . Well . We have many units without auto-reverse.Here is a good unit . Very reliable.It has an AM / FM band , built-in microphone , recording capability , and no auto-reverse .",
+      "How much is it ?",
+      "This one sells for $ 39.99 .",
+      "Can I test it out ?",
+      "Of course .",
+      "It sounds great . I'll take it .",
+      "Fine . I think you'll be happy with it . It's a very good unit . Very reliable . I'll go get you a new one in a box . I will be back in just a moment .",
+      "Thanks ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_113"
+    ]
+  },
+  {
+    "sample_id": "CAL_009",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hello ! How do I get more amenities ?",
+      "I'm sorry , sir . I'm not sure I understand .",
+      "I'm talking about the free stuff , like soap and shampoo .",
+      "Oh , I see . So , you're saying that you've already run out of your amenities .",
+      "No , no . I've got plenty left .",
+      "Now I'm confused again ! What is the problem ?",
+      "What am I going to do about souvenirs ?",
+      "Oh , I get it ! You want souvenirs !",
+      "Yes , I've got enough soap for my use , but no extra soap for souvenirs .",
+      "Sir , our souvenir shop carries all those items , and as a guest you get a discount .",
+      "Please ! Free souvenirs are the only true souvenirs .",
+      "I understand completely , sir . Housekeeping will bring you souvenirs in just a moment ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_409"
+    ]
+  },
+  {
+    "sample_id": "CAL_010",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Will you be voting ?",
+      "I can ’ t wait to vote .",
+      "Who are you voting for ?",
+      "The person I ’ m voting for is the best .",
+      "What do you like about him ?",
+      "He is very intelligent .",
+      "You think so ?",
+      "That ’ s right . Plus , I agree with his policies .",
+      "I ’ m glad to hear that you are so excited .",
+      "I ’ m voting for the next President .",
+      "I ’ m sure he will be .",
+      "I ’ m going to make sure and vote ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_509"
+    ]
+  },
+  {
+    "sample_id": "CAL_011",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hi there , I want to reserve a hotel room .",
+      "No problem at all . Could I have your full name , please ?",
+      "Sure , John Sandals .",
+      "Hi , Mr . Sandals . I'm Michelle , at your service . When do you need the room ?",
+      "My plans are to be there April 14th to the 17th .",
+      "We have new room rates , sir . Will that be acceptable to you ?",
+      "Well , it depends on the price , of course . What is it ?",
+      "It's $ 308 a night .",
+      "I have no problem with that .",
+      "Great ! Would you prefer smoking or nonsmoking ?",
+      "Definitely nonsmoking . I can't handle that smell .",
+      "Nonsmoking . Now , is a queen-size bed okay ?",
+      "No problem .",
+      "Great , Mr . Sandals . Your reservation is confirmed . Now all I need is your phone number .",
+      "Of course ! It's area code 626-555-1739 .",
+      "Thank you so much , Mr . Sandals . We look forward to seeing you !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_15"
+    ]
+  },
+  {
+    "sample_id": "CAL_012",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "my lease ends next month , so I have to find a new place .",
+      "I feel sorry for you . It's a jungle out there .",
+      "Do you know any places ?",
+      "well . I guess I can ask around to see if anyone's got a room or apartment available .",
+      "thank you . I think I should also have a look at the Internet to see if anyone's got a sublet .",
+      "how much do are you looking to spend ?",
+      "I can only afford about 1,000 yuan a month .",
+      "looks like you'll have to get a place in the suburbs .",
+      "it doesn't matter , but it needs to be close to the subway or on a convenient bus route .",
+      "anything you need to have in the place ?",
+      "I want a bedroom with full bath , and it'll be better if the bedroom is on the sunny side .",
+      "you can also check out university bulletin boards .",
+      "why ? Will those be students who are leaving ?",
+      "not really , but landlords put up notices to attract students and they often have low rent .",
+      "thank you . I'll be sure to take a look .",
+      "good luck ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_268"
+    ]
+  },
+  {
+    "sample_id": "CAL_013",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Have you seen the new James Bond movie ?",
+      "Oh , yes . You ?",
+      "Yes . What did you think of it ?",
+      "I thought it was better than the others-I really liked it . What did you think of it ?",
+      "Yes , I liked it , too . It was exciting , but not over the top . Do you know what I mean ?",
+      "Mmm . That's what I thought too . I really liked the car chase , and the opening credit sequence was very exciting . And I always enjoy watching Pierce Brosnan .",
+      "Oh , yes . He's brilliant . Did you like the title song ?",
+      "Not as much as last time , actually . What's the name of the American actor who was in the supporting role ?",
+      "Hum , Edward Norton , or something like that . Did you like him ?",
+      "Yes . He was excellent . They worked well together , don't you think ?",
+      "I don't know . I think the woman was better . She provided a good love interest . Lucky James Bond !",
+      "Yes !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_653"
+    ]
+  },
+  {
+    "sample_id": "CAL_014",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Jeff , I'm going to the supermarket . Do you want to come with me ?",
+      "I think the supermarket is closed now .",
+      "Oh , When does it close ?",
+      "It closes at 7:00 on Sundays .",
+      "That's too bad .",
+      "Don't worry , we can go tomorrow morning . It opens at 8: 00 .",
+      "Alright . What do you want to do now ?",
+      "Let's take a walk for a half an hour . My sister will get here at about 8: 30PM and then we can all go out to dinner .",
+      "Where does she live ?",
+      "She lives in San Francisco .",
+      "How long has she lived there ?",
+      "I think she's lived there for about 10 years .",
+      "That's a long time . Where did she live before that ?",
+      "San Diego ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_867"
+    ]
+  },
+  {
+    "sample_id": "CAL_015",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hi , Mary . I haven't seen you in ages ! I heard that you and Daniel are getting married on August 8th , the opening day of the 2008 Olympic Games . Is it true ?",
+      "Yes , it is . We've been dating for over 7 years . We have decided to get married on a special day and we think August 8th , 2008 is a red-letter day .",
+      "Good for you ! It sounds like you've done a lot of planning in a very short time .",
+      "Yes , there is a lot of to be taken care of---wedding photos , wedding dress , catering , transport , hotel , etc ...",
+      "Is everything ready now ?",
+      "Almost . The only thing that isn't ready is the hotel . As a lot of people have chosen that day to get married , it is hard to find a hotel that isn't too expensive .",
+      "Have you tried The Peninsula Palace Beijing ? My wedding reception was held there and they did an excellent job .",
+      "Yes , we called , but it is booked up . The only choice is the Regent Beijing but we haven't made up our minds yet .",
+      "It's an excellent hotel . A friend of mine had her wedding reception there and said it was perfect , though very expensive .",
+      "That's why we want to have a look at other hotels . We don ’ t want to spend too much on an extravagant wedding reception .",
+      "I guess you're right . I can help you ask other hotels . I am sure there are probably some available .",
+      "Thank you .",
+      "My pleasure ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_699"
+    ]
+  },
+  {
+    "sample_id": "CAL_016",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hey ! What are you doing here ?",
+      "I'm just shopping .",
+      "What are you shopping for ?",
+      "Some new clothes . How about you ?",
+      "Same here .",
+      "Have you found anything nice yet ?",
+      "I found a few pairs of pants .",
+      "Where'd you get those ?",
+      "I found them at JC Pennies .",
+      "Those are really cute .",
+      "Do you want me to show you where I found them ?",
+      "I would like that . Thank you ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_94"
+    ]
+  },
+  {
+    "sample_id": "CAL_017",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Brian , do you know how to speak English ?",
+      "Yes .",
+      "Where did you learn ?",
+      "I learned in college .",
+      "You speak really well .",
+      "Thank you .",
+      "How long have you been in the U . S . ?",
+      "3 weeks .",
+      "Is your wife with you ?",
+      "Yes , she just got here yesterday .",
+      "Have you been to California before ?",
+      "No . I've never been there .",
+      "Have you ever been to Las Vegas ?",
+      "Yes . I went there once on a business trip ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_697"
+    ]
+  },
+  {
+    "sample_id": "CAL_018",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "excuse me , could you tell me which line I ’ m supposed to stand in to buy bubble wrap and to post a package ?",
+      "you can buy the bubble wrap here , but you ’ ll have to stand in line over here to post your passage .",
+      "that ’ s a really long line . How long do you think it ’ ll take to get through all those people ?",
+      "it takes about 3 minutes per person , so it ’ ll probably be about an hour ’ s wait .",
+      "can I buy stamps here ?",
+      "sure . How many would you like ?",
+      "I need 30 for my Christmas cards .",
+      "are you sending them abroad ?",
+      "twenty of them are going abroad to China and America .",
+      "do you have any going anywhere in the EU ? If you do , those are less expensive .",
+      "no .",
+      "ok , here you go . That will be 18 pounds and seventy two pence .",
+      "and the bubble wrap ?",
+      "that ’ s another quid .",
+      "thanks a lot . You ’ Ve been very helpful ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_45"
+    ]
+  },
+  {
+    "sample_id": "CAL_019",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Have you adapted to the lifestyle in China ?",
+      "Yeah , almost . But there is one thing .",
+      "What ?",
+      "I still wonder what privacy meant for Chinese people . I don't mean to say that there's no privacy in China , but ...",
+      "What is it ?",
+      "Some of my Chinese colleagues just share their personal stories in front of others .",
+      "That makes you feel uncomfortable ?",
+      "Yeah . we never do that in a public office .",
+      "Perhaps that's because we hold different ideas about privacy .",
+      "I have felt that . One day when i was in a queue , reading a newspaper story , the man behind me peered through my shoulder and stared at the newspaper I was holding .",
+      "Well , that's not rare . I've seen people reading at others ' newspaper while taking a metro or a bus .",
+      "Just stare at the newspaper holding in the hands of the one next to him ?",
+      "Yeah .",
+      "Oh , I'm shocked ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_986"
+    ]
+  },
+  {
+    "sample_id": "CAL_020",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Matthew ? Hi !",
+      "Steve ! Haven't seen you in ages ! How long's it been ?",
+      "It's got to be almost a year now .",
+      "How have you been ?",
+      "I'm pretty good . I've been looking for a place to live recently . My lease runs out next month and I don't want to renew it .",
+      "Yeah , I remember the neighborhood . Have you found a place yet ?",
+      "Not yet . But I am still looking through the classifieds . Wish me luck .",
+      "Well , maybe I can help . Remember my neighbor ?",
+      "Mrs . Thou ?",
+      "Yes , her daughter's having a baby , so she's moving in with her to help out . I think if you are interested , you can come over and have a look .",
+      "Great . It's a lovely neighborhood . And it would be nice to be neighbors again . It would be just like the old days !",
+      "I'll ask Mrs . Thou when she's available to show the apartment and let you know . Has your number changed ?"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_864"
+    ]
+  },
+  {
+    "sample_id": "CAL_021",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "what was your wedding ceremony like , Abigail ?",
+      "my husband and I got married in a registry office with just two friends there as witnesses . But then we had three parties to celebrate .",
+      "three parties ? That's quite a lot . That must have been expensive !",
+      "well , since my husband and I are from two different countries , and we live in a third country , we decided to have one in each country . It wasn't actually that expensive .",
+      "were your parents upset that they weren't there to see you get married ?",
+      "I would have liked them to be there , but they couldn ’ t afford to fly out to see us , and we couldn't afford to fly out to see them , so they understood .",
+      "did your husband's family get to meet your family ?",
+      "my husband's parents flew out to meet my family when we got married in my hometown , so that was great . Some people spend ridiculous amounts of money on extravagant wedding receptions , but we agreed t",
+      "that makes sense . Did you go on a honeymoon ?",
+      "we waited until our one-year anniversary to go on our honeymoon to Africa .",
+      "you really didn't have a very traditional wedding , did you ?",
+      "not at all , but we don ’ t have a very traditional marriage either , so it suited us perfectly !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_671"
+    ]
+  },
+  {
+    "sample_id": "CAL_022",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "There's a new girl in school , have you seen her yet ?",
+      "I haven't seen her yet .",
+      "I think that she is very pretty .",
+      "Tell me how she looks .",
+      "She's kind of short .",
+      "What height is she ?",
+      "She's probably about five feet .",
+      "That's nice , but tell me what she looks like .",
+      "The first thing I noticed was her beautiful brown eyes .",
+      "I think I might've bumped into her before .",
+      "Are you telling me that you've seen her before ?",
+      "I believe so ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_51"
+    ]
+  },
+  {
+    "sample_id": "CAL_023",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "It ’ s nice meeting you .",
+      "It ’ s nice to meet you , too .",
+      "I am happy to be speaking to a presidential candidate .",
+      "Would you like to ask me anything ?",
+      "What do you feel about gay marriage ?",
+      "I think everyone has the right to love who they want .",
+      "Would you legalize gay marriage ?",
+      "Yes , I would .",
+      "Many people won ’ t like that .",
+      "I ’ m sure they won ’ t , but that ’ s my view on gay marriage .",
+      "I really like you .",
+      "I really appreciate that ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_295"
+    ]
+  },
+  {
+    "sample_id": "CAL_024",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "I hear you are expecting your family .",
+      "Yes , my parents , and soon my brother as well .",
+      "I didn't know you had a brother .",
+      "Oh , yes , he is two years older than me . He lives in New Zealand so I don't see him that often .",
+      "Oh , nice . Is he coming on his own or with the family ?",
+      "His son is coming as well . He wants to go to university here in England so they will visit a few universities while they are here .",
+      "Does your brother have just one son ?",
+      "No , he has two daughters as well . His wife and daughters are visiting her parents . So I won't see them .",
+      "I'm sure your parents are looking forward to seeing their grandson .",
+      "Oh yes , they are really looking forward to it . They went to New Zealand last year and loved it .",
+      "So when are they all coming ?",
+      "My parents are already here . My brother and nephew are arriving on Monday ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_797"
+    ]
+  },
+  {
+    "sample_id": "CAL_025",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Wow , Amy , look at that number .",
+      "What's so great about it ?",
+      "What do you mean ? It's a scrim .",
+      "Not to me , I wouldn't be caught dead in that .",
+      "I love that kind of stuff .",
+      "Yeah , you seem to like those styles .",
+      "Sure do . I get a kick out of looking punk .",
+      "This one looks really expensive though .",
+      "I don't care how much it costs . I'm rolling in it .",
+      "Lucky you ! I can't buy anything else . I'm flat broke .",
+      "I got a replace my party outfit , I trashed it last week .",
+      "Why did you drag me into this ? I've spent a week salary .",
+      "Are you on the level ? You're the one who called me , remember ?",
+      "Just joking , Tonia . I've got some wonderful clothes . Let's go and have a close look at your outfit ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_277"
+    ]
+  },
+  {
+    "sample_id": "CAL_026",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Where are you going ?",
+      "I'm going to buy a CD .",
+      "Why not listen to music online ?",
+      "Then I will have to pay quite a lot to listen to music on line , isn't it ?",
+      "You can audition music on line , and you can audition it off line after downloading it , so you needn't pay for it .",
+      "I have downloaded one , but it still can't be listened .",
+      "In order to listen to music , you must have the necessary software .",
+      "Can you recommend some to me ?",
+      "Certainly . Realplayer is a good .",
+      "Can I download it ?",
+      "Yes , but you need install it after downloading so that you can use it .",
+      "I'll try it tonight ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_655"
+    ]
+  },
+  {
+    "sample_id": "CAL_027",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Abby Park Hotel . Can I help you ?",
+      "Yes , I would like to book a room for my wife and myself .",
+      "Certainly sir . Could I have your arrival and departure dates ?",
+      "We will be arriving on Tuesday next week and staying for two days .",
+      "We have a double room for you with a nice view of the park . Would that be OK ?",
+      "Yes , that would be great . How much is the room ?",
+      "It is ninety-five pounds per night . It is a double room with a bathroom . There is a fridge , coffee maker and a television in the room .",
+      "Does the bathroom have a bath or a shower ?",
+      "All our bathrooms have full size baths with a shower attachment .",
+      "Does the room have an Internet connection ?",
+      "Yes , all our rooms have complimentary wireless Internet .",
+      "Excellent . Do you serve breakfast in the hotel ?",
+      "Yes , breakfast is included in the price . Our guests have the choice of a full English breakfast or a continental breakfast .",
+      "That's great . Can I book the room ?",
+      "Certainly , Sir ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_484"
+    ]
+  },
+  {
+    "sample_id": "CAL_028",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "What a beautiful watch . It goes very well with your ring .",
+      "Thank you .",
+      "Is that your wedding ring ?",
+      "I'm not married yet . It's my engagement ring .",
+      "Well , congratulations . When is the big date ?",
+      "In June .",
+      "Did you have the watch before getting the ring ?",
+      "Actually , we bought the ring together after I got the watch .",
+      "You did a fabulous job with the selection . It's gorgeous .",
+      "Thank you so much .",
+      "What kind of watch is it ?",
+      "It's a Tag Heer .",
+      "If you don't mind me asking , how much do they cost ?",
+      "This one is $ 1500 . But they range from $ 600 to $ 3000 .",
+      "That's why it looks so nice . I should have figured . You always get what you pay for .",
+      "Yeah . I would rather get one nice watch instead of 20 mediocre ones ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_924"
+    ]
+  },
+  {
+    "sample_id": "CAL_029",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "I hate to go outside .",
+      "Me too .",
+      "Why do you hate to go outside ?",
+      "I meet too many jerks .",
+      "I agree .",
+      "This city is full of jerks .",
+      "Rude people are everywhere .",
+      "But what can you do ?",
+      "You can yell at them .",
+      "And they will yell back at you .",
+      "Yelling doesn't do any good .",
+      "No . The best thing to do is just stay home ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_732"
+    ]
+  },
+  {
+    "sample_id": "CAL_030",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "have you ever been to Disneyworld ?",
+      "when I was young , my parents took me to the one in California . I always forget which — is that one Disneyland or Disneyworld ?",
+      "the one in Florida is Disneyworld and the one in California is Disneyland , so you must have been to Disneyland .",
+      "that's right . Why do you ask ?",
+      "well , I've never been to either so I was thinking of going to Disneyworld for my honeymoon .",
+      "when are you getting married ?",
+      "some time next year . We haven't set the date yet .",
+      "congratulations ! I had no idea .",
+      "thank you . So what do you think ? Would we have a good time ?",
+      "do you like amusement parks ?",
+      "for the most part , yes . Some of the rides are bit too scary for me , though .",
+      "if you don't think twice about the rides and go on every ride that you can , you'll have a good time .",
+      "even the roller coasters that go through tunnels in the dark ?",
+      "even those . It'll be very romantic , I think . You'll have loads of fun .",
+      "thanks for the advice . I'll talk to my fiance about it tonight .",
+      "I'm sure he'll love the idea . Just throw yourself into it and you'll enjoy it !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_863"
+    ]
+  },
+  {
+    "sample_id": "CAL_031",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hi , George . I'm going to have a job interview next week . Could you give me some advice ?",
+      "Sure . First of all , it ’ s very important for you not to be late . Job interviewers usually don ’ t think very highly of a candidate who arrives ten minutes after the appointed time , only to explain that he could not find the place or that there was heavy traffic .",
+      "Yeah , that's very important .",
+      "So you ’ d better explore the place the day before and at the same time , look around to see what the employees are wearing . So the next day you will arrive early for the appointment .",
+      "I ’ ll try my best to make a good impression on the interviewer .",
+      "That ’ s right . You need to create a good image in a limited time , usually about 30 to 45 minutes .",
+      "It ’ s always easier to say something than to do it .",
+      "It ’ s not too difficult to make a good impression . For example , you should take care to appear well-groomed and modestly dressed . Avoid the extremes of a too elaborate or too casual style . This will put you on the same level as other applicants and make the interviewer consider more important qualifications .",
+      "But I love wearing T-shirts and jeans .",
+      "I advise you not to wear a too casual style when going to an interview . Informal clothes as well as torn jeans and dirty shoes convey the impression that you are not serious about the job , or that you may be casual about your work as you are about your clothes .",
+      "It ’ s a pity that I cannot afford more expensive clothes .",
+      "You misunderstood me . Clothes which are too colorful or too expensive suggest that you do not understand what behavior is appropriate for the job , or that you are snobbish or frivolous .",
+      "I know what you mean . I ought to wear right clothes at the right time .",
+      "You got it . Only in this way can you gain the respect of the interviewer and his confidence in your judgement .",
+      "It seems that ' clothes make the man ' .",
+      "It may not be true , but the first and lasting impression of you is determined by your clothes and behavior ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_63"
+    ]
+  },
+  {
+    "sample_id": "CAL_032",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Next , please .",
+      "Could I purchase Euro with RIB here ? I have to stay here for months .",
+      "Yes , the rate for cash purchases is listed on the electronica screen , so you have seen the rate of exchange .",
+      "Yes , I have known of it .",
+      "How much do you like to exchange ?",
+      "20,000 RIB .",
+      "In what denominations ?",
+      "It doesn't matter , but leave me some small changes , that will be convenient in daily life .",
+      "Right , I will exchange for you now . Please sign the exchange form giving the name and telephone .",
+      "Well , could you change them too ? The dollars , I want to change them into Swiss francs .",
+      "OK , wait for a moment . Well , I am sorry , but we are not authorized to exchange coins because it is low and we do not have enough foreign coins . In this case , you'd better change 2,000 $ to Swiss francs .",
+      "It doesn't matter .",
+      "Please sign the memo on the bottom and keep your money and memo .",
+      "Thanks a lot . Good-bye ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_570"
+    ]
+  },
+  {
+    "sample_id": "CAL_033",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "The product's selling points is its advanced technoledge .",
+      "Unfortunately , it's just too expensive for majority of consumer to afford .",
+      "Why is the price so high ?",
+      "It's not just that the price is high , it's that the overhead to update an entire computer system to be compatible is costly .",
+      "Model of computers aren't compatible ?",
+      "Most current computer systems simply can't handle it because this model truly has extraordinary capabilities .",
+      "Maybe after the next generation of technology comes out , the price of this model will become more affordable .",
+      "But by then , the technology will be outdated .",
+      "True , but our focus has never been affordability anyway . Coastwise , we may not be very competitive , but qualitywise , we definitely have an edge .",
+      "That's right , no one else has a product on the market now that is comparable .",
+      "This model has advanced technoledge , superior components , it is compact , and it's a top-quality product .",
+      "I guess you get what you pay for ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_407"
+    ]
+  },
+  {
+    "sample_id": "CAL_034",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "I want something sweet after dinner .",
+      "What do you have in mind ?",
+      "A dessert sounds nice .",
+      "What kind are you thinking of getting ?",
+      "I want to get some pie .",
+      "What kind of pie do you want ?",
+      "I have no idea .",
+      "Do you want to know what kind of pie I like ?",
+      "Sure , what kind do you like ?",
+      "I love apple pie .",
+      "Oh , I love apple pie too .",
+      "There you go . Problem solved ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_108"
+    ]
+  },
+  {
+    "sample_id": "CAL_035",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Whew ! I had to wait for almost an hour to get to the front of the line .",
+      "You have much patience .",
+      "Wow ! Your calligraphy is very beautiful . It was worth the wait !",
+      "Thank you . Today I'm writing a kind of poem called a Chinese couplet .",
+      "What does it say ?",
+      "This is an especially famous one . It says \" May the passing days bring you health and longevity . May this season of renewal find you basked in riches . \"",
+      "That's very nice . Is it for sale ?",
+      "No . I never sell my artwork .",
+      "Really ? Then what do you do with it ?",
+      "I give it away . Here , this one is for you .",
+      "Wow ! Really ? Are you sure ? Now I'll have a lucky year !",
+      "Remember , real luck must be created ( by ) yourself , and then it cannot be given or taken away ..."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_612"
+    ]
+  },
+  {
+    "sample_id": "CAL_036",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hello , Daisy , how are you doing ?",
+      "Fine , thank you . I haven ’ t seen you for quite some time . What have you been up to recently ?",
+      "I have been spending a lot of time watching movies at home , so you wouldn't have seen me . Recently , I've been obsessed with horror films .",
+      "Oh , how can you be infatuated with horror films ? They're so scary .",
+      "Yeah , you are right I used to not watch horror films , but after seeing Silence of the Lamb with Mike last month , I fell in love with them .",
+      "It's amazing . But if I were you , I wouldn't have the courage to watch the first one .",
+      "But it's really exciting .",
+      "Maybe , but I would rather watch romance , science fiction , crime or even disaster movie instead of a horror picture . I wouldn't dare sleep at night after watching one .",
+      "Basically . you'll watch any type of movie except horror .",
+      "Yep .",
+      "I think you should have a try someday . Maybe you'll change your mind .",
+      "Maybe . After all , I am grown up now ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_906"
+    ]
+  },
+  {
+    "sample_id": "CAL_037",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "How ’ s it going ?",
+      "I ’ m fine . Thank you .",
+      "Do you need anything ?",
+      "I need you to help me .",
+      "What can I do for you ?",
+      "I am looking for an article in a newspaper .",
+      "Did you check the periodicals ?",
+      "I didn ’ t even bother to think of that .",
+      "I ’ ll show you where to find your article .",
+      "I get lost in this library .",
+      "It ’ s right this way .",
+      "Thanks a lot for your help ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_702"
+    ]
+  },
+  {
+    "sample_id": "CAL_038",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Excuse me , can you tell me the name of the book you read ?",
+      "Harry Potter .",
+      "Harry Potter ? Is that book funny ?",
+      "Actually , the language itself is not so funny , but you can imagine the scene , that's funny .",
+      "Got it .",
+      "Have you ever read this book before ?",
+      "No , but my little brother likes it very much .",
+      "It's really a good book . You will like it too .",
+      "I'll try to read it . Actually , I like literature very much .",
+      "Wow , that sounds like a scholar . By the way , who's your favorite writer ?",
+      "Jane Austen .",
+      "Me too . Pride and Prejudice is my favorite .",
+      "I like it too . But Sense and Sensibility is my favorite ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_858"
+    ]
+  },
+  {
+    "sample_id": "CAL_039",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "I am really interested in buying this television .",
+      "That's so great !",
+      "How much are you selling it for ?",
+      "This t . v is only $ 2500 .",
+      "You can't be serious .",
+      "That's how much this t . v costs .",
+      "That's too expensive for me .",
+      "This television is of very high quality .",
+      "You can't go down on the price .",
+      "By how much ?",
+      "I'll buy it for $ 2000 .",
+      "I'm sorry , but the price is final ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_579"
+    ]
+  },
+  {
+    "sample_id": "CAL_040",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Have you got your invitation yet ?",
+      "My invitation ? No , I haven't . My invitation to what ?",
+      "The house warming party .",
+      "Whose house warming party is it ?",
+      "Tom and Bill Smith . They are both working now you know ? And they've bought a new house .",
+      "Oh , they have ? I didn't know . I haven't seen Tom lately .",
+      "It's out in the suburbs .",
+      "Have you seen the house ?",
+      "Yes , I have . I went out with them last weekend .",
+      "Is it nice ?",
+      "Yes , it is . There are three bedrooms , a living room , a dining room , and a big kitchen .",
+      "There's also a garden .",
+      "Well , that does sound nice . Have they moved in yet ?",
+      "They are moving today . Tom's taken the day off . He's rented a truck , and they should have all their furniture in the house tonight .",
+      "When are they going to have the party ?",
+      "Next Saturday night . You should get your invitation today or tomorrow .",
+      "Wow , that would be something to look forward to ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_804"
+    ]
+  },
+  {
+    "sample_id": "CAL_041",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "I am absolutely famished .",
+      "Yeah . I am too .",
+      "Where did you want to go for lunch ?",
+      "I was thinking we should just go to the cafeteria .",
+      "I don't think I ever got food from the cafeteria .",
+      "I actually like the food there .",
+      "Does the cafeteria sell a lot of different food ?",
+      "They have anything you want .",
+      "I was thinking about getting some Chinese food .",
+      "I bought some chow mein at the cafeteria . It tasted great .",
+      "We can eat at the cafeteria .",
+      "I think you'll really like the food there ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_138"
+    ]
+  },
+  {
+    "sample_id": "CAL_042",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hey Suzie . Guess what ? I'm having a baby !",
+      "Really ? That's so great . Congratulations .",
+      "Thanks . I'm so excited . We've been trying for 8 months now .",
+      "That's really exciting . How many months are you pregnant ?",
+      "Three months .",
+      "Are you going to find out if it is a boy or a girl ?",
+      "I want to , but Bob doesn't . He wants to be surprised like the old fashioned way .",
+      "Maybe it's more exciting not knowing .",
+      "I'd rather know and buy all the baby things ahead of time .",
+      "There are so many things you have to prepare for .",
+      "I know I am going to be busy , but I know I can handle it . I have been looking forward to this day for a long long time .",
+      "It really must be an exciting time for you guys .",
+      "Thank you so much ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_827"
+    ]
+  },
+  {
+    "sample_id": "CAL_043",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Could you please wait for a minute ? I'll buy the tickets",
+      "All right .",
+      "Here is your ticket .",
+      "Thank you .",
+      "The park will close soon . We Should better go in right now .",
+      "Really ?",
+      "Yes , let's go in .",
+      "It is a new park , isn't it ?",
+      "Yes , how do you know ?",
+      "I guessed it .",
+      "Well , generally speaking , the park is a window on the world history , a window on the world civilization and a window on the world's tourist attractions as well .",
+      "Oh , how wonderful !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_874"
+    ]
+  },
+  {
+    "sample_id": "CAL_044",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Jim ? Jim ? ... What are you doing in the kitchen ?",
+      "Nothing , Mummy . I was hungry so I came here for some milk .",
+      "Milk ? I thought you didn't like milk .",
+      "I don't , but I couldn't find anything to eat in the refrigerator .",
+      "Nonsense . There's lots of food in the refrigerator ... What's behind your back ?",
+      "Nothing .",
+      "What are you hiding behind your back ? Let me see .",
+      "Promise that you won't get angry .",
+      "OK , I promise . What is it ?",
+      "It's a kitty .",
+      "Oh , Jim . I told you . No pets . It'll make a mess of this house .",
+      "Please , Mummy . Everybody else in my class keeps a pet . Please , I'll take care of it . It's a good kitty . It'll not bring you any trouble .",
+      "No way . It might belong to somebody else . You can't keep it here .",
+      "Please , Mummy . I found it this afternoon by the garbage bin . It was starving and looking for something to eat . Please ! You see , it's so cute and tame .",
+      "All right . But you have to clean up everything it messes up .",
+      "I will . Thank you , Mummy ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_547"
+    ]
+  },
+  {
+    "sample_id": "CAL_045",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Did you hear about the robbery ?",
+      "Did I hear about it ? I saw it happen .",
+      "Are you serious ?",
+      "I was there .",
+      "What happened ?",
+      "A man came into the bank with a gun .",
+      "That's insane .",
+      "I was so scared when I saw the gun .",
+      "Then what happened ?",
+      "He took the money and tried to get away .",
+      "Did the cops show up in time ?",
+      "He didn't even make it out the door ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_257"
+    ]
+  },
+  {
+    "sample_id": "CAL_046",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "So how did I do on my driving test ?",
+      "Do you want the truth ?",
+      "Of course , I do .",
+      "Well , you really didn't do all that well .",
+      "How bad did I do ?",
+      "To be completely honest , you failed your test .",
+      "How ?",
+      "There were a number of reasons .",
+      "What were they ?",
+      "Basically , you just can't drive .",
+      "Can I have another try ?",
+      "You can take it in a couple weeks ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_6"
+    ]
+  },
+  {
+    "sample_id": "CAL_047",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Excuse me . Check please .",
+      "OK , how was everything ?",
+      "Very nice . Thank you .",
+      "Would you like this to-go ?",
+      "Yes , can you put it in a plastic bag ?",
+      "Sure , no problem . Here you are . That'll be 25 dollars .",
+      "Do you take credit cards ?",
+      "Yes , we accept Visa and MasterCard .",
+      "OK , here you are .",
+      "Thanks . I'll be right back .",
+      "OK .",
+      "Here's your receipt .",
+      "Thank you .",
+      "You're welcome . Please come again ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_82"
+    ]
+  },
+  {
+    "sample_id": "CAL_048",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hey , Blake ! Are you still listening to Mozart ?",
+      "Yes.Do you like it ?",
+      "It's great . and I ' Ve heard that listening to Mozart can make you more intelligent .",
+      "Really ? I've never heard that before . I just like it .",
+      "Is classical music your favorite ?",
+      "Yes . What about you ?",
+      "I Like pop music best . Classical music is a bit too heavy for me . I can't get fully relaxed in it .",
+      "Pop music doesn't have any depth for me .",
+      "Yeah , that's why I can enjoy myself in it .",
+      "Did you always like pop music .",
+      "I think so , since I was in primary school . How long have you been interested in classical music .",
+      "I didn't like it at all until I started to learn violin when I was eight . From then on . classical music has been an important part of my life .",
+      "oh , I didn't know you can play the violin . Do you still play .",
+      "Sometimes , but these days I'm often too busy ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_810"
+    ]
+  },
+  {
+    "sample_id": "CAL_049",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "Hey , Tom , did you enjoy your lunch ?",
+      "Oh , don't mention it . It was terrible .",
+      "What ' the matter ?",
+      "The food station was as crowded as usual . I waited for 20 minutes for my sandwich , and when I finally got it the chicken was underdone .",
+      "I see . You simply can't blame the server for this .",
+      "Yes , I know . Fast food is so popular in this district .",
+      "That's true .",
+      "Anyway , how was your such , Catherine ?",
+      "It was good . I brought lunch from home today .",
+      "You did ? I thought you must feel right at home here as we get as many fast food restaurants as you do in America .",
+      "Well , I personally don't like them because I don't believe that they are healthy .",
+      "I guess you're right . More often than not , people go there only for convenience . The foods may taste good , but generally speaking , they are high in calories , salt and fat .",
+      "Yes . I am wondering that you must believe fast food is our lifestyle , don't you ?",
+      "You bet . Almost all top brands such as McDonald's and KFC are from America .",
+      "Well , actually two-thirds of Americans may avoid these places .",
+      "Seriously ?",
+      "Yeah , it's hard to believe but true ."
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_376"
+    ]
+  },
+  {
+    "sample_id": "CAL_050",
+    "split": "calibration",
+    "event_type": "stationary",
+    "utterances": [
+      "What do you think about this store ? I heard it ’ s a posh store that ’ s only got branches in big cities .",
+      "I love this store . The only problem is that it ’ s extremely expensive .",
+      "Don ’ t worry . I ’ Ve decided that for your birthday I ’ m going to take you shopping for a new dress .",
+      "Really ? I thought you hated shopping ?",
+      "I do , that ’ s why you should appreciate this gift !",
+      "Sure . That ’ s really nice of you . Let ’ s go in and try some things on .",
+      "How about this red dress ? I think it would really suit you .",
+      "That ’ s gorgeous ! Do they have it in a size 8 ?",
+      "Here you go.On any other day , it would cost me a fortune , but it ’ s on special offer today .",
+      "I think this color isn ’ t quite right for me . Do they have the same dress in white ?",
+      "Let me look . Let ’ s see ... they ’ Ve got one in blue , green , pink , black ... and white . Here you are .",
+      "This is perfect ! What do you think ?",
+      "I think you look fantastic . Happy Birthday !",
+      "I ’ m so lucky . You only get a chance like this once in a blue moon ! Thanks honey !"
+    ],
+    "t_start": null,
+    "t_end": null,
+    "source_ids": [
+      "dd_335"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_001",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Listen , Karen , I need your help . I don't know anyone here yet .",
+      "I'm glad to help you . What's wrong ?",
+      "My mother-in-law just went into the hospital in L.A.Hank and I will be flying there tonight .",
+      "I'm sorry to hear it . What's wrong with her ?",
+      "Doctors aren't sure yet.But the real problem is Suzy . She has a bad cold , and we don't want to take her with us . But we don't know who can stay with her .",
+      "You need a babysitter .",
+      "Yes , I'd ask Jill , the girl I've had before , but I need someone overnight.Maybe even for two nights .",
+      "I could have Suzy stay at my place .",
+      "Tell me about yourself .",
+      "I was born and raised in Beijing . I attended Peking University and received my bachelor's degree in Economics . I have worked for 2 years as a financial consultant in Beijing for China Pacific Insurance Co . Ltd .",
+      "What type of position are you looking for ?",
+      "I'm looking for a position in which I can utilize my experience .",
+      "Are you interested in a full-time or part-time position ?",
+      "I am more interested in a full-time position . However , I would also consider a part-time position .",
+      "Can you tell me about your responsibilities at your last job ?",
+      "I advised customers on financial matters . After I consulted the customer , I completed a customer inquiry form and catalogued the information in our database . I then collaborated with colleagues to prepare the best possible package for the client . The clients were then presented with a summarized report on their financial activities that I formulated on a quarterly basis ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_41",
+      "dd_114"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_002",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Excuse me , i am a new student here . Could you tell me where the English Department is ?",
+      "It is in that brand new , tall building over there . On the 9th floor .",
+      "Where is the school cafeteria ?",
+      "It is the basement of that red building in front of the tower with big bells .",
+      "Where is the Computer Center ?",
+      "The Computer Center is on the first floor of the library .",
+      "Where is the library ?",
+      "The library is next to the Adminstration Building . The Adminstration Building is over there near the school ’ s main entrance . There are school maps for free in the lobby of the Admin .",
+      "I'm searching for an old music box .",
+      "You came to the right place . Any particular decade ?",
+      "If you had a box made in the ' 20s , that would be nice .",
+      "We just got one in yesterday , so now we have six .",
+      "Would any of them have dancing figures ?",
+      "Yes , we still have two boxes left that have dancing figures .",
+      "Oh , they're both so beautiful . Let me have this one , I think .",
+      "That one truly is a beautiful piece of work , isn't it ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_757",
+      "dd_312"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_003",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Hello ! This is Ruby speaking from G . O . T . International Travel Agency . What can I do for you ?",
+      "I ’ d like to make a reservation for my trip from Detroit to Beijing on April 13 on Trans Pacific Airline .",
+      "Do you want a single ticket or a round trip ticket ?",
+      "I ’ d like to have a round trip ticket with a one-year open return .",
+      "Economy or Business Class ?",
+      "Economy , please . How much is it ?",
+      "It will be $ 850 .",
+      "Very good . Could I get an electronic ticket ? I ’ m always afraid of losing my tickets .",
+      "I'm going to go shopping for groceries in a little bit .",
+      "Why , do we need groceries ?",
+      "I believe we are all out of food .",
+      "Do you know what to get ?",
+      "I don't know what we need .",
+      "Why don't you go and check the refrigerator ?",
+      "I would appreciate it if you would do that for me .",
+      "Why don't you just get the basics ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_419",
+      "dd_204"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_004",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "I can't believe how hot it is .",
+      "It's not even noon yet .",
+      "That means it will get hotter .",
+      "I am dying from the heat .",
+      "Turn on the air conditioner .",
+      "It doesn't work .",
+      "What happened ?",
+      "I don't know .",
+      "How are the children doing at sport ?",
+      "I ’ m very pleased with their performances . Timmy can cover the 100 meters in 12 seconds . That ’ s very fast for a kid his age .",
+      "He ’ s not very good at the long jump though , is he ?",
+      "He ’ s not bad . He can jump a distance of over four meters . I think he just prefers running to jumping . Jimmy ’ s very good at the high jump . He can jump over two meters . Again , that ’ s fine for someone his age .",
+      "Two meters ? That means that the high jump bar is above his head ! Are any of them good at long-distance running ?",
+      "The longest race we run is the 1500 meters . A few of the boys and one girls can do it in less than five minutes .",
+      "How are they at swimming ?",
+      "They ’ re ok . I ask them to swim 500 meters each day . That ’ s 20 lengths of the swimming pool . They ’ re not very fast , but that ’ s ok . I just want them to build their strength up and keep in shape ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_603",
+      "dd_698"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_005",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Oh , hi , Jessica , are you going to see this movie too ?",
+      "I'd love to , the movies are smash hit .",
+      "Then let's go in .",
+      "I can't . I'm waiting for Paul , but he's late .",
+      "I'll say the movie's starting in the minute .",
+      "I know . I wonder what's keeping him .",
+      "Looks like he won't show up . He's done this before , hasn't he ?",
+      "Yeah , a number of times .",
+      "May I come in ?",
+      "Yes , please . I ’ m Mr . Peter , the Director of Personnel . What can I do for you ?",
+      "Nice to meet you , Mr . Peter . I ’ m Wang Sian . I ’ Ve come for an interview as requested .",
+      "Oh , yes . How do you do , Miss Wang ? Sit down , please .",
+      "Thank you .",
+      "What was your major in school ?",
+      "I majored in Public Relations .",
+      "Have you done any work in this field ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_672",
+      "dd_236"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_006",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Hi . What's your name ?",
+      "My name is Jung Min . What's your name ?",
+      "My name is Jessica . It's nice to meet you .",
+      "Yes . It's nice to meet you too . Are you a new student too ?",
+      "No . I'm a sophomore . I take it you are a new student ?",
+      "Yeah . It's pretty exciting to be here .",
+      "Have fun while it lasts . The excitement wears off real quick . Especially after you see how much homework you get . Where are you from ?",
+      "I'm from Korea . My parents wanted me to go to an American university , so I came here .",
+      "Good morning , can I help you ?",
+      "I want to American breakfast with fried eggs sunny side up .",
+      "What kind of juice do you prefer , sir ?",
+      "Breakfast juice and please make my coffee very strong .",
+      "Yes , sir . American breakfast with fried eggs sunny side up . Breakfast juice and black coffee . And my correct , sir ?",
+      "Yes , that ’ s right .",
+      "Is there anything else , sir ?",
+      "No , that ’ s all ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_676",
+      "dd_161"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_007",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Excuse me , I have something to trouble you .",
+      "Yes ? I'll be very glad if I could be of any help to you .",
+      "An hour ago , I bought this vase with my tourist .",
+      "Oh , yes . I remember it clearly . Is there anything wrong with it ?",
+      "I'm afraid so . We found this crack on the bottom when I went back to my hotel .",
+      "Oh , how awful ! Let me have a look , I'm terribly sorry . It was most thoughtless of me . Would you excuse me , please ?",
+      "Oh , It's quite all right , I suppose . It can't be helped sometimes .",
+      "It's very kind of you to say so . How about changing another one for you ?",
+      "What type of people do you work with most effectively ?",
+      "I tend to work well with people who are confident and straightforward.It ' s more difficult for me to be around timid people , because I move quickly and I am decisive .",
+      "What things impress you in your colleagues ?",
+      "I admire and work best with people who are of good character and integrity . I also think confidence and enthusiasm is positive in any business environment .",
+      "What are some of the things your supervisor did that you disliked ?",
+      "The only thing I really don't like is to get feedback in front of others . I want to hear good and bad feedback in private , so that I have time to think and react to the issue without other distractions . I believe that's the fair way to improve learning or to change future behavior .",
+      "How do you organize and plan for major projects ?",
+      "I love to brainstorm a best , worst , and most likely scenario.Then , I set a timetable that's realistic.What I usually find is that some combination of my schedule easily as these things unfold because I've already visualized what could happen and how I'd react ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_400",
+      "dd_511"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_008",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "What do you think we need to do to get our new branch office running well ?",
+      "First , I'd make sure that we have a good , local , corporate lawyer . He or she will know all the local laws and regulations .",
+      "That ’ s very important . A friend recommended a good law firm to me . We ’ ll need someone to hire staff .",
+      "I think that we should send one of our HR people to do that . I don ’ t think we should use an agency , because they won ’ t be familiar with the type of people we employ . Have we decide on the location of",
+      "Yes . We have . We chose the location in the northeast of the city , not too far from the airport and on the edge of the CBD .",
+      "Why didn ’ t we choose an office in the CBD ?",
+      "The offices there were too expensive . Have we negotiated any contracts yet ?",
+      "Yes . We ’ Ve signed two contracts with companies that we already do work for in other countries . We hope to sign another three this month .",
+      "Honey , I have something important to say .",
+      "Something important ?",
+      "Yes . I have just booked two tickets .",
+      "Tickets ? What tickets ?",
+      "Two air tickets .",
+      "Air tickets ?",
+      "Yes . We will fly to Paris the day after tomorrow .",
+      "We ? The day after tomorrow ? What are you talking about ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_589",
+      "dd_369"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_009",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Why are you so quiet ?",
+      "My girlfriend just broke up with me .",
+      "You must feel terrible now .",
+      "Yeah .",
+      "I remember my first break up . It was the worst feeling in the world . I was crying everyday for three months . And slowly , it got better . I know you'll feel better too .",
+      "You've been through this too ?",
+      "Yeah . I remember it very clearly . The pain makes it easy to remember . I know you're really hurting right now , but you know many people experience break ups .",
+      "But it hurts too much .",
+      "Have you heard what happened ?",
+      "Heard what ?",
+      "Deborah already had her baby .",
+      "I didn't know that .",
+      "I thought you knew .",
+      "I honestly didn't know .",
+      "The baby was 8 pounds 6 ounces .",
+      "That's good to hear ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_958",
+      "dd_595"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_010",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Good afternoon , how may I help you ?",
+      "Hi , I'd like to order some flowers .",
+      "Who are they for ?",
+      "They're for my Wife . Her name is Samantha .",
+      "What kind of flowers would you like ?",
+      "I don't know . I don't know too much about flowers . Can you recommend something ?",
+      "OK . What's the reason you are sending her flowers ?",
+      "Today's her birthday and she told me she wants me to buy her flowers .",
+      "When was America discovered , Tony ?",
+      "I'm not certain . Do you know ?",
+      "America was discovered by Christopher Columbus in 1492 .",
+      "In a way that's right . But the Vikings travelled there long beforeColumbus . And what about the Red Indians ?",
+      "All right . Ask me a question now .",
+      "Who invented the electric light bulb ?",
+      "That's easy . It was invented by Edison .",
+      "Correct . Now for a harder question . Who will be the first men on Mars ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_269",
+      "dd_609"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_011",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Were you able to attend Friday night's basketball game ?",
+      "I was unable to make it .",
+      "You should have been there . It was intense .",
+      "Is that right . Who ended up winning ?",
+      "Our team was victorious .",
+      "I wish I was free that night . I'm kind of mad that I didn't go .",
+      "It was a great game .",
+      "What was the score at the end of the game ?",
+      "What's up ? You sound a little down in dumps .",
+      "I quarreled with my roommate last night . He is really stubborn .",
+      "Calm down ! Shouting won ’ t help ?",
+      "He is really outrageous .",
+      "What happened ?",
+      "I went back home last night . You know tired as a dog , so I took a quick shower and went to bed . I couldn't fall asleep , because Brian was there in the living room , playing his stupid stereo so loud . I kindly told him to turn that down a little bit . He shouted at me .",
+      "What ? He can't do this to you .",
+      "Well , he did it anyway . Then he came into my room and shot all his shit blah blah blah ... you know ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_207",
+      "dd_317"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_012",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Can you tell that I ’ m excited ?",
+      "What are you excited about ?",
+      "I voted today .",
+      "Was this your first time ?",
+      "I just turned 18 a month ago .",
+      "You ’ re lucky .",
+      "What do you mean ?",
+      "Because you turned 18 in an election year .",
+      "Take a seat inside and see what you think.So you will take the Porsche then , sir ?",
+      "Yes , and I want to buy the insurance too . I think it's necessary .",
+      "You're smart to buy it . At 45 dollars for three days , it is a good deal .",
+      "Can I return the car in San Francisco ?",
+      "San Francisco ? No , sir.We only have this office here . You will have to return it here .",
+      "Really ? I heard in America you can return rental cars in different cities .",
+      "No , sir . That's only with the very big companies . I'm sorry , but this car must be returned to this lot .",
+      "Well , I guess I will have to drive back down then . Hmm . I didn't think of that ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_174",
+      "dd_52"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_013",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "I ’ m going to be moving out soon .",
+      "You still have time on your lease .",
+      "There ’ s no way that I can stay here .",
+      "That ’ s not going to be all right .",
+      "I don ’ t understand why .",
+      "I ’ m going to have to keep your deposit",
+      "Why can ’ t I have it back ?",
+      "Because you ’ re leaving before your lease is over .",
+      "How are you ?",
+      "I ’ m doing well .",
+      "How may I help you ?",
+      "Could you cancel a check for me ?",
+      "What ’ s the problem ?",
+      "I wrote the check out for way too much .",
+      "How much ?",
+      "I wrote the check out for $ 150 ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_360",
+      "dd_412"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_014",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "What can I help you with ?",
+      "May I ask you something ?",
+      "What's your question ?",
+      "How many hours behind the wheel do I need ?",
+      "What do you need to take it for ?",
+      "I'm trying to get my license .",
+      "You need six hours .",
+      "Can I do all six hours in one day ?",
+      "What can I do for you today ?",
+      "I have a question .",
+      "What do you need to know ?",
+      "I need to take the driver's course . How many hours do I need ?",
+      "It depends on what you're trying to do with the completion of the course .",
+      "I need to get my license .",
+      "You're going to need to complete six hours .",
+      "How many hours a day can I do ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_399",
+      "dd_441"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_015",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Hi Melissa , are you going home this weekend ?",
+      "No , not this weekend . I have too much work to do .",
+      "Where do your parents live ?",
+      "My father lives in Washington DC .",
+      "How about your mother ?",
+      "My mother died two years ago .",
+      "Oh , I am sorry to hear that . Is your father still working ?",
+      "No , he's retired .",
+      "I'd like to apply for a credit card . Can you help me with my application ?",
+      "I'd be glad to .",
+      "I'm afraid that I don't have a credit history . I just came to this country .",
+      "Do you have an account with this bank ?",
+      "I'm afraid not .",
+      "In that case I highly recommend you apply for a savings and checking account also . That would help with your credit card application .",
+      "What is the interest rate on your card ?",
+      "The annual charge rate is 9.5 % ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_718",
+      "dd_384"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_016",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "we really were lucky . We got the last available table for two---and we didn't even have a reservation ! Did you see the long lines behind us ?",
+      "yeah , I'm glad that we didn't have to wait long . I'm starving !",
+      "let's take a look at the menu so we can order . Do you want to choose an appetizer for us to share ?",
+      "what would you rather have , samosas or poppadoms ?",
+      "I heard that one of their specialities is the samosa .",
+      "well , let's get a plate of those then .",
+      "sounds good . What are you going to have for your main course ?",
+      "I think I might have a dahl .",
+      "( A stranger stops to help ) Everything OK ?",
+      "No ! My tour bus got a speeding ticket not ten minutes ago . Now my engine is on fire !",
+      "I think that's just steam . Your engine's overheated .",
+      "Do you know a lot about cars ?",
+      "A little bit . I'll take a look if you want me to .",
+      "Please . Thank you so much for stopping .",
+      "Yeah , she's hot . Radiator's leaking . Looks like you were running her pretty hard .",
+      "That must have been just before I got the speeding ticket ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_28",
+      "dd_487"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_017",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "what's wrong , Jerry ? You look so upset .",
+      "to be honest , I was just dumped .",
+      "oh , I'm sorry to hear that . You can go on a holiday to cheer you up .",
+      "no , thanks . I'm not in the mood for traveling .",
+      "come on . A trip will do you good . Are you doing anything this weekend ?",
+      "I was planning on doing a lot of wallowing .",
+      "well , my friends and I are planning on going to Shangri-La on Saturday . Do you want to come with us ?",
+      "where is that ?",
+      "Oh , my God . I can't take it any more .",
+      "What's wrong , honey ? Take it easy .",
+      "I am tired of doing that boring work . I just repeat doing counting everyday . It's so terrible .",
+      "Me too . But I think we can do something else for a change .",
+      "You know I work with my professional knowledge not passion . Sometimes I don't know what the meaning of working is ?",
+      "But you did a good job . You always perform the best in our company .",
+      "Yes , that's in the past . Maybe I need to go to my psychologist for help .",
+      "Perhaps you've just tired and you need a vacation ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_647",
+      "dd_652"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_018",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "You get your bus pass ?",
+      "I'm not going to buy one .",
+      "You're not ?",
+      "I think it's a waste of money .",
+      "It actually costs less if you have a bus pass .",
+      "How is that ?",
+      "You can use it however many times you need to .",
+      "Is that right ?",
+      "Good morning , Sir . Where are you going ?",
+      "I ’ m going to England by flight BE987 .",
+      "When is your flight ?",
+      "10:00 AM . When am I supposed to check in ?",
+      "we are checking in . May I have your ticket and your health certificate and your luggage please .",
+      "Here you are .",
+      "Are you keeping the small bag as carry-on luggage , sir ?",
+      "Yes ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_308",
+      "dd_462"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_019",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Good afternoon ! Trans Pacific Airline . How can I help you ?",
+      "I ’ m calling to cancel my reservation for Trans Pacific Flight 8 on July 19 from Taipei to Minneapolis . Could you please make it for the same flight on August 2 instead of July 19 ?",
+      "What ’ s your name , please ?",
+      "My name is Judy Wang .",
+      "How do you spell your name , please ?",
+      "My first name is J-U-D-Y , and my last name is W-A-N-G .",
+      "Please note that this ticket has a penalty of $ 75 for any change or cancellation .",
+      "It ’ s OK . Where should I pay for the penalty ?",
+      "Is there anything worth watching on another channel ?",
+      "I think there ’ s a Western on .",
+      "Do you mind if we watch it . I ’ d really like to see it .",
+      "Well , I really wanted to see the football game .",
+      "Football game ? Ok , and you know what comes on next ?",
+      "I believe there ’ s a sitcom .",
+      "Are you interested in watching it ?",
+      "Let me look in the TV Guide first ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_128",
+      "dd_785"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_020",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Hello , I'd like to reserve a hotel room .",
+      "That should be no problem . May I have your full name , please ?",
+      "My name is John Sandals .",
+      "Hello , Mr . Sandals . My name is Michelle . What days do you need that reservation , sir ?",
+      "I'm planning to visit New York from Friday , April 14 until Monday , April 17 .",
+      "Our room rates recently went up . Is that okay with you , Mr . Sandals ?",
+      "How much per night are we talking about ?",
+      "Each night will be $ 308 .",
+      "Amelia , could you spare a few minutes ?",
+      "sure . What do you need ?",
+      "well , I wanted to let you know that I've put in my notice .",
+      "really ? Why ?",
+      "it's complicated . But basically it boils down to one thing . This company is downsizing and I can't continue working for a company that may let me go .",
+      "but surely they won't fire you ! You're one of the most experienced managers here !",
+      "well , to be honest , there's another reason . I've got a better offer .",
+      "well that's great news ! Congratulations ! Where will you be located ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_378",
+      "dd_77"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_021",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "that was a really good meal , Gordon .",
+      "It sure was . I couldn't eat another bite .",
+      "well , it is getting pretty late . I think we should go home .",
+      "you're right . I have to get up early to go to work tomorrow .",
+      "let's see how much the bill is .",
+      "don't worry about it . Tonight is my treat .",
+      "what are you talking about ? We'll split the bill .",
+      "no , I insist . I kept telling you that I would treat you to dinner but I still haven't .",
+      "Hello ?",
+      "Hey Tina . What are you doing ?",
+      "I was just watching TV . What's going on with you ?",
+      "I just watched a movie and I'm scared .",
+      "What did you watch ?",
+      "I saw the Sixth Sense . I didn't know it was going to be so scary .",
+      "I remember that . It was a great movie . But it was definitely scary .",
+      "If you're not busy , do you want to come over ? I'm afraid to be alone ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_532",
+      "dd_763"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_022",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Do you take a bus to and from work ?",
+      "Yeah , everyday . And there ’ s only one choice . All the other buses are going the other direction .",
+      "Hmm . I have the same problem . When I leave work , it ’ s always rush hour . So the buses are always crowded .",
+      "Oh , yeah , it ’ s terrible . I will tell you the funniest thing I have seen in China . It ’ s when so many people try to get onto one city bus , and the last guy is squeezed in so tight that the door is tightly pressed against his butt .",
+      "That sounds terrible the way you describe it . But you know , not long ago I really suffered on the bus .",
+      "What happened ? Were you having a hard time getting on a bus ?",
+      "You just can ’ t imagine ! I waited for the first bus but it was too full , so I waited for the second , and it was still very crowded . Then I decided not to wait for the next one , and got on the second bus . It was so full that I had to stand on one foot ! No kidding !",
+      "Hmm . Good exercise , uh ?",
+      "It's such a nice day .",
+      "Yes , it is .",
+      "It looks like it may rain soon .",
+      "Yes , and I hope that it does .",
+      "Why is that ?",
+      "I really love how rain clears the air .",
+      "Me too . It always smells so fresh after it rains .",
+      "Yes , but I love the night air after it rains ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_936",
+      "dd_287"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_023",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Good morning , Passport , please .",
+      "Here you are .",
+      "Ah , thank you.Please bring your luggage here for inspection .",
+      "Ok.But is there anything wrong ?",
+      "It's just a regular inspection . Do you have anything to declare ?",
+      "I've got 6 packets of cigarettes and 2 bottles of champagne.Besides , I have two cameras , one is for my own use , and the other is a gift .",
+      "Well , the cigarettes and the champagne are not in excess of the duty-free allowance . But according to our law , each passenger is allowed only one camera duty-free.You ' ll have to pay duty for the other one .",
+      "Ok . Where shall I pay duty for it ?",
+      "Good afternoon ! Can I help you ?",
+      "Could you show me where the Chinesc-style clothing is located ? I want to buy a silk coat .",
+      "This way , please . Here they are . They're all handmade .",
+      "Oh , they look nice . May I try that black one on ?",
+      "Of course . The fitting room is right over there .",
+      "Do you have a medium in the same color ? This one is a little tight .",
+      "l'm sorry . All the black of that size are sold out . Would you like a red one ?",
+      "OK . Let me try it on . What do you think ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_585",
+      "dd_24"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_024",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Hello , ma ’ am , can I help you find something ?",
+      "Yes , actually I ’ m looking to buy a camera .",
+      "We ’ Ve got a wide selection do you know if you ’ d like a point-and-shoot , or something a little fancier ? Are you shopping for yourself or for someone else ?",
+      "Actually I ’ m buying a camera for my husband .",
+      "Ah , well then I ’ d recommend a nice entry-level digital SLR .",
+      "Yeah ? Can I take a look at the Sirs you carry ?",
+      "Sure thing , follow me . This here is the .",
+      "The Canon Eos . Yeah it ’ s ok , but I ’ m looking for something that performs better in low light , has a better display panel , and longer battery life .",
+      "So , Paula , where are you from ?",
+      "I'm from Canada , originally .",
+      "From Canada ? Where were you born ?",
+      "Montreal .",
+      "When did you come to Los Angeles ?",
+      "We moved here when I was fourteen .",
+      "Did you go to school here ?",
+      "Well , I went to high school here , but I went to college in Texas ."
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_189",
+      "dd_799"
+    ]
+  },
+  {
+    "sample_id": "EV_ABR_025",
+    "split": "test",
+    "event_type": "abrupt_change",
+    "utterances": [
+      "Lili , let ’ s take a vacation !",
+      "George , how can we ? Vacations cost money . And this month we don ’ t have much money left after paying the rent .",
+      "Well , Lili , we can visit different places in the state in our van 10 . We are not going to take a plane or stay at a hotel this time . Trust me , it won ’ t cost much .",
+      "Where will we sleep , then ?",
+      "In the van .",
+      "What about other expenses ?",
+      "Let ’ s see . Gas , food , recreation , we won ’ t spend much . Come on . Don ’ t hesitate . We need to get out of the house once in a while . We have been working hard , haven ’ t we ?",
+      "Maybe you ’ re right . When do you plan to go ?",
+      "guess what ? I've got great news !",
+      "what is it ?",
+      "well , you know how I've been working at the Economist as a proof-reader , right ?",
+      "yes .",
+      "well , the editor-in-chief heard that I had experience as an editor at another magadize and asked me if I was interested in becoming an assistant editor for him .",
+      "really ? That's fantastic ! Will you get a chance to do any writing ?",
+      "she said that the columnist for the literary criticism column would be going on pregnancy leave soon and that I could be in charge of the column until she came back .",
+      "wow ! That's really great news . How often does the magazine come out ?"
+    ],
+    "t_start": 8,
+    "t_end": 8,
+    "source_ids": [
+      "dd_885",
+      "dd_248"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_001",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Are there any interesting stories in the newspaper today ?",
+      "There are a few stories about natural disasters . There is a massive forest fire in Australia . It covers several square kilometers of land has destroyed many more square kilometers .",
+      "Was it caused accidentally or naturally ? Sometimes it gets so hot that fires begin naturally in Australia and Africa .",
+      "Nobody knows at the moment , but it has been very hot there recently . The drought in Africa is causing starvation . Millions of people have migrated to try and find food .",
+      "What is the international community doing to help ?",
+      "The European union has sent several plants with relief supplies . Several countries have sent soldiers to distribute food and medical supplies . Refugee camps have been set up across the region .",
+      "How many countries have been affected ? By the way, that reminds me of something else.",
+      "Speaking of related things, i ’ m glad you could find time to meet with me , mr . johnson . i can ’ t think of a nicer environment for our meeting today , the ambiance here is lovely !",
+      "Six have been seriously affected , but the refugees are also migrating to several surrounding countries . Still, no problem , if possible i always combine business with pleasure . now , let ’ s hear more about these chocolates you ’ re offering .",
+      "Well , as you know , I have recently become the sole distributor for Grangers Gourmet Bon-bons here in the United States . They ’ re a new manufacturer and are looking to break into the luxury market . Naturally , your restaurant sprang into my mind immediately . I think your brand exemplifies many of the same traits as Grangers and serving these chocolates would really add to your reputation for providing elegant , luxurious , first class dining .",
+      "Mmmm , sounds interesting ... gourmet chocolates , where are they produced ? Belgium ?",
+      "Actually , the factory is located in Scotland .",
+      "Really ? I didn ’ t think they were known for their luxury chocolate production",
+      "That ’ s what makes this such a fantastic opportunity ! The government is one hundred percent supportive of creating new export markets and has guaranteed a low tariff for all wholesale orders of over one thousand units . They ’ Ve also reduced the red tape involved at customs as well . Here , I brought these especially for you , try one !",
+      "Oh , thanks . Mmm , hmm , creamy texture , very smooth ..."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_953",
+      "dd_214"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_002",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "What can I do for you today ?",
+      "I would like to use a computer .",
+      "Do you have your library card ?",
+      "I sure do .",
+      "There is a wait for the computers .",
+      "That ’ s all right .",
+      "You need to print your name on this list . By the way, that reminds me of something else.",
+      "Speaking of related things, i am sorry to trouble you again , mr.stone .",
+      "Okay . Now what ? Still, it's ok . what do you want to ask ?",
+      "Where should I go after I arrived at the university ?",
+      "The first place you should go is the International Center .",
+      "Why ?",
+      "You can get help there in dealing with the United States Immigration and Naturalization Service ; you can find Foreign Student Advisers .",
+      "What kind of role do foreign student advisers play ?",
+      "They'll discuss personal concerns , housing , adjustment , finances and other matters with you ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_658",
+      "dd_983"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_003",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "hi , Lander . What's wrong ?",
+      "I can hardly make ends meet these days .",
+      "same here . I have't brought any new clothes for three months .",
+      "my income remains the same but prices just continue to rise .",
+      "true . The news says that there is a general increase in the price of daily necessities .",
+      "definitely . I have to spend 300 yuan more on food every month .",
+      "the biggest price jump is for pork , so most people have to turn to chicken . By the way, that reminds me of something else.",
+      "Speaking of related things, how are you today ?",
+      "is that inflation ? Still, great , thanks .",
+      "Can I help you ?",
+      "I would actually like to view the apartment for rent today .",
+      "I ’ m sorry , but you won ’ t be able to view it today .",
+      "Why not ?",
+      "You have to make an appointment first .",
+      "Oh , okay . Can I do that right now ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_984",
+      "dd_25"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_004",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "What were you and Richard talking about earlier ? It looked intense .",
+      "Yeah , Richard said something to me that I didn't appreciate .",
+      "Oh , no . I know how insensitive he can be . What has he done now ?",
+      "He asked me how long it took me to learn English .",
+      "But , you were born and raised in California !",
+      "Yeah , but I get that sometimes . It doesn't matter how many generations my family has lived in the U . S . , we'll always be foreigners in their eyes .",
+      "What a racist ! How can you stand working with the guy ? By the way, that reminds me of something else.",
+      "Speaking of related things, i need to get my high speed internet installed .",
+      "You know , Richard isn't such a bad guy . He made the comment out of ignorance , not malice . Still, you'll need to make an appointment .",
+      "Could I do that right now , please ?",
+      "What day would you like us to do the installation ?",
+      "Is Friday good ?",
+      "We're only available at 3",
+      "You can't come any earlier than that ?",
+      "I'm sorry . That's the only available time ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_656",
+      "dd_286"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_005",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Hey , May , look , Is that the the poster of the movie we saw yesterday ?",
+      "Yes , that's right . That's the poster of the The Witch .",
+      "May , I really regret watching it with you last night .",
+      "Did it scare you ?",
+      "Of course not . I just thought the movie was ... boring .",
+      "Boring ? Come on , you clutched to my arm all the time .",
+      "Well , I admit . The ghosts were scary . By the way, that reminds me of something else.",
+      "Speaking of related things, have you ever gotten a parking ticket ?",
+      "I like scary movies . Still, i've never gotten one . have you ?",
+      "I got a ticket yesterday .",
+      "Really ? What did you get one for ?",
+      "I parked in the red zone .",
+      "Why did you do that ?",
+      "I needed to get something really quick .",
+      "Where did you park at ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_944",
+      "dd_35"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_006",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Why'd you pull me over ?",
+      "Are you aware that you drove through a red light ?",
+      "I ran a red light ?",
+      "Yes , you did .",
+      "I apologize , but I didn't realize that I did .",
+      "Weren't you taught that yellow means slow down , not speed up ?",
+      "I did learn that . By the way, that reminds me of something else.",
+      "Speaking of related things, what did you do last night ?",
+      "So , then why did you speed up ? Still, i just stayed at home and watched tv .",
+      "did you watch the Barcelona versus Madrid game ?",
+      "yes , it was a very evenly matched game .",
+      "what were the results of the game ?",
+      "it ended in a tie .",
+      "what was the actual score ?",
+      "it was three all ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_20",
+      "dd_395"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_007",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "did you watch the Oscars on Sunday night ?",
+      "no , but I heard about that Angelina Jolie and Brad Pitt didn't attend .",
+      "yes , that was surprising . I heard that they got into a fight and then decided not to go .",
+      "they must be the most famous celebrity couple in Hollywood .",
+      "they're also one of the richest couples . They have so many money and they can buy almost anything they want .",
+      "I also heard that Tom Cruise and Katie Holmes made an appearance at the Oscars .",
+      "did either one of them win an Oscar this year ? By the way, that reminds me of something else.",
+      "Speaking of related things, what seems to be the trouble , mr . brown ?",
+      "I think Tom might have been nominated for one of his films , but I don't think he won anything . Still, i'm in pretty bad shape , dr . ford .",
+      "Oh , in what way ?",
+      "No appetite , always on edge , and I can't sleep well .",
+      "Did you lose any weight ?",
+      "Yes , I have lost quite a few pounds since last month .",
+      "When was the last time you had a check-up ?",
+      "About two month ago ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_569",
+      "dd_254"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_008",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Could you please help me to check out the book ?",
+      "Sure , what's the author's name , please .",
+      "I can't remember that clearly . It probably be Charles ...",
+      "Charles Dickens ?",
+      "No , no , no . I'm not interested in literature .",
+      "OK , do you know the title of the book ?",
+      "Oh , sorry . I'm always absent-minded . I remember that I've put a note in my pocket . By the way, that reminds me of something else.",
+      "Speaking of related things, isn't it wonderful walking here ?",
+      "So , show me the note please . Still, what do you mean ?",
+      "I mean look at all these magnificent buildings around us .",
+      "Yes , look over there . That's the Empire State Building . My book says it's 102 stories tall .",
+      "It's quite famous but don't you think it looks a bit old-fashioned ?",
+      "You're right , but when it was built in 1930 it was a marvel of technology and engineering .",
+      "What other important buildings are we going to see on Fifth Avenue ?",
+      "Quite a number . Actually every skyscraper has a history . A few blocks ahead we'll see St.Patrick ' s Cathedral and just across the street will be the world-renowed Rockefeller Center . It's a landmark in the history of architecture ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_666",
+      "dd_974"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_009",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "May I see your ticket and passport , PLS ?",
+      "Sure , here they are .",
+      "Any luggage ?",
+      "Just this suitcase .",
+      "Your backpack is very big and today's flight is quite full . I am afraid that you will have to check your backpack too .",
+      "No problem . What about this carry-on ?",
+      "You can take that with you . By the way, that reminds me of something else.",
+      "Speaking of related things, the weather is terrible .",
+      "Can I have an aisle seat , PLS . Still, yeah . it's been raining a lot these days .",
+      "I have been watching a lot of videos at home because of the constant rain .",
+      "Have you heard when it's supposed to get better ?",
+      "I saw the weather report , and it's going to rain for the next eight days .",
+      "That sucks so much . What are we going to do ?",
+      "I'm getting pretty bored . We should do something despite the rain .",
+      "I'm with you . What do you have in mind ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_338",
+      "dd_644"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_010",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "I wonder what he looks like . Oh , I can't wait to see him ! His email said he'd be wearing a white hat . ( looking around for him ) oh , there is .",
+      "Hey , Isabelle ...",
+      "Logan ! Why on earth are you hiding here ? White hat ! Come on ! Don't tell me you're the guy ! It can't be true .",
+      "Yes , I am the guy .",
+      "What a bummer ! You set me up ?",
+      "Let me explain . I didn't mean to hurt you ...",
+      "How dare you ! ( starts to walk off ) By the way, that reminds me of something else.",
+      "Speaking of related things, 911 emergency . what is the problem ?",
+      "Hang on one second . Hear me out , just this once , Isabella ! Still, i would like to report a break-in .",
+      "When was this break-in ?",
+      "I believe it happened last night .",
+      "Where was the break-in ?",
+      "It happened at my house .",
+      "Was anything stolen ?",
+      "I haven't checked yet ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_970",
+      "dd_69"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_011",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "This looks like a very nice house .",
+      "You know , I fell in love with this house the first moment I laid eyes on it .",
+      "The style of the exterior is just what I ’ Ve been looking for !",
+      "The exterior is only half of the story . The interior is incredible .",
+      "This home is gorgeous on the inside !",
+      "Everything that you see on the walls , floors , and windows is brand new .",
+      "The wall colors totally suit the style of this house . By the way, that reminds me of something else.",
+      "Speaking of related things, hello , ken .",
+      "Straight ahead is the gourmet kitchen . Still, hello , george .",
+      "Have you just been to the cinema ?",
+      "Yes , I have .",
+      "What ’ s on ?",
+      "Paris in the Spring .",
+      "Oh , I ’ Ve already seen it . I saw it on television last year . It ’ s an old film , but it ’ s very good .",
+      "Paris is a beautiful city . I have never been there . Have you ever been there , Ken ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_534",
+      "dd_949"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_012",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Hi , Dan . What's new ?",
+      "Where have you been ? I've been trying to get in touch with you for two days .",
+      "I went to Salt Lake City on business . What's up ?",
+      "I got fired .",
+      "How come ? Last time I saw you . You told me it was a good job , and you'd like to take it as a career . That was only one month ago . Why this sudden change ?",
+      "It's a long story . In a word , I didn't do a good job of it . I messed up a business deal , a deal that would have made ten million dollars and I messed it up .",
+      "What are you going to do now ? By the way, that reminds me of something else.",
+      "Speaking of related things, hello .",
+      "I am trying to find a job asap . Lily doesn't know yet . I didn't tell her . I spent the past three days at the coffee shop next to your office , and she thought I went to work as usual . Still, good morning , ruth . did i wake you up ?",
+      "No , I was just about to get up . What's up , Carl ?",
+      "Listen , I am calling to confirm what you said yesterday . Are we supposed to meet at the Chinatown terminal of the Avenue B bus or D bus ?",
+      "B as in boy . You should get off at the last stop in Chinatown .",
+      "Oh , you mean Canal Street ?",
+      "That's the wrong direction . Canal Street is on the other side of Chinatown .",
+      "Oh , I get it . When did we decide to meet ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_34",
+      "dd_562"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_013",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Good morning.Are you Mr.Liu ?",
+      "My name is Liu Lichi . How do you do ?",
+      "How do you do ? Please be seated , How is your trip here ?",
+      "Quite good , I think . I came here by bus , and it took me about 15 minutes .",
+      "Oh , yes.How old are you ?",
+      "Twenty .",
+      "Hum , still a student ? By the way, that reminds me of something else.",
+      "Speaking of related things, hi , kenny . let's go for a drink .",
+      "Yes , I'm student of grade 3 in the university majoring in economics . Still, sounds good . where are we going ?",
+      "Somewhere new . It's a great place to pick up chicks .",
+      "Need a new . girlfriend , huh ?",
+      "Yeah , I broke up with Lisa.She blew a gasket over it . Whoa , get a load of that !",
+      "Whew ! That getup is terrific !",
+      "Never mind the getup.She ' s beautiful !",
+      "That too ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_433",
+      "dd_806"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_014",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "What do you need today ?",
+      "I need to take a few classes .",
+      "What kind of classes would you like to take ?",
+      "How about a driver's course ?",
+      "Okay , you're going to need to make an appointment .",
+      "I don't understand why I need to make an appointment .",
+      "You need to make one to come down and fill out your paperwork . By the way, that reminds me of something else.",
+      "Speaking of related things, ok , honey , time to take down the christmas tree .",
+      "I'd like to make one now if I could . Still, do we have to ?",
+      "Come on , it ’ s losing needles all the time and the branches are sagging .",
+      "It ’ s not that bad , besides it really looks nice in that corner . It gives the room a good atmosphere .",
+      "A good atmosphere ? The tree is falling apart , and it ’ s messing up the room .",
+      "But it makes the place feel so much like Christmas . I ’ d really hate to have to take it down .",
+      "But Christmas was two weeks ago ! It ’ s been there only because we ’ Ve been too busy to get rid of it .",
+      "I know , but it seems like such a shame to have to take it away ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_271",
+      "dd_281"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_015",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "What are you listening to ? Is that Beethoven or Mozart ?",
+      "It's Beethoven . Do you like it ?",
+      "I think Beethoven's music is incredible . I've heard that listening to it can make you more intelligent , too . Do you believe that ?",
+      "I don't know about that , but I do think that it helps people relax .",
+      "What other kind of music do you listen to ?",
+      "Actually , I mostly just listen classical music . What about you ?",
+      "To be honest , I think classical music is too complicated for me . By the way, that reminds me of something else.",
+      "Speaking of related things, what kind of gas does this car take ?",
+      "What kind of music do you prefer then ? Still, i don't know . it's a rental .",
+      "I will give you premium unleaded . Alright ?",
+      "Sure , why not ?",
+      "That is the pump you are in front of .",
+      "Is it expensive ?",
+      "It is the most expensive .",
+      "Well , I don't want it then . Can I move to another pump ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_636",
+      "dd_622"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_016",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "You received a letter in the mail .",
+      "Give it here .",
+      "Who ’ s the letter from ?",
+      "I think it ’ s my acceptance letter from NYU .",
+      "I want to know what it says .",
+      "They didn ’ t accept me .",
+      "Are you serious ? By the way, that reminds me of something else.",
+      "Speaking of related things, welcome , how may i help you today ?",
+      "It ’ s the truth . Still, i'm ask for a pizza , please .",
+      "Then you will be happy to here that today all our pizzas are on sale . Two for one .",
+      "You're right , that is great .",
+      "What size would you like ?",
+      "Medium one will be perfect , thank you",
+      "Which kind do you want ?",
+      "I like seafood on my pizza ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_957",
+      "dd_282"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_017",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "What can I get for you today ?",
+      "Could I get a hamburger , please ?",
+      "Would you like cheese on that ?",
+      "No , thank you .",
+      "Would you like a drink ?",
+      "Let me have a soda .",
+      "What kind of soda would you like ? By the way, that reminds me of something else.",
+      "Speaking of related things, sarah , what did you do today ?",
+      "May I have a Sprite , please ? Still, i went shopping .",
+      "Did you buy anything ?",
+      "Yes , I bought a few things .",
+      "What did you buy ?",
+      "I bought this coat . Do you like it ?",
+      "Yeah , I like it a lot . It's very pretty . Where did you buy it ?",
+      "At the mall on 5th street ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_131",
+      "dd_900"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_018",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Good morning , sir . Can I help you ?",
+      "Good morning . I'm interested in antiques . Do you have any ?",
+      "Yes , we have a great variety of Chinese antiques .",
+      "What do you have ?",
+      "Well , we have some painting and some porcelain . Which do you like better ?",
+      "I'd like porcelain .",
+      "Good . How about the table set ? By the way, that reminds me of something else.",
+      "Speaking of related things, good morning . may i help you ?",
+      "Oh , it looks well . I like it very much . Still, yes , i'd like to check out now . my name's adams , room 312 . here's the key .",
+      "One moment , please , sir . ... Here's your bill . Would you like to check and see if the amount is correct ?",
+      "What's the 14 pounds for ?",
+      "That's for the phone calls you made from your room .",
+      "Can I pay with traveller's cheques ?",
+      "Certainly . May I have your passport , please ?",
+      "Here you are ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_326",
+      "dd_510"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_019",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Do you believe in UFOs ?",
+      "Of course , they are out there .",
+      "But I never saw them .",
+      "Are you stupid ? They are called UFOs , so not everybody can see them .",
+      "You mean that you can them .",
+      "That's right . I can see them in my dreams .",
+      "They come to the earth ? By the way, that reminds me of something else.",
+      "Speaking of related things, good afternoon . i'd like to speak with tom smith .",
+      "No . Their task is to send the aliens here from the outer space . Still, i'm afraid he's away from his desk at the moment .",
+      "Do you know when he will be back ?",
+      "He's away on a business trip . He won't be back until some time next week .",
+      "Is there some way I can get into contact with him ?",
+      "The best way to reach him is by cell phone . I'll give you his number .",
+      "Thanks . And could I have his e-mail , just in case I can't get him by phone ?",
+      "Sure . His cell phone is 09112223 33 . And his e-mail is lower case t , smith--that's one word , at , c , c , w , dot , com , dot , t , w ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_941",
+      "dd_253"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_020",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "did you know that abortion is still illegal in many states in the USA ?",
+      "why ? I thought Americans were supposed to be more open than that .",
+      "well , for many religious people , they believe that people who abort their babies are murderers .",
+      "do you think most people in America believe that abortion is wrong ?",
+      "no , I think it's mostly the older generation who are against abortions .",
+      "it's no wonder there are so many teenage pregnancies in America .",
+      "religious people blame it on pre-marital sex , not on abortion being illegal . By the way, that reminds me of something else.",
+      "Speaking of related things, hello , jack . i'm john .",
+      "what do you think about abortion ? Still, i'm glad to see you !",
+      "Sit down , please . Maybe you have read the contract , but I want to give you the details again before you sign the contract . You must have a three-month internship .",
+      "Yes , I know .",
+      "When you become a permanent employee , you will have the insurances . You will get monthly pay and will be on eight-hour / day work shift .",
+      "Wait , will I have five insurances and one fund ?",
+      "Yes . You can also enjoy legal holidays and year-end bonus .",
+      "It sounds great !"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_591",
+      "dd_493"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_021",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Honey , do you have a second ?",
+      "Sure ! Are you okay ? You seem a bit worried.What ’ s on your mind ?",
+      "We need to talk .",
+      "Okay ...",
+      "I ’ Ve been thinking , and well , I think we need to start seeing other people .",
+      "What ? Why ? I mean , we ’ Ve had our ups and downs , and we have the occasional disagreement , but we ’ re happy together , aren ’ t we ?",
+      "That ’ s just it , I ’ m not happy anymore , Tim . It ’ s not you , it ’ s me . I know that I can be hard to deal with , and you are a great guy ! You are the type of guy that any woman would kill for ! By the way, that reminds me of something else.",
+      "Speaking of related things, tell me about yourself and your past experience .",
+      "So , what are you saying ? You ’ re breaking up with me because I ’ m perfect ? Still, i have worked as an executive secretary for 5 years , first for trading companies , and now i am working for a trust company . i interact well with peers , clients , administrators and bosses . i thrive on challenge and work well in high-stress environments .",
+      "How are your typing and shorthand skills ?",
+      "I can type 100 Chinese words a minute and take dictation in English at 150 words a minute .",
+      "Can you operate computers skillfully ?",
+      "Yes , I can . I have received some special training in computers . Besides I am good at operating common office machines , such as fax machines and duplicating machines .",
+      "Sometimes we are very busy and need to work overtime . How do you feel about that ?",
+      "That's all right . But could you tell me how often and how many hours I should work overtime ?"
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_651",
+      "dd_339"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_022",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "hi , Mary ! What do you like to do in your spare time ?",
+      "well , I spend a lot of time watching movies .",
+      "what a confidence ! I always watch a lot of movies , too .",
+      "oh really , Frank ? What kind of movies do you like ?",
+      "actually , I watch whichever movie there is , be it a comedy , a sci-fi or a suspense movie . How about you ?",
+      "art films are my favorite , but thrillers are cool , too .",
+      "really impressive . These two genres are totally different . By the way, that reminds me of something else.",
+      "Speaking of related things, what seems to the trouble mr brown ?",
+      "sure . I enjoy both of them very much . Still, i ’ m in pretty bad shape , doctor ford .",
+      "Oh , In what way .",
+      "No appetite , always unaged and I can ’ t sleep well .",
+      "Did you lose any weight ?",
+      "YES . I ’ Ve lost quite a few pounds since last month .",
+      "when was the last time you have track up ?",
+      "About two month ago ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_826",
+      "dd_233"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_023",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "have you seen the new Cosmo magazine that I was reading this morning ?",
+      "I think I may have seen it on the kitchen table .",
+      "you're right , thanks . There's an interesting interview with a top director about his latest film that I want to finish .",
+      "who's the director ?",
+      "it's Martin Scorsese . You liked his film , The Departed , didn't you ?",
+      "yes , it was fantastic ! Can I read the article when you're finished ?",
+      "sure . You know it has an online edition , too . You should go online to read if you want to read it now . By the way, that reminds me of something else.",
+      "Speaking of related things, thanks for inviting me to work out with you , joan .",
+      "that's ok . I'll wait until you're finished . Just out of curiosity , do you have a subscription for that magadize ? Still, don't mention it , let's go in .",
+      "Yeah , this place looks great . Wow , look at her , she can certainly get down , can't she ?",
+      "She sure can . Are you jealous , Leslie ?",
+      "A little , I wish I could do that .",
+      "You can ! With a little practice .",
+      "Look at him , he's buff .",
+      "I think he's hot too ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_249",
+      "dd_81"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_024",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Valerie ! Hi ! Wow how are you ? It ’ s been such a long time !",
+      "Darlene ! Indeed , it ’ s been a while ! How have you been ? Wow , you look amazing ! I love what you ’ Ve done with your hair !",
+      "Really ? Thanks ! I went to that hair salon that you told me about , but enough about me ! Look at you ! You haven ’ t aged a day since the last time I saw you ! What is your secret !",
+      "Ha ha , come on ! Well , I ’ Ve been watching what I eat , and working out three times a week . By the way , I heard your son recently graduated !",
+      "Yes , my little Paul is finally a doctor . They grow up so fast you know .",
+      "He is such a handsome guy . He gets his looks from his mother of course !",
+      "Thank you ! What about your daughter , Pamela ? I heard she has passed the bar exam and married recently . By the way, that reminds me of something else.",
+      "Speaking of related things, are you going to vote ?",
+      "Oh yes . She had a beautiful wedding in Cozumel Mexico and we all attended . Still, of course ! are you ?",
+      "I plan to , but what day is the election ?",
+      "You should know that .",
+      "Can you just tell me ?",
+      "The election is this Tuesday .",
+      "Are you serious ?",
+      "I ’ m not kidding ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_807",
+      "dd_306"
+    ]
+  },
+  {
+    "sample_id": "EV_GRD_025",
+    "split": "test",
+    "event_type": "gradual_turn",
+    "utterances": [
+      "Good morning . Craftsman Company . Can I help you ?",
+      "Yes , good morning . This is Mr . Suzuki from Video TV . May I speak to Mr . Johnson ?",
+      "I'm sorry , but Mr . Johnson is out at the moment . Can I take a message ?",
+      "Uh , yes , okay . Tell him John Suzuki called . That's S-U-Z-U-K-I .",
+      "Yes .",
+      "From Video TV .",
+      "Yes , Video TV . By the way, that reminds me of something else.",
+      "Speaking of related things, good evening , saliva . what's that wonderful aroma from your kitchen ? what are you doing now ?",
+      "Tell him I telephoned . I'd like to see him about the videotapes . Can he call me this afternoon ? Still, i am cooking now !",
+      "Are you good at cooking ?",
+      "I have studied its skills recently at a training school . I plan to run a restaurant , so I have to practise cooking !",
+      "It is a good idea . What dish are you cooking now ? !",
+      "I am steaming fish in a pressure cooker . Have you ever tried steamed fish ?",
+      "Yes , I have . But the taste of steamed fish at that restaurant is not delicious . The fish is not well-done and too salty .",
+      "That's the case . I think there is not enough time to steam it and soy sauce is too much ."
+    ],
+    "t_start": 6,
+    "t_end": 10,
+    "source_ids": [
+      "dd_309",
+      "dd_46"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_001",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Oh , hi , Jessica , are you going to see this movie too ?",
+      "I'd love to , the movies are smash hit .",
+      "Then let's go in .",
+      "I can't . I'm waiting for Paul , but he's late .",
+      "I'll say the movie's starting in the minute .",
+      "I know . I wonder what's keeping him .",
+      "Looks like he won't show up",
+      "Yeah , a number of times . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "What's he trying to pull anyway",
+      "I don't know . But this is definitely the last straw . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Maybe you should start seeing someone else",
+      "You said it . Ok , let's go in , Sandy . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_602"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_002",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "how are you doing , Christopher ?",
+      "to be honest , I'm really fed up with work at the moment . I need a break !",
+      "are you doing anything this weekend ?",
+      "I have to work on Saturday all day ! I really hate my job !",
+      "are you available on Sunday ?",
+      "yes , that's my only day off until Thursday .",
+      "ok , well , my friends and I are planning on going to the beach on Sunday . We tend to leave around noon whenever we go anywhere , so you could still sleep in . Do you want to come with us ?",
+      "that'd be fantastic ! Which beach are you going to ?",
+      "it's a quiet beach just about an hour outside of the city .",
+      "what should I bring with me ?",
+      "we've got plenty of inflatables , but if you want to sit on a chair , you'll have to bring your own sunlounger . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I can just use my beach towel",
+      "do you like surfing ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I've actually never tired",
+      "we've got a few . I can teach you how to surf on Sunday . It'll be fun ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I can't wait ! It sounds like we're going to have a great time",
+      "you'll just need roughly $ 10 for food and gas money . My friend is driving , so we usually all chip in a few dollars for gas money . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "ok , where and when should I meet you ?",
+      "we'll pick you up at your place at noon . Be there or be square ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 9,
+    "t_end": 18,
+    "source_ids": [
+      "dd_659"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_003",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "What's wrong with you ? You look pale .",
+      "I'm not sure , I feel hot and cold .",
+      "When did the trouble start ?",
+      "I was sick most of the night .",
+      "It sounds like you are coming down with the flu . Let me take your temperature .",
+      "Have I got a high fever ?",
+      "Yes , thirty-eight point seven . Do you have a headache , chest or throat pain ?",
+      "Yes",
+      "Now , let me have a look at you . I'd like to listen to your chest . Now breathe in , a deep breath , that's it Cough , now again . I want to examine your throat , too . Open wide , say ' Ah - - ' Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Aaaaahh",
+      "Yes , it does look a bit sore . Let's take an X-ray of your chest and give you a few tests . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "All right",
+      "The tests showed nothing wrong . A slight viral infection . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "What shall I do today ?",
+      "I'm giving you some antibiotics and aspirins . Take an aspirin when you've got a fever , and take one antibiotic capsule every four hours , and go home and rest in bed for two days . Drink plenty of water , then you'll feel better . Here's the prescription . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 7,
+    "t_end": 14,
+    "source_ids": [
+      "dd_526"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_004",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Hey man , you wanna buy some weed ?",
+      "Some what ?",
+      "Weed ! You know ? Pot , Ganja , Mary Jane some chronic !",
+      "Oh , umm , no thanks .",
+      "I also have blow if you prefer to do a few lines .",
+      "No , I am ok , really .",
+      "Come on man ! I even got dope and acid ! Try some !",
+      "Do you really have all of these drugs ? Where do you get them from ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I got my connections ! Just tell me what you want and I ’ ll even give you one ounce for free",
+      "Sounds good ! Let ’ s see , I want . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yeah ?",
+      "I want you to put your hands behind your head ! You are under arrest ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_0"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_005",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Good morning , sir . May I see your passport ?",
+      "Yes , of course . Here it is .",
+      "Thank you . Are all these yours ?",
+      "No , some of them are my friend's . Do you want her passport , too ?",
+      "Yes , please . Do you have any carry-on items ?",
+      "Do you want me to put it on the belt , too ?",
+      "Yes , please . Would you please open this big suitcase ?",
+      "OK . Just a moment . It's just some clothes and toiletries .",
+      "OK . Do you have anything to declare ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I think there is nothing",
+      "Any fresh food , live plants , or animals ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Oh , no . None of that .",
+      "Thank you . You may lock up your suitcase . Here are your passports . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Thanks a lot"
+    ],
+    "t_start": 7,
+    "t_end": 13,
+    "source_ids": [
+      "dd_201"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_006",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Can I have my check , please .",
+      "Here it is . 350 Yuan all together .",
+      "May son adores my new hairstyle so I suppose it is worth it .",
+      "Hearing you say that is a big reward for us . And here is the receipt .",
+      "Thank you .",
+      "Wait ! Congratulations ! You are the lucky customer of our anniversary celebration .",
+      "Wow",
+      "You can have a free facial and then make up free for you . Do you want it now ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Probably not",
+      "Here is our number . Call us when you are ready to come . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "You mean I should make an appointment ahead of time ?",
+      "Yes . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Got it"
+    ],
+    "t_start": 6,
+    "t_end": 12,
+    "source_ids": [
+      "dd_361"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_007",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "hi , darling ! I have a one-month vacation saved up . How about a trip to Europe ?",
+      "I could go for that . But I'm afraid our budget is a little tight this year .",
+      "oh , but I really need to leave this town for a change . Working day after day has worn me out . Do you have any other suggestions ?",
+      "we should probably think about going somewhere that isn't too far away . How about the countryside ? There must be many interesting places , and we could enjoy the fresh air and the delicious local spec",
+      "wonderful ! I think that's a great idea . How soon until we can make this happen ? I can't wait !",
+      "tomorrow I have an appointment with my dentist . What about next Monday ?",
+      "perfect",
+      "no need . I think it's still plenty full . Even so , I'd rather travel by bus or train . It would cost much less than driving . Oil prices are soaring nowadays , you know . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "we can take the train",
+      "great ! Oh , one more thing , don't forget to check the weather before we go . I'd hate to get caught in the rain . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "no problem",
+      "Me , too . Now let's make a list for what we need to take with us . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_805"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_008",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Have you got any experience in advertising ?",
+      "Yes , I have been working in the Public Relations Section of a company in the past two years . I plan the advertising campaign and cooperate the work of artists and typographers . Sometimes I have to do the work of a specialist when there ’ s something urgent .",
+      "Do you have any practical experience as a secretary ?",
+      "Yes , sir . I acted as a secretary in an insurance company .",
+      "Would you tell me the essential qualities a secretary should maintain ?",
+      "Well , to begin with , I would say she needs to be diligent , and the second point is that she has to do a lot of things on her own initiative . Finally , she can make notes in shorthand and types and has the skills in report writing , summary writing , keep minutes at meetings , and so on . Most important of all is that she seems to have a better memory than average .",
+      "Have you had any experience with computer ?",
+      "Yes , I studied in a computer training program , and can process data through the computer . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "That's fine",
+      "I can handle them without any trouble Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "What have you learned from jobs you have held ?",
+      "Above all , I have learned that what is good for the company is good for me . So I follow the instructions strictly and always keep my boss informed . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Very good"
+    ],
+    "t_start": 6,
+    "t_end": 12,
+    "source_ids": [
+      "dd_33"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_009",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "I'm hungry .",
+      "So am I .",
+      "Where should we go eat today ?",
+      "How about we go eat in the cafeteria ?",
+      "I never bought food from the cafeteria .",
+      "You haven't ? They have a lot of good stuff .",
+      "What do they have ?",
+      "They sell everything . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Well",
+      "I've gotten chow mein from there before . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I guess we can eat there then",
+      "Trust me , the food isn't half bad . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_466"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_010",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Hi , Jack , how have you been ?",
+      "Not very well .",
+      "Why ? Looks like you're feeling very down ! What happened ?",
+      "Nothing .",
+      "Come on . For a man who's feeling so , down , there're usually two reasons . Either his career is going downhill , or he has a broken heart . Since you're so successful , it must be the latter .",
+      "Well , you're right . I just broke up with Jane .",
+      "Oh , I'm sorry . I thought you two were made for each ocher .",
+      "Well , you never know . I'm ready for a commitment and want to settle down , but she says she wants to pursue her career while she's still young . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Well",
+      "Maybe you're right . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Jack",
+      "Yeah , but it's hard to forget her at moment . You know , we were together for almost five years . It's really hard ... Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_926"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_011",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "What can I do for you , young man ?",
+      "I need to rent three pairs of skates for the morning .",
+      "What sizes do you need ?",
+      "One pair of 37 , and two pairs of 21 . One for me , and the other two for two kids .",
+      "Here you are . And here are three crash helmets .",
+      "Thanks . Well , those two kids are beginners . What should I do about their safety ?",
+      "Well",
+      "Oh , yeah , maybe I should ask them just to walk along the railings . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "That's a good idea",
+      "OK . Anything else ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Never go to the center of the lake",
+      "Got it . Thanks for reminding me . And , are there any intensive training courses ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_367"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_012",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "It ’ s so great to be here ! I ’ m so excited to help you and my daughter with your new home !",
+      "We ’ re glad that you ’ re here . Would you like a tour of the house ?",
+      "That ’ d be great , but could I have a cup of tea first ?",
+      "Sure , I ’ ll just go put the kettle on . Why don ’ t you have a seat on the sofa and I ’ ll go take care of things in the kitchen .",
+      "That would be lovely , thanks .",
+      "Do you take milk or sugar with your tea ?",
+      "I ’ ll take a little milk , but no sugar , please . Make sure you let the tea steep a few minutes before you take the tea bag out of the cup .",
+      "Ok . What do you think about our living room ?",
+      "Well , I do like the mantelpiece and the coffee table , but I don ’ t really care for curtains . Did you get them at a yard sale ? They look ancient . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "My parents gave them to us as a house warming gift",
+      "Oh dear . Well , I suppose they will do for now . do you ever dust in here ? It seems a bit dusty in here . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Your daughter usually does the dusting",
+      "I see . Well , I can help with the chores while I ’ m here . You two could probably use my help . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "That ’ s very nice of you to offer"
+    ],
+    "t_start": 7,
+    "t_end": 13,
+    "source_ids": [
+      "dd_267"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_013",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "You don't look too well . Maybe you should take the day off from work .",
+      "I couldn't do that . I have an important meeting to go to today .",
+      "Do you feel ok ?",
+      "Not really . After a 12 - hour flight , I've got jetlag , and on top of that , I think I've also got the flu .",
+      "Why don't you call your secretary and tell her to reschedule the meeting ? You should really get some rest or you'll end up feeling even worse than you do now .",
+      "Could you feel my forehead and check to see if I have a fever ?",
+      "You're really hot . Let me get you some Tylenol to bring the fever down .",
+      "Ok . I'll stay home this morning and rest , but if I feel better in the afternoon , I'm going to the meeting .",
+      "Zach",
+      "I don't know . It looks a bit red , but I'm sure it's nothing . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "It looks like you have a red rash all over you ! Are you allergic to anything ?",
+      "Just cats , but I don't think I was near any cats in the last couple of weeks . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I completely forgot about your cat allergy",
+      "Shouldn't we make an appointment first ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "We would",
+      "Whatever you say . I just want to get to my meeting ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 8,
+    "t_end": 15,
+    "source_ids": [
+      "dd_836"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_014",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Could you tell me if you have ever taken a class from Dr . Miller ?",
+      "Yes . Are you going to be taking a class from him ?",
+      "Yes , but I have never taken his class before .",
+      "He is very interesting and challenging . Is that what you are looking for ?",
+      "Yes , that's what I need .",
+      "He is really clear on what you need to learn to get a good grade . Are you willing to study hard ?",
+      "Yes",
+      "What I really liked about him is that he was an understanding and friendly teacher . Do you enjoy that in a teacher ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yes",
+      "Did you know that he has 20 years teaching experience ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "No , I didn't , but that could be a good thing .",
+      "Well , take a look at everything and figure out what is best for you . Good luck ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_642"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_015",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Hello . Nice to see you again . I heard you went into hospital for a few days to undergo surgery . I hope everything ’ s OK .",
+      "Yes , fine . I had something wrong with my stomach . I won ’ t go into detail , but it wasn ’ t serious .",
+      "I really dislike going to a doctor or to a hospital .",
+      "I think most people are a little nervous about it . I was really very , very nervous just before I had the operation , but the anaesthetist gave me an anaesthetic and the next thing I remember was waking up after the operation .",
+      "It must have really hurt afterwards .",
+      "Well , the nurse game me plenty of painkillers , but it did feel uncomfortable . I wasn ’ t permitted to eat anything for 48 hours . That was the worse thing .",
+      "I bet you were ready for a thick juicy steak when you got out of hospital",
+      "I certainly was ! However , the doctor gave me a list of food I couldn ’ t eat for another 72 hours , and steak was on the list ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Is there any pain now ?",
+      "No , not at all . I stopped taking painkillers after a couple of days . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Did they take good care of you in the hospital ?",
+      "Oh , yes . The nurse were very kind , though they were strict about what I could drink . In the end , I just drank water and nothing else . Everyone was very professional and I actually enjoyed some aspects of my stay . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_679"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_016",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "I called HP about my computer .",
+      "What did they say ?",
+      "They said I need a new hard drive .",
+      "That's too bad . How much is a new one ?",
+      "It's not too much , only about $ 85 .",
+      "Plus installation ?",
+      "No , my hard drive is easy to remove and replace .",
+      "Really ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yes",
+      "That's nice . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "It's a lot better than paying someone $ 60",
+      "If my hard drive crashes , I'll just call you . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_528"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_017",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Believe it or not , tea is the most popular beverage in the world after water .",
+      "Well , people from Asia to Europe all enjoy tea .",
+      "Right . And China is the homeland of tea .",
+      "Yes , Chinese people love drinking tea so much . Some even claim they can't live without tea .",
+      "Do you know there are several catagories of Chinese tea ?",
+      "Yes , I believe there are green teas , black teas and scented teas . Any Others ?",
+      "Well , have you ever heard of Oulong tea and compressed tea ?",
+      "Oh , yeah . Oulong tea is good for one's health . isn't it ?",
+      "You surely know a lot about Chinese tea . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Sure",
+      "Oh , so do I . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Why don't we go for one now ?",
+      "Great . We can chat while enjoying a cup there . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Let's go !"
+    ],
+    "t_start": 7,
+    "t_end": 13,
+    "source_ids": [
+      "dd_3"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_018",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "May I see your passport , please ?",
+      "Certainly . Here it is .",
+      "You are here on business , I think ?",
+      "That's right . A German company has invited me for business talks .",
+      "How long will you be staying ?",
+      "Just two weeks .",
+      "How many pieces of baggage have you got ?",
+      "Only one",
+      "Do you intend to take it out on your departure ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yes",
+      "According to the regulations , the camera you've brought along for personal use can be passed for the time being duty free , but you will have to take it out with you when you leave the country . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I will",
+      "Well . Have a pleasant stay in Germany . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Thank you"
+    ],
+    "t_start": 7,
+    "t_end": 13,
+    "source_ids": [
+      "dd_234"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_019",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Excuse me . I have an appointment with Mr . Li at nine . May I come in ?",
+      "Yes , come in please . I am Mr . Li . You must be My Liu , right ?",
+      "Yes , I am My Liu . Thanks .",
+      "I'd like to start this interview with some questions . Why do you think you are qualified for this position ?",
+      "According to your advertisement , you want an experienced software engineer . I think my background meets the requirement of this position .",
+      "Then tell me something about your background .",
+      "My major was computer science when I was at college , and I am quite familiar with Visual C + + and Java language .",
+      "Well , what do you think about the development in computers ?",
+      "The developments in software are going ahead very quickly and more and more problems are resolved by software . In some regions , the hardware is completely replaced by software . So I think the software industry has a great future .",
+      "Have you ever designed any programs concerning network ?",
+      "Yes , I have designed some programs for the network with Visual C + + and I have passed the test for programmers - MUSE . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Have you got anything to ask me ?",
+      "Yes , can you tell me what's my responsibility in this position ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yes",
+      "I see . This is my advantage . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Good",
+      "No . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Ok , I will contact you in a week . See you .",
+      "Thank you , bye-bye . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 9,
+    "t_end": 18,
+    "source_ids": [
+      "dd_73"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_020",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Hey , you look great ! how's everything ?",
+      "Yeah , you know what ? I've been going to the club regularly . The training really pays off . Now I am in a good shape and I know more about how to keep fit .",
+      "Really ? tell me about it . I haven't gone to the club for a long time . I am too busy with work .",
+      "It's important to do proper exercises .",
+      "You're right . Too much or too little won't do any good .",
+      "The trainer tells me , besides regular sports activities , I should also have a healthy and balanced diet .",
+      "Sounds reasonable .",
+      "We should eat more vegetables instead of junk food to stay energetic",
+      "And fruits ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Surely it is",
+      "I've heard that . Does your trainer tell you anything about keeping fit ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Yeah",
+      "I think if you follow your trainer's advice , you'll be on the right track . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "You bet it !"
+    ],
+    "t_start": 7,
+    "t_end": 13,
+    "source_ids": [
+      "dd_455"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_021",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "What's up ?",
+      "Nothing much , what's going on ?",
+      "I'm having a party this Friday .",
+      "Oh , really ? That's nice .",
+      "I wanted to see if you wanted to come .",
+      "This Friday ? Sorry , I already have plans .",
+      "Doing what ?",
+      "I'm going to dinner with my family . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I really wanted you to come",
+      "Yeah , maybe next time . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I'll hold you to that",
+      "Sounds like a plan . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_356"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_022",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "I need help using the washer and dryer .",
+      "Tell me what the problem is .",
+      "I can't figure out how to turn them on .",
+      "Do you have some quarters ?",
+      "I didn't know I needed change .",
+      "The washer costs 50 cents and the dryer costs a dollar .",
+      "Where do I put the change ?",
+      "The quarters go into the slot . You have to push the slot in , and the machine will turn on . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Is that everything that I have to do ?",
+      "That's all there is . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I appreciate you helping me with this",
+      "If you need anything else , just let me know . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_136"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_023",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "Good afternoon , madam . How can I help you ?",
+      "Well , I am a bit out of shape . I'm thinking about getting some exercises to keep fit .",
+      "Oh , that's good news for us .",
+      "So what do you provide ?",
+      "First of all , we'll design a custom-made work-out plan according to your habits .",
+      "How can you get that done ?",
+      "Well",
+      "What else ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Since everyone is different",
+      "Sounds pretty good . What about the charge ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "That depends",
+      "Maybe one month . Just have a try first . Not too tough at the beginning . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Wise decision"
+    ],
+    "t_start": 6,
+    "t_end": 12,
+    "source_ids": [
+      "dd_674"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_024",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "911 . How may I help you ?",
+      "I need to report a break-in .",
+      "When did this break-in occur ?",
+      "Last night .",
+      "Where did the break-in happen ?",
+      "It happened at my house .",
+      "Was anything taken ?",
+      "I'm not sure yet . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "What makes you think there was a break-in ?",
+      "My front window was busted . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I'll send a squad car",
+      "Please hurry . Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly."
+    ],
+    "t_start": 6,
+    "t_end": 11,
+    "source_ids": [
+      "dd_211"
+    ]
+  },
+  {
+    "sample_id": "EV_VAR_025",
+    "split": "test",
+    "event_type": "increased_variance",
+    "utterances": [
+      "What do you think of this one ?",
+      "Eh , so so .",
+      "And this one ? Too flashy ?",
+      "Nah , not too flashy .",
+      "Hug ! And this sweater from my aunt ? Isn ’ t it hideous ?",
+      "I guess .",
+      "Are you even listening ? I ’ m trying to have a conversation with you",
+      "And I ’ m trying to watch the game , but you ’ re yapping on about your new clothes ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Well I have to decide which gifts to keep and which to exchange for better ones when I go to the Boxing Day sales this afternoon !",
+      "Well could you do me the favor of making this quick ? It ’ s the third quarter and you ’ Ve been blabbering on since the first ! Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "Oh , your precious game . You watch the same game every year , and each year your beloved hometown team loses by at least three goals !",
+      "Oh no you didn ’ t . You didn ’ t just insult the Sals-bury Seals , did you ? Why don ’ t you just . just go and return all of those stupid clothes and not come back until the sales are over ? Honestly, thinking about this exact situation in detail makes every small part stand out even more clearly.",
+      "I might just ! Enjoy your stupid game !"
+    ],
+    "t_start": 6,
+    "t_end": 12,
+    "source_ids": [
+      "dd_678"
+    ]
+  }
+]

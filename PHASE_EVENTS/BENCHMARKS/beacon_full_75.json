@@ -1,0 +1,377 @@
+[
+  {
+    "blind_id": "BLIND_001",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_002",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_003",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_004",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_005",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_006",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_007",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_008",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_009",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_010",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_011",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_012",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_013",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_014",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_015",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_016",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_017",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_018",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_019",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_020",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_021",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_022",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_023",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_024",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_025",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_026",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_027",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_028",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_029",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_030",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_031",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_032",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_033",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_034",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_035",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_036",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_037",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_038",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_039",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_040",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_041",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_042",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_043",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_044",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_045",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_046",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_047",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_048",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_049",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_050",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_051",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_052",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_053",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_054",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_055",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_056",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_057",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_058",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_059",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_060",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_061",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_062",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_063",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_064",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_065",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_066",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 9
+  },
+  {
+    "blind_id": "BLIND_067",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 7
+  },
+  {
+    "blind_id": "BLIND_068",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_069",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_070",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_071",
+    "annotator_label": "gradual_turn",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_072",
+    "annotator_label": "abrupt_change",
+    "annotator_onset_turn": 8
+  },
+  {
+    "blind_id": "BLIND_073",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 9
+  },
+  {
+    "blind_id": "BLIND_074",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  },
+  {
+    "blind_id": "BLIND_075",
+    "annotator_label": "increased_variance",
+    "annotator_onset_turn": 6
+  }
+]
