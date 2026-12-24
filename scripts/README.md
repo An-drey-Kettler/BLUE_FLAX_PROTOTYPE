@@ -18,9 +18,9 @@ This folder contains the benchmark and evaluation scripts used to produce the re
 - `audit_b11_edge_matched.py` — B11 audit (matched pipeline edge metrics: mean/p50/p95/p99 latencies).
 - `audit_matched_budget_fixed.py` — Fixed matched budget comparison (independent annotation, K=10).
 - `audit_b9_b10_wikisection.py` — B9 & B10 audit (Pk/WindowDiff on 12 long WikiSection articles: Random, TextTiling, vMF).
+- `audit_b14_item20.py` — Item 20 held-out + same-language donors (`raw_1..4.txt`, 4 Russian donors, randomized sites, entry Z alone): AUROC/AUPRC, entry/recovery/false alarms, per-document AUROC; writes `b14_item20_report.txt`.
 - `eval_tiage_dialseg.py` — TIAGE & DIALSEG711 benchmark (Pk/WindowDiff/AUROC/F1 for vMF, Raw EMA, RollingZ, Random).
 - `eval_tiage_dialseg_all_baselines.py` — TIAGE & DIALSEG711 extended benchmark (same + CUSUM, BOCPD); writes `TIAGE_DIALSEG_ALL_BASELINES_REPORT.txt`.
-- `audit_b14_item20.py` — Item 20 held-out + same-language donors (`raw_1..4.txt`, 4 Russian donors, randomized sites, entry Z alone): AUROC/AUPRC, entry/recovery/false alarms, per-document AUROC; writes `b14_item20_report.txt`.
 - `fetch_heldout.py` — Held-out dialogue pool fetcher (better_daily_dialog:test; overlap control vs old corpus).
 - `build_blind_benchmark_set.py` — Builds the 125-dialogue held-out benchmark (50 calibration + 75 test: 25 gradual, 25 abrupt, 25 variance); writes ground truth + blind pack + secret key.
 - `run_blind_benchmark.py` — Runs 5 methods (Raw EMA, vMF PWPE, RollingZ, CUSUM, BOCPD) at fixed 5% FPR; writes `HELDOUT_BLIND_BENCHMARK_REPORT.txt`.
